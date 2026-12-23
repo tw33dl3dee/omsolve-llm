@@ -2,25 +2,27 @@
   'use strict';
   const $ = (s) => document.querySelector(s);
   const $$ = (s) => Array.from(document.querySelectorAll(s));
-  const tbody = $('#machines tbody');
-  const rows = Array.from(tbody.rows);
+  const tables = $$('.results-table');
+  const groups = tables.flatMap(table => Array.from(table.tBodies));
+  const original = new Map(groups.map((group, index) => [group, index]));
+  const cells = new Map(groups.map(group => [group, {
+    heading: group.querySelector('th.machine'),
+    downloads: group.querySelector('td.links'),
+  }]));
   const templates = new Map($$('template[data-replay]').map(t => [t.dataset.replay, t]));
   const selected = $('#selected');
   const player = $('#player');
   const query = $('#search-query');
   const back = $('.back');
   const filters = $$('.filter');
-  const sorts = $$('.sort');
-  if (templates.size !== rows.length || !window.HTMLTemplateElement) return;
-  const original = new Map(rows.map((row,index) => [row, index]));
-  let current = rows[0];
+  const sorting = $('#sorting');
+  if (templates.size !== groups.length || !window.HTMLTemplateElement) return;
+  let current = groups.find(group => group.classList.contains('selected'));
   let category = 'All';
-  let sortBy = '';
-  let direction = 1;
   const narrow = () => matchMedia('(max-width:72rem)').matches;
   const reduced = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
   const activeLink = row => row.querySelector('.play');
-  const locate = slug => rows.find(row => row.dataset.key === slug);
+  const locate = slug => groups.find(row => row.dataset.key === slug);
   const searchText = row => [row.dataset.puzzle, row.querySelector('.origin').textContent].join(' ').toLowerCase();
   back.addEventListener('click', event => {
     if (current.hidden) return;
@@ -71,20 +73,51 @@
       }
     }
   }
+  // The puzzle and downloads span the visible metric rows of one machine.
+  // Move both cells when a filter hides the original first metric.
+  function filterGroup(group, term) {
+    const matches = searchText(group).includes(term);
+    const lines = Array.from(group.rows);
+    for (const line of lines) {
+      line.hidden = category !== 'All' && line.dataset.category !== category;
+    }
+    const shown = lines.filter(line => !line.hidden);
+    group.hidden = !matches || shown.length === 0;
+    if (group.hidden) return 0;
+    const { heading, downloads } = cells.get(group);
+    if (shown[0] !== heading.parentElement) {
+      shown[0].prepend(heading);
+      shown[0].append(downloads);
+    }
+    heading.rowSpan = downloads.rowSpan = shown.length;
+    return shown.length;
+  }
   function filter() {
     const term = query.value.trim().toLowerCase();
-    for (const row of rows) {
-      const byWin = category === 'All' || row.dataset.win.split(' ').includes(category);
-      row.hidden = !byWin || !searchText(row).includes(term);
+    const visible = [];
+    for (const table of tables) {
+      const section = table.closest('.group');
+      let machines = 0;
+      let wins = 0;
+      for (const group of table.tBodies) {
+        const count = filterGroup(group, term);
+        if (!count) continue;
+        wins += count;
+        machines++;
+        visible.push(group);
+      }
+      section.hidden = machines === 0;
+      const totals = [wins + (wins === 1 ? ' win' : ' wins')];
+      if (section.id === 'tiebreakers') totals.push(machines + (machines === 1 ? ' machine' : ' machines'));
+      section.querySelector('.total').textContent = totals.join(' · ');
     }
-    const visible = Array.from(tbody.rows).filter(row => !row.hidden);
     $('#empty').hidden = !!visible.length;
     $('#count').textContent = visible.length + (visible.length === 1 ? ' solution' : ' solutions');
     if (visible.length && current.hidden) select(visible[0]);
     if (visible.length === 0) selected.querySelector('video').pause();
     for (const btn of filters) btn.setAttribute('aria-pressed', String(btn.dataset.filter === category));
   }
-  for (const row of rows) {
+  for (const row of groups) {
     row.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
       if (event.target.closest('a:not(.play), button')) return;
@@ -104,22 +137,20 @@
     query.focus();
   });
   query.addEventListener('input', filter);
-  for (const btn of sorts) {
-    btn.disabled = false;
-    btn.addEventListener('click', () => {
-      const key = btn.dataset.sort;
-      direction = sortBy === key ? -direction : 1;
-      sortBy = key;
-      for (const b of sorts) b.parentElement.removeAttribute('aria-sort');
-      btn.parentElement.setAttribute('aria-sort', direction === 1 ? 'ascending' : 'descending');
-      const ordered = rows.slice().sort((a,b) => {
+  sorting.addEventListener('change', () => {
+    const [key, order] = sorting.value.split('-');
+    for (const table of tables) {
+      const bodies = Array.from(table.tBodies);
+      bodies.sort((a, b) => {
+        const position = original.get(a) - original.get(b);
+        if (key === 'original') return position;
         const x = a.dataset[key], y = b.dataset[key];
         const delta = key === 'puzzle' ? x.localeCompare(y, 'en') : Number(x) - Number(y);
-        return (delta * direction) || (original.get(a) - original.get(b));
+        return (order === 'desc' ? -delta : delta) || position;
       });
-      tbody.append(...ordered);
-    });
-  }
+      table.append(...bodies);
+    }
+  });
   const checkHash = () => {
     const match = locate(location.hash.slice(1));
     if (!match) return;

@@ -12,13 +12,12 @@
 <meta property="og:description" content="17 solutions across 15 puzzles. Five faster finishes and 20 tiebreak wins.">
 <meta property="og:image" content="https://tw33dl3dee.github.io/omsolve-llm/poster.jpg">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="table.css">
-<script src="table.js" defer></script>
+<link rel="stylesheet" href="table.css?v=74b6bc736b">
+<script src="table.js?v=85b25d1e60" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="library" aria-hidden="true">
 <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
-<symbol id="rank" viewBox="0 0 20 20"><path d="M3 5h14M3 10h10M3 15h6"/></symbol>
 <symbol id="play-mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8.5 16 12l-6 3.5z" fill="currentColor" stroke="none"/></symbol>
 <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></symbol>
 <symbol id="repo" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M6 7.5v9M18 8.5q0 5-6 5t-6 3"/></symbol>
@@ -34,118 +33,143 @@
 <p>17 machines on 15 puzzles. <strong>5 faster finishes</strong> and <strong>20 tiebreak wins</strong> against the <a href="https://zlbb.faendir.com/">ZLBB</a> records on <time datetime="2026-12-22">22 Dec 2026</time>.</p>
 </div>
 <div class="workbench">
-<section class="results" aria-label="Solution table" id="solutions">
+<section class="results" aria-label="Solution tables" id="solutions">
 <div id="tools" hidden>
 <div class="controls"><div class="filters" role="group" aria-label="Filter by winning category"><button type="button" class="filter" data-filter="All" aria-pressed="true">All <span>17</span></button><button type="button" class="filter" data-filter="Cycles" aria-pressed="false">Cycles <span>5</span></button><button type="button" class="filter" data-filter="CG" aria-pressed="false">CG <span>7</span></button><button type="button" class="filter" data-filter="CA" aria-pressed="false">CA <span>7</span></button><button type="button" class="filter" data-filter="CX" aria-pressed="false">CX <span>6</span></button></div>
-<label class="query"><svg class="icon" aria-hidden="true"><use href="#search"/></svg><input type="search" id="search-query" name="puzzle" placeholder="Find a puzzle" aria-label="Search puzzle names and sources"></label>
+<div class="sort-search">
+<label class="ordering">
+<select id="sorting" aria-label="Sort each table">
+<option value="original">Default order</option>
+<option value="puzzle-asc">Puzzle A–Z</option><option value="puzzle-desc">Puzzle Z–A</option>
+<option value="cycles-asc">Fewest cycles</option><option value="cycles-desc">Most cycles</option>
+<option value="cost-asc">Least gold</option><option value="cost-desc">Most gold</option>
+<option value="area-asc">Least area</option><option value="area-desc">Most area</option>
+</select></label>
+<label class="query"><svg class="icon" aria-hidden="true"><use href="#search"/></svg><input type="search" id="search-query" name="puzzle" placeholder="Find a puzzle" aria-label="Search puzzle names and sources"></label></div>
 </div></div>
 <p class="sr-only" aria-live="polite" id="count">17 solutions</p>
-<table id="machines">
-<caption class="sr-only">Winning Opus Magnum programs, one row per machine. Select a puzzle to watch it. Downloads are in the last column.</caption>
-<thead><tr><th scope="col" class="puzzle"><button class="sort" data-sort="puzzle" type="button" disabled>Puzzle<svg class="icon" aria-hidden="true"><use href="#rank"/></svg></button></th><th scope="col">Wins</th><th scope="col" class="cycles"><button class="sort" data-sort="cycles" type="button" disabled>Cycles<svg class="icon" aria-hidden="true"><use href="#rank"/></svg></button></th><th scope="col" class="cost"><button class="sort" data-sort="cost" type="button" disabled>Gold<svg class="icon" aria-hidden="true"><use href="#rank"/></svg></button></th><th scope="col" class="area"><button class="sort" data-sort="area" type="button" disabled>Area<svg class="icon" aria-hidden="true"><use href="#rank"/></svg></button></th><th scope="col">Downloads</th></tr></thead>
-<tbody><tr data-key="roshambonite-cycles" data-puzzle="Roshambonite" data-cycles="57" data-cost="330" data-area="129" data-win="Cycles" class="selected">
-<th scope="row"><a class="play" href="gifs/roshambonite-cycles-57c-330g.gif" aria-current="true" aria-label="Play Roshambonite, 330 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Roshambonite</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/w3728200145/records" aria-label="Roshambonite leaderboard, Tournament 2026 · week 4" target="_blank" rel="noopener">Tournament 2026 · week 4</a></th>
-<td class="wins"><span class="tag Cycles">Cycles</span></td>
-<td class="number clock">57<span> cycles</span></td><td class="number cost">330<span> gold</span></td><td class="number area">129<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/roshambonite-cycles-57c-330g.gif" download aria-label="Download Roshambonite, 330 gold, GIF" >GIF</a> <a class="download solution" href="solutions/w3728200145.solution" download aria-label="Download Roshambonite, 330 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="welding-thermite-cycles" data-puzzle="Welding Thermite" data-cycles="111" data-cost="440" data-area="74" data-win="Cycles" >
-<th scope="row"><a class="play" href="gifs/welding-thermite-cycles-111c-440g.gif"  aria-label="Play Welding Thermite, 440 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Welding Thermite</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P094/records" aria-label="Welding Thermite leaderboard, Journal XCIX · issue VI · Cabinet" target="_blank" rel="noopener">Journal XCIX · issue VI · Cabinet</a></th>
-<td class="wins"><span class="tag Cycles">Cycles</span></td>
-<td class="number clock">111<span> cycles</span></td><td class="number cost">440<span> gold</span></td><td class="number area">74<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/welding-thermite-cycles-111c-440g.gif" download aria-label="Download Welding Thermite, 440 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P094.solution" download aria-label="Download Welding Thermite, 440 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="inductive-foil-cycles" data-puzzle="Inductive Foil" data-cycles="158" data-cost="755" data-area="174" data-win="Cycles" >
-<th scope="row"><a class="play" href="gifs/inductive-foil-cycles-158c-755g.gif"  aria-label="Play Inductive Foil, 755 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Inductive Foil</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P280/records" aria-label="Inductive Foil leaderboard, Journal CVIII · issue VI" target="_blank" rel="noopener">Journal CVIII · issue VI</a></th>
-<td class="wins"><span class="tag Cycles">Cycles</span></td>
-<td class="number clock">158<span> cycles</span></td><td class="number cost">755<span> gold</span></td><td class="number area">174<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/inductive-foil-cycles-158c-755g.gif" download aria-label="Download Inductive Foil, 755 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P280.solution" download aria-label="Download Inductive Foil, 755 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="brazing-silver-cycles" data-puzzle="Brazing Silver" data-cycles="38" data-cost="1400" data-area="266" data-win="Cycles" >
-<th scope="row"><a class="play" href="gifs/brazing-silver-cycles-38c-1400g.gif"  aria-label="Play Brazing Silver, 1,400 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Brazing Silver</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P310/records" aria-label="Brazing Silver leaderboard, Journal CVIII · issue XII" target="_blank" rel="noopener">Journal CVIII · issue XII</a></th>
-<td class="wins"><span class="tag Cycles">Cycles</span></td>
-<td class="number clock">38<span> cycles</span></td><td class="number cost">1,400<span> gold</span></td><td class="number area">266<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/brazing-silver-cycles-38c-1400g.gif" download aria-label="Download Brazing Silver, 1,400 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P310.solution" download aria-label="Download Brazing Silver, 1,400 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="vanishing-material-cycles" data-puzzle="Vanishing Material" data-cycles="118" data-cost="400" data-area="70" data-win="Cycles" >
-<th scope="row"><a class="play" href="gifs/vanishing-material-cycles-118c-400g.gif"  aria-label="Play Vanishing Material, 400 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Vanishing Material</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P105/records" aria-label="Vanishing Material leaderboard, Journal XCIX · issue IX · Cabinet" target="_blank" rel="noopener">Journal XCIX · issue IX · Cabinet</a></th>
-<td class="wins"><span class="tag Cycles">Cycles</span></td>
-<td class="number clock">118<span> cycles</span></td><td class="number cost">400<span> gold</span></td><td class="number area">70<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/vanishing-material-cycles-118c-400g.gif" download aria-label="Download Vanishing Material, 400 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P105.solution" download aria-label="Download Vanishing Material, 400 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="gilding-wax-ca" data-puzzle="Gilding Wax" data-cycles="50" data-cost="520" data-area="94" data-win="CA" >
-<th scope="row"><a class="play" href="gifs/gilding-wax-ca-50c-520g.gif"  aria-label="Play Gilding Wax, 520 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Gilding Wax</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P279/records" aria-label="Gilding Wax leaderboard, Journal CVIII · issue V" target="_blank" rel="noopener">Journal CVIII · issue V</a></th>
-<td class="wins"><span class="tag CA">CA</span></td>
-<td class="number clock">50<span> cycles</span></td><td class="number cost">520<span> gold</span></td><td class="number area">94<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/gilding-wax-ca-50c-520g.gif" download aria-label="Download Gilding Wax, 520 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P279-ae8c6a79746f.solution" download aria-label="Download Gilding Wax, 520 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="gilding-wax-cg" data-puzzle="Gilding Wax" data-cycles="50" data-cost="470" data-area="96" data-win="CG CX" >
-<th scope="row"><a class="play" href="gifs/gilding-wax-cg-50c-470g.gif"  aria-label="Play Gilding Wax, 470 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Gilding Wax</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P279/records" aria-label="Gilding Wax leaderboard, Journal CVIII · issue V" target="_blank" rel="noopener">Journal CVIII · issue V</a></th>
-<td class="wins"><span class="tag CG">CG</span><span class="tag CX">CX</span></td>
-<td class="number clock">50<span> cycles</span></td><td class="number cost">470<span> gold</span></td><td class="number area">96<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/gilding-wax-cg-50c-470g.gif" download aria-label="Download Gilding Wax, 470 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P279.solution" download aria-label="Download Gilding Wax, 470 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="glitra-paint-cg" data-puzzle="Glitra Paint" data-cycles="34" data-cost="705" data-area="139" data-win="CG CA CX" >
-<th scope="row"><a class="play" href="gifs/glitra-paint-cg-34c-705g.gif"  aria-label="Play Glitra Paint, 705 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Glitra Paint</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P275/records" aria-label="Glitra Paint leaderboard, Journal CVIII · issue V" target="_blank" rel="noopener">Journal CVIII · issue V</a></th>
-<td class="wins"><span class="tag CG">CG</span><span class="tag CA">CA</span><span class="tag CX">CX</span></td>
-<td class="number clock">34<span> cycles</span></td><td class="number cost">705<span> gold</span></td><td class="number area">139<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/glitra-paint-cg-34c-705g.gif" download aria-label="Download Glitra Paint, 705 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P275.solution" download aria-label="Download Glitra Paint, 705 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="grindstone-cg" data-puzzle="Grindstone" data-cycles="31" data-cost="925" data-area="174" data-win="CG CX" >
-<th scope="row"><a class="play" href="gifs/grindstone-cg-31c-925g.gif"  aria-label="Play Grindstone, 925 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Grindstone</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P305/records" aria-label="Grindstone leaderboard, Journal CVIII · issue XI" target="_blank" rel="noopener">Journal CVIII · issue XI</a></th>
-<td class="wins"><span class="tag CG">CG</span><span class="tag CX">CX</span></td>
-<td class="number clock">31<span> cycles</span></td><td class="number cost">925<span> gold</span></td><td class="number area">174<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/grindstone-cg-31c-925g.gif" download aria-label="Download Grindstone, 925 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P305.solution" download aria-label="Download Grindstone, 925 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="high-explosive-ca" data-puzzle="High Explosive" data-cycles="44" data-cost="1405" data-area="210" data-win="CA" >
-<th scope="row"><a class="play" href="gifs/high-explosive-ca-44c-1405g.gif"  aria-label="Play High Explosive, 1,405 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>High Explosive</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P271/records" aria-label="High Explosive leaderboard, Journal CVIII · issue IV" target="_blank" rel="noopener">Journal CVIII · issue IV</a></th>
-<td class="wins"><span class="tag CA">CA</span></td>
-<td class="number clock">44<span> cycles</span></td><td class="number cost">1,405<span> gold</span></td><td class="number area">210<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/high-explosive-ca-44c-1405g.gif" download aria-label="Download High Explosive, 1,405 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P271-12e08d725ea7.solution" download aria-label="Download High Explosive, 1,405 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="metal-division-cg" data-puzzle="Metal Division" data-cycles="17" data-cost="360" data-area="67" data-win="CG" >
-<th scope="row"><a class="play" href="gifs/metal-division-cg-17c-360g.gif"  aria-label="Play Metal Division, 360 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Metal Division</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P208/records" aria-label="Metal Division leaderboard, De Re Metallica · Chapter II" target="_blank" rel="noopener">De Re Metallica · Chapter II</a></th>
-<td class="wins"><span class="tag CG">CG</span></td>
-<td class="number clock">17<span> cycles</span></td><td class="number cost">360<span> gold</span></td><td class="number area">67<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/metal-division-cg-17c-360g.gif" download aria-label="Download Metal Division, 360 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P208.solution" download aria-label="Download Metal Division, 360 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="mild-steel-ca" data-puzzle="Mild Steel" data-cycles="50" data-cost="1060" data-area="155" data-win="CA" >
-<th scope="row"><a class="play" href="gifs/mild-steel-ca-50c-1060g.gif"  aria-label="Play Mild Steel, 1,060 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Mild Steel</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P308/records" aria-label="Mild Steel leaderboard, Journal CVIII · issue XI" target="_blank" rel="noopener">Journal CVIII · issue XI</a></th>
-<td class="wins"><span class="tag CA">CA</span></td>
-<td class="number clock">50<span> cycles</span></td><td class="number cost">1,060<span> gold</span></td><td class="number area">155<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/mild-steel-ca-50c-1060g.gif" download aria-label="Download Mild Steel, 1,060 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P308-5992250e3e0e.solution" download aria-label="Download Mild Steel, 1,060 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="mild-steel-cx" data-puzzle="Mild Steel" data-cycles="50" data-cost="1040" data-area="157" data-win="CX" >
-<th scope="row"><a class="play" href="gifs/mild-steel-cx-50c-1040g.gif"  aria-label="Play Mild Steel, 1,040 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Mild Steel</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P308/records" aria-label="Mild Steel leaderboard, Journal CVIII · issue XI" target="_blank" rel="noopener">Journal CVIII · issue XI</a></th>
-<td class="wins"><span class="tag CX">CX</span></td>
-<td class="number clock">50<span> cycles</span></td><td class="number cost">1,040<span> gold</span></td><td class="number area">157<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/mild-steel-cx-50c-1040g.gif" download aria-label="Download Mild Steel, 1,040 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P308.solution" download aria-label="Download Mild Steel, 1,040 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="potent-potables-cg" data-puzzle="Potent Potables" data-cycles="28" data-cost="370" data-area="131" data-win="CG" >
-<th scope="row"><a class="play" href="gifs/potent-potables-cg-28c-370g.gif"  aria-label="Play Potent Potables, 370 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Potent Potables</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/w2501727721/records" aria-label="Potent Potables leaderboard, Tournament 2020 · week 1" target="_blank" rel="noopener">Tournament 2020 · week 1</a></th>
-<td class="wins"><span class="tag CG">CG</span></td>
-<td class="number clock">28<span> cycles</span></td><td class="number cost">370<span> gold</span></td><td class="number area">131<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/potent-potables-cg-28c-370g.gif" download aria-label="Download Potent Potables, 370 gold, GIF" >GIF</a> <a class="download solution" href="solutions/w2501727721.solution" download aria-label="Download Potent Potables, 370 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="rosewater-cg" data-puzzle="Rosewater" data-cycles="51" data-cost="745" data-area="163" data-win="CG CA CX" >
-<th scope="row"><a class="play" href="gifs/rosewater-cg-51c-745g.gif"  aria-label="Play Rosewater, 745 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Rosewater</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P285/records" aria-label="Rosewater leaderboard, Journal CVIII · issue VII" target="_blank" rel="noopener">Journal CVIII · issue VII</a></th>
-<td class="wins"><span class="tag CG">CG</span><span class="tag CA">CA</span><span class="tag CX">CX</span></td>
-<td class="number clock">51<span> cycles</span></td><td class="number cost">745<span> gold</span></td><td class="number area">163<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/rosewater-cg-51c-745g.gif" download aria-label="Download Rosewater, 745 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P285.solution" download aria-label="Download Rosewater, 745 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="vaporous-solvent-ca" data-puzzle="Vaporous Solvent" data-cycles="75" data-cost="520" data-area="76" data-win="CA" >
-<th scope="row"><a class="play" href="gifs/vaporous-solvent-ca-75c-520g.gif"  aria-label="Play Vaporous Solvent, 520 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Vaporous Solvent</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P098/records" aria-label="Vaporous Solvent leaderboard, Journal XCIX · issue VII" target="_blank" rel="noopener">Journal XCIX · issue VII</a></th>
-<td class="wins"><span class="tag CA">CA</span></td>
-<td class="number clock">75<span> cycles</span></td><td class="number cost">520<span> gold</span></td><td class="number area">76<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/vaporous-solvent-ca-75c-520g.gif" download aria-label="Download Vaporous Solvent, 520 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P098-11b298297c76.solution" download aria-label="Download Vaporous Solvent, 520 gold, SOLUTION" >Solution</a></td>
-</tr>
-<tr data-key="verdigris-glaze-cg" data-puzzle="Verdigris Glaze" data-cycles="75" data-cost="895" data-area="160" data-win="CG CA CX" >
-<th scope="row"><a class="play" href="gifs/verdigris-glaze-cg-75c-895g.gif"  aria-label="Play Verdigris Glaze, 895 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Verdigris Glaze</span></a><a class="origin" href="https://zlbb.faendir.com/puzzles/P302/records" aria-label="Verdigris Glaze leaderboard, Journal CVIII · issue X" target="_blank" rel="noopener">Journal CVIII · issue X</a></th>
-<td class="wins"><span class="tag CG">CG</span><span class="tag CA">CA</span><span class="tag CX">CX</span></td>
-<td class="number clock">75<span> cycles</span></td><td class="number cost">895<span> gold</span></td><td class="number area">160<span> area</span></td>
-<td class="links"><a class="download gif" href="gifs/verdigris-glaze-cg-75c-895g.gif" download aria-label="Download Verdigris Glaze, 895 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P302.solution" download aria-label="Download Verdigris Glaze, 895 gold, SOLUTION" >Solution</a></td>
-</tr></tbody>
+<section class="group" id="cycles" aria-labelledby="cycles-title">
+<div class="section-title"><h2 id="cycles-title">Primary Cycles improvements</h2><span class="total">5 wins</span></div>
+<table class="results-table" aria-labelledby="cycles-title">
+<thead><tr><th scope="col" class="machine">Puzzle</th><th scope="col" class="listed">Listed</th><th scope="col" class="ours">Ours</th><th scope="col" class="saved">Saved</th><th scope="col" class="gold">Gold</th><th scope="col" class="area">Area</th><th scope="col" class="links">Downloads</th></tr></thead>
+<tbody data-key="welding-thermite-cycles" data-puzzle="Welding Thermite" data-cycles="111" data-cost="440" data-area="74" data-win="Cycles">
+<tr data-category="Cycles"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/welding-thermite-cycles-111c-440g.gif" aria-label="Play Welding Thermite, 440 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Welding Thermite</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P094/records" aria-label="Welding Thermite leaderboard, Journal XCIX · issue VI · Cabinet" target="_blank" rel="noopener">Journal XCIX · issue VI · Cabinet</a>
+<span class="machine-stats">440 gold · 74 area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>128</b></td><td class="ours"><span class="mobile-label">Ours</span><b>111</b></td><td class="saved"><span class="mobile-label">Saved</span><b>17</b> <span class="unit">cycles</span></td><td class="gold">440</td><td class="area">74</td><td class="links" rowspan="1"><a class="download gif" href="gifs/welding-thermite-cycles-111c-440g.gif" download aria-label="Download Welding Thermite, 440 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P094.solution" download aria-label="Download Welding Thermite, 440 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="inductive-foil-cycles" data-puzzle="Inductive Foil" data-cycles="158" data-cost="755" data-area="174" data-win="Cycles">
+<tr data-category="Cycles"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/inductive-foil-cycles-158c-755g.gif" aria-label="Play Inductive Foil, 755 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Inductive Foil</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P280/records" aria-label="Inductive Foil leaderboard, Journal CVIII · issue VI" target="_blank" rel="noopener">Journal CVIII · issue VI</a>
+<span class="machine-stats">755 gold · 174 area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>166</b></td><td class="ours"><span class="mobile-label">Ours</span><b>158</b></td><td class="saved"><span class="mobile-label">Saved</span><b>8</b> <span class="unit">cycles</span></td><td class="gold">755</td><td class="area">174</td><td class="links" rowspan="1"><a class="download gif" href="gifs/inductive-foil-cycles-158c-755g.gif" download aria-label="Download Inductive Foil, 755 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P280.solution" download aria-label="Download Inductive Foil, 755 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="roshambonite-cycles" data-puzzle="Roshambonite" data-cycles="57" data-cost="330" data-area="129" data-win="Cycles" class="selected">
+<tr data-category="Cycles"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/roshambonite-cycles-57c-330g.gif" aria-current="true" aria-label="Play Roshambonite, 330 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Roshambonite</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/w3728200145/records" aria-label="Roshambonite leaderboard, Tournament 2026 · week 4" target="_blank" rel="noopener">Tournament 2026 · week 4</a>
+<span class="machine-stats">330 gold · 129 area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>61</b></td><td class="ours"><span class="mobile-label">Ours</span><b>57</b></td><td class="saved"><span class="mobile-label">Saved</span><b>4</b> <span class="unit">cycles</span></td><td class="gold">330</td><td class="area">129</td><td class="links" rowspan="1"><a class="download gif" href="gifs/roshambonite-cycles-57c-330g.gif" download aria-label="Download Roshambonite, 330 gold, GIF" >GIF</a> <a class="download solution" href="solutions/w3728200145.solution" download aria-label="Download Roshambonite, 330 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="brazing-silver-cycles" data-puzzle="Brazing Silver" data-cycles="38" data-cost="1400" data-area="266" data-win="Cycles">
+<tr data-category="Cycles"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/brazing-silver-cycles-38c-1400g.gif" aria-label="Play Brazing Silver, 1,400 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Brazing Silver</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P310/records" aria-label="Brazing Silver leaderboard, Journal CVIII · issue XII" target="_blank" rel="noopener">Journal CVIII · issue XII</a>
+<span class="machine-stats">1,400 gold · 266 area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>39</b></td><td class="ours"><span class="mobile-label">Ours</span><b>38</b></td><td class="saved"><span class="mobile-label">Saved</span><b>1</b> <span class="unit">cycle</span></td><td class="gold">1,400</td><td class="area">266</td><td class="links" rowspan="1"><a class="download gif" href="gifs/brazing-silver-cycles-38c-1400g.gif" download aria-label="Download Brazing Silver, 1,400 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P310.solution" download aria-label="Download Brazing Silver, 1,400 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="vanishing-material-cycles" data-puzzle="Vanishing Material" data-cycles="118" data-cost="400" data-area="70" data-win="Cycles">
+<tr data-category="Cycles"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/vanishing-material-cycles-118c-400g.gif" aria-label="Play Vanishing Material, 400 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Vanishing Material</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P105/records" aria-label="Vanishing Material leaderboard, Journal XCIX · issue IX · Cabinet" target="_blank" rel="noopener">Journal XCIX · issue IX · Cabinet</a>
+<span class="machine-stats">400 gold · 70 area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>119</b></td><td class="ours"><span class="mobile-label">Ours</span><b>118</b></td><td class="saved"><span class="mobile-label">Saved</span><b>1</b> <span class="unit">cycle</span></td><td class="gold">400</td><td class="area">70</td><td class="links" rowspan="1"><a class="download gif" href="gifs/vanishing-material-cycles-118c-400g.gif" download aria-label="Download Vanishing Material, 400 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P105.solution" download aria-label="Download Vanishing Material, 400 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
 </table>
+</section>
+<section class="group" id="tiebreakers" aria-labelledby="tiebreakers-title">
+<div class="section-title"><h2 id="tiebreakers-title">Tiebreaker improvements</h2><span class="total">20 wins · 12 machines</span></div>
+<table class="results-table" aria-labelledby="tiebreakers-title">
+<thead><tr><th scope="col" class="machine">Puzzle</th><th scope="col" class="metric">Metric</th><th scope="col" class="listed">Listed</th><th scope="col" class="ours">Ours</th><th scope="col" class="saved">Saved</th><th scope="col" class="links">Downloads</th></tr></thead>
+<tbody data-key="gilding-wax-ca" data-puzzle="Gilding Wax" data-cycles="50" data-cost="520" data-area="94" data-win="CA">
+<tr data-category="CA"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/gilding-wax-ca-50c-520g.gif" aria-label="Play Gilding Wax, 520 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Gilding Wax</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P279/records" aria-label="Gilding Wax leaderboard, Journal CVIII · issue V" target="_blank" rel="noopener">Journal CVIII · issue V</a>
+<span class="machine-stats">50 cycles · 520 gold · 94 area</span></th><th class="metric" scope="row"><span class="tag CA">CA</span> <span class="unit">Area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>107</b></td><td class="ours"><span class="mobile-label">Ours</span><b>94</b></td><td class="saved"><span class="mobile-label">Saved</span><b>13</b></td><td class="links" rowspan="1"><a class="download gif" href="gifs/gilding-wax-ca-50c-520g.gif" download aria-label="Download Gilding Wax, 520 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P279-ae8c6a79746f.solution" download aria-label="Download Gilding Wax, 520 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="gilding-wax-cg" data-puzzle="Gilding Wax" data-cycles="50" data-cost="470" data-area="96" data-win="CG CX">
+<tr data-category="CG"><th class="machine" scope="rowgroup" rowspan="2">
+<a class="play" href="gifs/gilding-wax-cg-50c-470g.gif" aria-label="Play Gilding Wax, 470 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Gilding Wax</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P279/records" aria-label="Gilding Wax leaderboard, Journal CVIII · issue V" target="_blank" rel="noopener">Journal CVIII · issue V</a>
+<span class="machine-stats">50 cycles · 470 gold · 96 area</span></th><th class="metric" scope="row"><span class="tag CG">CG</span> <span class="unit">Gold</span></th><td class="listed"><span class="mobile-label">Listed</span><b>585</b></td><td class="ours"><span class="mobile-label">Ours</span><b>470</b></td><td class="saved"><span class="mobile-label">Saved</span><b>115</b></td><td class="links" rowspan="2"><a class="download gif" href="gifs/gilding-wax-cg-50c-470g.gif" download aria-label="Download Gilding Wax, 470 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P279.solution" download aria-label="Download Gilding Wax, 470 gold, SOLUTION" >Solution</a></td></tr>
+<tr data-category="CX"><th class="metric" scope="row"><span class="tag CX">CX</span> <span class="unit">Gold × area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>62,595</b></td><td class="ours"><span class="mobile-label">Ours</span><b>45,120</b></td><td class="saved"><span class="mobile-label">Saved</span><b>17,475</b></td></tr>
+</tbody>
+<tbody data-key="glitra-paint-cg" data-puzzle="Glitra Paint" data-cycles="34" data-cost="705" data-area="139" data-win="CG CA CX">
+<tr data-category="CG"><th class="machine" scope="rowgroup" rowspan="3">
+<a class="play" href="gifs/glitra-paint-cg-34c-705g.gif" aria-label="Play Glitra Paint, 705 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Glitra Paint</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P275/records" aria-label="Glitra Paint leaderboard, Journal CVIII · issue V" target="_blank" rel="noopener">Journal CVIII · issue V</a>
+<span class="machine-stats">34 cycles · 705 gold · 139 area</span></th><th class="metric" scope="row"><span class="tag CG">CG</span> <span class="unit">Gold</span></th><td class="listed"><span class="mobile-label">Listed</span><b>1,880</b></td><td class="ours"><span class="mobile-label">Ours</span><b>705</b></td><td class="saved"><span class="mobile-label">Saved</span><b>1,175</b></td><td class="links" rowspan="3"><a class="download gif" href="gifs/glitra-paint-cg-34c-705g.gif" download aria-label="Download Glitra Paint, 705 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P275.solution" download aria-label="Download Glitra Paint, 705 gold, SOLUTION" >Solution</a></td></tr>
+<tr data-category="CA"><th class="metric" scope="row"><span class="tag CA">CA</span> <span class="unit">Area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>400</b></td><td class="ours"><span class="mobile-label">Ours</span><b>139</b></td><td class="saved"><span class="mobile-label">Saved</span><b>261</b></td></tr>
+<tr data-category="CX"><th class="metric" scope="row"><span class="tag CX">CX</span> <span class="unit">Gold × area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>780,200</b></td><td class="ours"><span class="mobile-label">Ours</span><b>97,995</b></td><td class="saved"><span class="mobile-label">Saved</span><b>682,205</b></td></tr>
+</tbody>
+<tbody data-key="grindstone-cg" data-puzzle="Grindstone" data-cycles="31" data-cost="925" data-area="174" data-win="CG CX">
+<tr data-category="CG"><th class="machine" scope="rowgroup" rowspan="2">
+<a class="play" href="gifs/grindstone-cg-31c-925g.gif" aria-label="Play Grindstone, 925 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Grindstone</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P305/records" aria-label="Grindstone leaderboard, Journal CVIII · issue XI" target="_blank" rel="noopener">Journal CVIII · issue XI</a>
+<span class="machine-stats">31 cycles · 925 gold · 174 area</span></th><th class="metric" scope="row"><span class="tag CG">CG</span> <span class="unit">Gold</span></th><td class="listed"><span class="mobile-label">Listed</span><b>1,045</b></td><td class="ours"><span class="mobile-label">Ours</span><b>925</b></td><td class="saved"><span class="mobile-label">Saved</span><b>120</b></td><td class="links" rowspan="2"><a class="download gif" href="gifs/grindstone-cg-31c-925g.gif" download aria-label="Download Grindstone, 925 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P305.solution" download aria-label="Download Grindstone, 925 gold, SOLUTION" >Solution</a></td></tr>
+<tr data-category="CX"><th class="metric" scope="row"><span class="tag CX">CX</span> <span class="unit">Gold × area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>170,335</b></td><td class="ours"><span class="mobile-label">Ours</span><b>160,950</b></td><td class="saved"><span class="mobile-label">Saved</span><b>9,385</b></td></tr>
+</tbody>
+<tbody data-key="high-explosive-ca" data-puzzle="High Explosive" data-cycles="44" data-cost="1405" data-area="210" data-win="CA">
+<tr data-category="CA"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/high-explosive-ca-44c-1405g.gif" aria-label="Play High Explosive, 1,405 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>High Explosive</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P271/records" aria-label="High Explosive leaderboard, Journal CVIII · issue IV" target="_blank" rel="noopener">Journal CVIII · issue IV</a>
+<span class="machine-stats">44 cycles · 1,405 gold · 210 area</span></th><th class="metric" scope="row"><span class="tag CA">CA</span> <span class="unit">Area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>232</b></td><td class="ours"><span class="mobile-label">Ours</span><b>210</b></td><td class="saved"><span class="mobile-label">Saved</span><b>22</b></td><td class="links" rowspan="1"><a class="download gif" href="gifs/high-explosive-ca-44c-1405g.gif" download aria-label="Download High Explosive, 1,405 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P271-12e08d725ea7.solution" download aria-label="Download High Explosive, 1,405 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="metal-division-cg" data-puzzle="Metal Division" data-cycles="17" data-cost="360" data-area="67" data-win="CG">
+<tr data-category="CG"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/metal-division-cg-17c-360g.gif" aria-label="Play Metal Division, 360 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Metal Division</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P208/records" aria-label="Metal Division leaderboard, De Re Metallica · Chapter II" target="_blank" rel="noopener">De Re Metallica · Chapter II</a>
+<span class="machine-stats">17 cycles · 360 gold · 67 area</span></th><th class="metric" scope="row"><span class="tag CG">CG</span> <span class="unit">Gold</span></th><td class="listed"><span class="mobile-label">Listed</span><b>420</b></td><td class="ours"><span class="mobile-label">Ours</span><b>360</b></td><td class="saved"><span class="mobile-label">Saved</span><b>60</b></td><td class="links" rowspan="1"><a class="download gif" href="gifs/metal-division-cg-17c-360g.gif" download aria-label="Download Metal Division, 360 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P208.solution" download aria-label="Download Metal Division, 360 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="mild-steel-ca" data-puzzle="Mild Steel" data-cycles="50" data-cost="1060" data-area="155" data-win="CA">
+<tr data-category="CA"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/mild-steel-ca-50c-1060g.gif" aria-label="Play Mild Steel, 1,060 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Mild Steel</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P308/records" aria-label="Mild Steel leaderboard, Journal CVIII · issue XI" target="_blank" rel="noopener">Journal CVIII · issue XI</a>
+<span class="machine-stats">50 cycles · 1,060 gold · 155 area</span></th><th class="metric" scope="row"><span class="tag CA">CA</span> <span class="unit">Area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>180</b></td><td class="ours"><span class="mobile-label">Ours</span><b>155</b></td><td class="saved"><span class="mobile-label">Saved</span><b>25</b></td><td class="links" rowspan="1"><a class="download gif" href="gifs/mild-steel-ca-50c-1060g.gif" download aria-label="Download Mild Steel, 1,060 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P308-5992250e3e0e.solution" download aria-label="Download Mild Steel, 1,060 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="mild-steel-cx" data-puzzle="Mild Steel" data-cycles="50" data-cost="1040" data-area="157" data-win="CX">
+<tr data-category="CX"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/mild-steel-cx-50c-1040g.gif" aria-label="Play Mild Steel, 1,040 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Mild Steel</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P308/records" aria-label="Mild Steel leaderboard, Journal CVIII · issue XI" target="_blank" rel="noopener">Journal CVIII · issue XI</a>
+<span class="machine-stats">50 cycles · 1,040 gold · 157 area</span></th><th class="metric" scope="row"><span class="tag CX">CX</span> <span class="unit">Gold × area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>168,300</b></td><td class="ours"><span class="mobile-label">Ours</span><b>163,280</b></td><td class="saved"><span class="mobile-label">Saved</span><b>5,020</b></td><td class="links" rowspan="1"><a class="download gif" href="gifs/mild-steel-cx-50c-1040g.gif" download aria-label="Download Mild Steel, 1,040 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P308.solution" download aria-label="Download Mild Steel, 1,040 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="potent-potables-cg" data-puzzle="Potent Potables" data-cycles="28" data-cost="370" data-area="131" data-win="CG">
+<tr data-category="CG"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/potent-potables-cg-28c-370g.gif" aria-label="Play Potent Potables, 370 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Potent Potables</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/w2501727721/records" aria-label="Potent Potables leaderboard, Tournament 2020 · week 1" target="_blank" rel="noopener">Tournament 2020 · week 1</a>
+<span class="machine-stats">28 cycles · 370 gold · 131 area</span></th><th class="metric" scope="row"><span class="tag CG">CG</span> <span class="unit">Gold</span></th><td class="listed"><span class="mobile-label">Listed</span><b>425</b></td><td class="ours"><span class="mobile-label">Ours</span><b>370</b></td><td class="saved"><span class="mobile-label">Saved</span><b>55</b></td><td class="links" rowspan="1"><a class="download gif" href="gifs/potent-potables-cg-28c-370g.gif" download aria-label="Download Potent Potables, 370 gold, GIF" >GIF</a> <a class="download solution" href="solutions/w2501727721.solution" download aria-label="Download Potent Potables, 370 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="rosewater-cg" data-puzzle="Rosewater" data-cycles="51" data-cost="745" data-area="163" data-win="CG CA CX">
+<tr data-category="CG"><th class="machine" scope="rowgroup" rowspan="3">
+<a class="play" href="gifs/rosewater-cg-51c-745g.gif" aria-label="Play Rosewater, 745 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Rosewater</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P285/records" aria-label="Rosewater leaderboard, Journal CVIII · issue VII" target="_blank" rel="noopener">Journal CVIII · issue VII</a>
+<span class="machine-stats">51 cycles · 745 gold · 163 area</span></th><th class="metric" scope="row"><span class="tag CG">CG</span> <span class="unit">Gold</span></th><td class="listed"><span class="mobile-label">Listed</span><b>1,550</b></td><td class="ours"><span class="mobile-label">Ours</span><b>745</b></td><td class="saved"><span class="mobile-label">Saved</span><b>805</b></td><td class="links" rowspan="3"><a class="download gif" href="gifs/rosewater-cg-51c-745g.gif" download aria-label="Download Rosewater, 745 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P285.solution" download aria-label="Download Rosewater, 745 gold, SOLUTION" >Solution</a></td></tr>
+<tr data-category="CA"><th class="metric" scope="row"><span class="tag CA">CA</span> <span class="unit">Area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>357</b></td><td class="ours"><span class="mobile-label">Ours</span><b>163</b></td><td class="saved"><span class="mobile-label">Saved</span><b>194</b></td></tr>
+<tr data-category="CX"><th class="metric" scope="row"><span class="tag CX">CX</span> <span class="unit">Gold × area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>553,350</b></td><td class="ours"><span class="mobile-label">Ours</span><b>121,435</b></td><td class="saved"><span class="mobile-label">Saved</span><b>431,915</b></td></tr>
+</tbody>
+<tbody data-key="vaporous-solvent-ca" data-puzzle="Vaporous Solvent" data-cycles="75" data-cost="520" data-area="76" data-win="CA">
+<tr data-category="CA"><th class="machine" scope="rowgroup" rowspan="1">
+<a class="play" href="gifs/vaporous-solvent-ca-75c-520g.gif" aria-label="Play Vaporous Solvent, 520 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Vaporous Solvent</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P098/records" aria-label="Vaporous Solvent leaderboard, Journal XCIX · issue VII" target="_blank" rel="noopener">Journal XCIX · issue VII</a>
+<span class="machine-stats">75 cycles · 520 gold · 76 area</span></th><th class="metric" scope="row"><span class="tag CA">CA</span> <span class="unit">Area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>80</b></td><td class="ours"><span class="mobile-label">Ours</span><b>76</b></td><td class="saved"><span class="mobile-label">Saved</span><b>4</b></td><td class="links" rowspan="1"><a class="download gif" href="gifs/vaporous-solvent-ca-75c-520g.gif" download aria-label="Download Vaporous Solvent, 520 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P098-11b298297c76.solution" download aria-label="Download Vaporous Solvent, 520 gold, SOLUTION" >Solution</a></td></tr>
+</tbody>
+<tbody data-key="verdigris-glaze-cg" data-puzzle="Verdigris Glaze" data-cycles="75" data-cost="895" data-area="160" data-win="CG CA CX">
+<tr data-category="CG"><th class="machine" scope="rowgroup" rowspan="3">
+<a class="play" href="gifs/verdigris-glaze-cg-75c-895g.gif" aria-label="Play Verdigris Glaze, 895 gold"><svg class="icon" aria-hidden="true"><use href="#play-mark"/></svg><span>Verdigris Glaze</span></a>
+<a class="origin" href="https://zlbb.faendir.com/puzzles/P302/records" aria-label="Verdigris Glaze leaderboard, Journal CVIII · issue X" target="_blank" rel="noopener">Journal CVIII · issue X</a>
+<span class="machine-stats">75 cycles · 895 gold · 160 area</span></th><th class="metric" scope="row"><span class="tag CG">CG</span> <span class="unit">Gold</span></th><td class="listed"><span class="mobile-label">Listed</span><b>1,100</b></td><td class="ours"><span class="mobile-label">Ours</span><b>895</b></td><td class="saved"><span class="mobile-label">Saved</span><b>205</b></td><td class="links" rowspan="3"><a class="download gif" href="gifs/verdigris-glaze-cg-75c-895g.gif" download aria-label="Download Verdigris Glaze, 895 gold, GIF" >GIF</a> <a class="download solution" href="solutions/P302.solution" download aria-label="Download Verdigris Glaze, 895 gold, SOLUTION" >Solution</a></td></tr>
+<tr data-category="CA"><th class="metric" scope="row"><span class="tag CA">CA</span> <span class="unit">Area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>264</b></td><td class="ours"><span class="mobile-label">Ours</span><b>160</b></td><td class="saved"><span class="mobile-label">Saved</span><b>104</b></td></tr>
+<tr data-category="CX"><th class="metric" scope="row"><span class="tag CX">CX</span> <span class="unit">Gold × area</span></th><td class="listed"><span class="mobile-label">Listed</span><b>290,400</b></td><td class="ours"><span class="mobile-label">Ours</span><b>143,200</b></td><td class="saved"><span class="mobile-label">Saved</span><b>147,200</b></td></tr>
+</tbody>
+</table>
+</section>
 <div id="empty" hidden>No matching machines. <button type="button" id="reset">Clear filters</button></div>
 </section>
 <section class="viewer" id="player" aria-label="Selected solution" tabindex="-1">
@@ -161,16 +185,13 @@
 <a class="download solution" href="solutions/w3728200145.solution" download aria-label="Download Roshambonite, 330 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">11 arms <span>·</span> 503 instructions <span>·</span> 57 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Finish</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Cycles</th><td>61</td><td>57</td><td>4</td></tr></tbody></table></div>
-<a class="back" href="#solutions">View solution table</a>
+<dl class="compare"><div><dt>Cycles</dt><dd>61 to 57</dd><dd>Saved 4</dd></div></dl></div>
+<a class="back" href="#solutions">View solution tables</a>
 </section>
 </div>
 <section id="scoring">
 <div><h2>How the scores compare</h2>
-<p>Cycles count the time to deliver the full quota. A faster finish counts once. At equal Cycles, a machine can beat more than one tiebreak.</p></div>
+<p>Cycles count the time to deliver the full quota. A faster finish counts once. At equal Cycles, each winning metric has its own row. Saved is the listed value minus the new value.</p></div>
 <dl><div><dt><span class="tag CG">CG</span></dt><dd>Lower gold, then smaller area.</dd></div><div><dt><span class="tag CA">CA</span></dt><dd>Smaller area, then lower gold.</dd></div><div><dt><span class="tag CX">CX</span></dt><dd>Lower gold × area.</dd></div></dl>
 <div><h2>About the replays</h2><p>All 17 machines reached victory in the Steam game. The previews play from startup. Download the original game GIF or the original solver file for each machine.</p></div>
 </section>
@@ -189,10 +210,7 @@
 <a class="download solution" href="solutions/w3728200145.solution" download aria-label="Download Roshambonite, 330 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">11 arms <span>·</span> 503 instructions <span>·</span> 57 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Finish</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Cycles</th><td>61</td><td>57</td><td>4</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Cycles</dt><dd>61 to 57</dd><dd>Saved 4</dd></div></dl></template>
 <template data-replay="welding-thermite-cycles"><div class="replay-heading">
 <div><p class="eyebrow">Journal XCIX · issue VI · Cabinet</p><h2 id="selected-name">Welding Thermite</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P094/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -205,10 +223,7 @@
 <a class="download solution" href="solutions/P094.solution" download aria-label="Download Welding Thermite, 440 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">9 arms <span>·</span> 663 instructions <span>·</span> 111 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Finish</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Cycles</th><td>128</td><td>111</td><td>17</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Cycles</dt><dd>128 to 111</dd><dd>Saved 17</dd></div></dl></template>
 <template data-replay="inductive-foil-cycles"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue VI</p><h2 id="selected-name">Inductive Foil</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P280/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -221,10 +236,7 @@
 <a class="download solution" href="solutions/P280.solution" download aria-label="Download Inductive Foil, 755 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">19 arms <span>·</span> 1,528 instructions <span>·</span> 158 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Finish</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Cycles</th><td>166</td><td>158</td><td>8</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Cycles</dt><dd>166 to 158</dd><dd>Saved 8</dd></div></dl></template>
 <template data-replay="brazing-silver-cycles"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue XII</p><h2 id="selected-name">Brazing Silver</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P310/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -237,10 +249,7 @@
 <a class="download solution" href="solutions/P310.solution" download aria-label="Download Brazing Silver, 1,400 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">31 arms <span>·</span> 674 instructions <span>·</span> 38 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Finish</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Cycles</th><td>39</td><td>38</td><td>1</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Cycles</dt><dd>39 to 38</dd><dd>Saved 1</dd></div></dl></template>
 <template data-replay="vanishing-material-cycles"><div class="replay-heading">
 <div><p class="eyebrow">Journal XCIX · issue IX · Cabinet</p><h2 id="selected-name">Vanishing Material</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P105/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -253,10 +262,7 @@
 <a class="download solution" href="solutions/P105.solution" download aria-label="Download Vanishing Material, 400 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">8 arms <span>·</span> 649 instructions <span>·</span> 118 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Finish</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Cycles</th><td>119</td><td>118</td><td>1</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Cycles</dt><dd>119 to 118</dd><dd>Saved 1</dd></div></dl></template>
 <template data-replay="gilding-wax-ca"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue V</p><h2 id="selected-name">Gilding Wax</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P279/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -269,10 +275,7 @@
 <a class="download solution" href="solutions/P279-ae8c6a79746f.solution" download aria-label="Download Gilding Wax, 520 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">14 arms <span>·</span> 420 instructions <span>·</span> 50 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Area</th><td>107</td><td>94</td><td>13</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Area</dt><dd>107 to 94</dd><dd>Saved 13</dd></div></dl></template>
 <template data-replay="gilding-wax-cg"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue V</p><h2 id="selected-name">Gilding Wax</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P279/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -285,10 +288,7 @@
 <a class="download solution" href="solutions/P279.solution" download aria-label="Download Gilding Wax, 470 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">14 arms <span>·</span> 410 instructions <span>·</span> 50 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Gold</th><td>585</td><td>470</td><td>115</td></tr><tr><th scope="row">Gold × area</th><td>62,595</td><td>45,120</td><td>17,475</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Gold</dt><dd>585 to 470</dd><dd>Saved 115</dd></div><div><dt>Gold × area</dt><dd>62,595 to 45,120</dd><dd>Saved 17,475</dd></div></dl></template>
 <template data-replay="glitra-paint-cg"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue V</p><h2 id="selected-name">Glitra Paint</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P275/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -301,10 +301,7 @@
 <a class="download solution" href="solutions/P275.solution" download aria-label="Download Glitra Paint, 705 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">18 arms <span>·</span> 331 instructions <span>·</span> 34 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Gold</th><td>1,880</td><td>705</td><td>1,175</td></tr><tr><th scope="row">Area</th><td>400</td><td>139</td><td>261</td></tr><tr><th scope="row">Gold × area</th><td>780,200</td><td>97,995</td><td>682,205</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Gold</dt><dd>1,880 to 705</dd><dd>Saved 1,175</dd></div><div><dt>Area</dt><dd>400 to 139</dd><dd>Saved 261</dd></div><div><dt>Gold × area</dt><dd>780,200 to 97,995</dd><dd>Saved 682,205</dd></div></dl></template>
 <template data-replay="grindstone-cg"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue XI</p><h2 id="selected-name">Grindstone</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P305/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -317,10 +314,7 @@
 <a class="download solution" href="solutions/P305.solution" download aria-label="Download Grindstone, 925 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">27 arms <span>·</span> 618 instructions <span>·</span> 31 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Gold</th><td>1,045</td><td>925</td><td>120</td></tr><tr><th scope="row">Gold × area</th><td>170,335</td><td>160,950</td><td>9,385</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Gold</dt><dd>1,045 to 925</dd><dd>Saved 120</dd></div><div><dt>Gold × area</dt><dd>170,335 to 160,950</dd><dd>Saved 9,385</dd></div></dl></template>
 <template data-replay="high-explosive-ca"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue IV</p><h2 id="selected-name">High Explosive</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P271/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -333,10 +327,7 @@
 <a class="download solution" href="solutions/P271-12e08d725ea7.solution" download aria-label="Download High Explosive, 1,405 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">30 arms <span>·</span> 551 instructions <span>·</span> 44 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Area</th><td>232</td><td>210</td><td>22</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Area</dt><dd>232 to 210</dd><dd>Saved 22</dd></div></dl></template>
 <template data-replay="metal-division-cg"><div class="replay-heading">
 <div><p class="eyebrow">De Re Metallica · Chapter II</p><h2 id="selected-name">Metal Division</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P208/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -349,10 +340,7 @@
 <a class="download solution" href="solutions/P208.solution" download aria-label="Download Metal Division, 360 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">12 arms <span>·</span> 117 instructions <span>·</span> 17 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Gold</th><td>420</td><td>360</td><td>60</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Gold</dt><dd>420 to 360</dd><dd>Saved 60</dd></div></dl></template>
 <template data-replay="mild-steel-ca"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue XI</p><h2 id="selected-name">Mild Steel</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P308/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -365,10 +353,7 @@
 <a class="download solution" href="solutions/P308-5992250e3e0e.solution" download aria-label="Download Mild Steel, 1,060 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">28 arms <span>·</span> 486 instructions <span>·</span> 50 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Area</th><td>180</td><td>155</td><td>25</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Area</dt><dd>180 to 155</dd><dd>Saved 25</dd></div></dl></template>
 <template data-replay="mild-steel-cx"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue XI</p><h2 id="selected-name">Mild Steel</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P308/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -381,10 +366,7 @@
 <a class="download solution" href="solutions/P308.solution" download aria-label="Download Mild Steel, 1,040 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">28 arms <span>·</span> 486 instructions <span>·</span> 50 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Gold × area</th><td>168,300</td><td>163,280</td><td>5,020</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Gold × area</dt><dd>168,300 to 163,280</dd><dd>Saved 5,020</dd></div></dl></template>
 <template data-replay="potent-potables-cg"><div class="replay-heading">
 <div><p class="eyebrow">Tournament 2020 · week 1</p><h2 id="selected-name">Potent Potables</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/w2501727721/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -397,10 +379,7 @@
 <a class="download solution" href="solutions/w2501727721.solution" download aria-label="Download Potent Potables, 370 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">10 arms <span>·</span> 225 instructions <span>·</span> 28 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Gold</th><td>425</td><td>370</td><td>55</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Gold</dt><dd>425 to 370</dd><dd>Saved 55</dd></div></dl></template>
 <template data-replay="rosewater-cg"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue VII</p><h2 id="selected-name">Rosewater</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P285/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -413,10 +392,7 @@
 <a class="download solution" href="solutions/P285.solution" download aria-label="Download Rosewater, 745 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">21 arms <span>·</span> 621 instructions <span>·</span> 51 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Gold</th><td>1,550</td><td>745</td><td>805</td></tr><tr><th scope="row">Area</th><td>357</td><td>163</td><td>194</td></tr><tr><th scope="row">Gold × area</th><td>553,350</td><td>121,435</td><td>431,915</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Gold</dt><dd>1,550 to 745</dd><dd>Saved 805</dd></div><div><dt>Area</dt><dd>357 to 163</dd><dd>Saved 194</dd></div><div><dt>Gold × area</dt><dd>553,350 to 121,435</dd><dd>Saved 431,915</dd></div></dl></template>
 <template data-replay="vaporous-solvent-ca"><div class="replay-heading">
 <div><p class="eyebrow">Journal XCIX · issue VII</p><h2 id="selected-name">Vaporous Solvent</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P098/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -429,10 +405,7 @@
 <a class="download solution" href="solutions/P098-11b298297c76.solution" download aria-label="Download Vaporous Solvent, 520 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">14 arms <span>·</span> 578 instructions <span>·</span> 75 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Area</th><td>80</td><td>76</td><td>4</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Area</dt><dd>80 to 76</dd><dd>Saved 4</dd></div></dl></template>
 <template data-replay="verdigris-glaze-cg"><div class="replay-heading">
 <div><p class="eyebrow">Journal CVIII · issue X</p><h2 id="selected-name">Verdigris Glaze</h2></div>
 <a class="board" href="https://zlbb.faendir.com/puzzles/P302/records" target="_blank" rel="noopener">Leaderboard</a></div>
@@ -445,9 +418,6 @@
 <a class="download solution" href="solutions/P302.solution" download aria-label="Download Verdigris Glaze, 895 gold, SOLUTION" ><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Solution</a>
 </div>
 <p class="program">21 arms <span>·</span> 732 instructions <span>·</span> 75 cycles</p>
-<table class="compare" aria-label="December 2026 leaderboard comparison">
-<thead><tr><th scope="col">Tiebreak</th>
-<th scope="col">Listed</th><th scope="col">Ours</th><th scope="col">Saved</th></tr></thead>
-<tbody><tr><th scope="row">Gold</th><td>1,100</td><td>895</td><td>205</td></tr><tr><th scope="row">Area</th><td>264</td><td>160</td><td>104</td></tr><tr><th scope="row">Gold × area</th><td>290,400</td><td>143,200</td><td>147,200</td></tr></tbody></table></template>
+<dl class="compare"><div><dt>Gold</dt><dd>1,100 to 895</dd><dd>Saved 205</dd></div><div><dt>Area</dt><dd>264 to 160</dd><dd>Saved 104</dd></div><div><dt>Gold × area</dt><dd>290,400 to 143,200</dd><dd>Saved 147,200</dd></div></dl></template>
 </body>
 </html>
