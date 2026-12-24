@@ -2,43 +2,6 @@
   "comparison_utc": "2026-12-22",
   "solutions": [
     {
-      "slug": "roshambonite-cycles",
-      "id": "w3728200145",
-      "puzzle": "Roshambonite",
-      "source": "Tournament 2026 · week 4",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/w3728200145/records",
-      "categories": [
-        "Cycles"
-      ],
-      "cost": 330,
-      "cycles": 57,
-      "area": 129,
-      "instructions": 503,
-      "arms": 11,
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "local": [
-            57
-          ],
-          "listed": [
-            61
-          ]
-        }
-      ],
-      "solution": "solutions/w3728200145.solution",
-      "gif": "gifs/roshambonite-cycles-57c-330g.gif",
-      "preview": "previews/roshambonite-cycles.mp4",
-      "frames": 345,
-      "duration_ms": 10350,
-      "gif_bytes": 8777467,
-      "preview_bytes": 2889591,
-      "gif_sha256": "2bb5770cc0b91d2170ad52c014543c88e82038e4ad1e865a766ffaa31f681751",
-      "preview_sha256": "566c42bb06f14788f6085cd3c9e70338110309ee67be917dc1ece9df3aab404e",
-      "solution_sha256": "67a169cad808e3a41678379d548466bcb73bc6829f374bb62cc4b683d3be32c5"
-    },
-    {
       "slug": "welding-thermite-cycles",
       "id": "P094",
       "puzzle": "Welding Thermite",
@@ -76,41 +39,41 @@
       "solution_sha256": "1ceff410c12e62c35f418a9e311e4367fc27d0ee6c72272fcbc2edb4921499fb"
     },
     {
-      "slug": "inductive-foil-cycles",
-      "id": "P280",
-      "puzzle": "Inductive Foil",
-      "source": "Journal CVIII · issue VI",
+      "slug": "roshambonite-cycles",
+      "id": "w3728200145",
+      "puzzle": "Roshambonite",
+      "source": "Tournament 2026 · week 4",
       "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P280/records",
+      "board": "https://zlbb.faendir.com/puzzles/w3728200145/records",
       "categories": [
         "Cycles"
       ],
-      "cost": 755,
-      "cycles": 158,
-      "area": 174,
-      "instructions": 1528,
-      "arms": 19,
+      "cost": 330,
+      "cycles": 57,
+      "area": 129,
+      "instructions": 503,
+      "arms": 11,
       "scorecards": [
         {
           "category": "Cycles",
           "local": [
-            158
+            57
           ],
           "listed": [
-            166
+            61
           ]
         }
       ],
-      "solution": "solutions/P280.solution",
-      "gif": "gifs/inductive-foil-cycles-158c-755g.gif",
-      "preview": "previews/inductive-foil-cycles.mp4",
-      "frames": 951,
-      "duration_ms": 28530,
-      "gif_bytes": 23332602,
-      "preview_bytes": 7832751,
-      "gif_sha256": "3c2a8c4a9629e001e27bbd37bb1ada80fee351de3de42b37edb13242b6a0d1b0",
-      "preview_sha256": "9d0425f3a49c1241d8e7deb109dec1355e6977db635867a9453e5db1d07f9d53",
-      "solution_sha256": "3e7eaad935d296b35a7be1f392adf2756e39ba7840b356b5660fcccc4ef61691"
+      "solution": "solutions/w3728200145.solution",
+      "gif": "gifs/roshambonite-cycles-57c-330g.gif",
+      "preview": "previews/roshambonite-cycles.mp4",
+      "frames": 345,
+      "duration_ms": 10350,
+      "gif_bytes": 8777467,
+      "preview_bytes": 2889591,
+      "gif_sha256": "2bb5770cc0b91d2170ad52c014543c88e82038e4ad1e865a766ffaa31f681751",
+      "preview_sha256": "566c42bb06f14788f6085cd3c9e70338110309ee67be917dc1ece9df3aab404e",
+      "solution_sha256": "67a169cad808e3a41678379d548466bcb73bc6829f374bb62cc4b683d3be32c5"
     },
     {
       "slug": "brazing-silver-cycles",
@@ -279,73 +242,6 @@
       "gif_sha256": "8056fc53ea51eb6ab251b96c32577760b65284720983617a571c759130f7ef44",
       "preview_sha256": "18538374e9d9f25eeaf814d742aa76bdea84d8fd25a02728c4f6d6d1acbf687e",
       "solution_sha256": "a5b69c14a6496799f2c7461d1e5062030c350e9fbb244e041efd25decc1095b3"
-    },
-    {
-      "slug": "glitra-paint-cg",
-      "id": "P275",
-      "puzzle": "Glitra Paint",
-      "source": "Journal CVIII · issue V",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P275/records",
-      "categories": [
-        "CG",
-        "CA",
-        "CX"
-      ],
-      "cost": 705,
-      "cycles": 34,
-      "area": 139,
-      "instructions": 331,
-      "arms": 18,
-      "scorecards": [
-        {
-          "category": "CG",
-          "local": [
-            34,
-            705,
-            139
-          ],
-          "listed": [
-            34,
-            1880,
-            415
-          ]
-        },
-        {
-          "category": "CA",
-          "local": [
-            34,
-            139,
-            705
-          ],
-          "listed": [
-            34,
-            400,
-            2040
-          ]
-        },
-        {
-          "category": "CX",
-          "local": [
-            34,
-            97995
-          ],
-          "listed": [
-            34,
-            780200
-          ]
-        }
-      ],
-      "solution": "solutions/P275.solution",
-      "gif": "gifs/glitra-paint-cg-34c-705g.gif",
-      "preview": "previews/glitra-paint-cg.mp4",
-      "frames": 207,
-      "duration_ms": 6210,
-      "gif_bytes": 7096110,
-      "preview_bytes": 2065285,
-      "gif_sha256": "ac5f8d670d88bdcc6e88f949024f138ab9fe973d4fa0c825639f5834b3144383",
-      "preview_sha256": "2436768ba9748ca7c40d9947538334345f3a95c33806079aed3e50f0e97e04e1",
-      "solution_sha256": "fea12aff8a823e28eb1e6e81bfa284b1bd31c6ceb74c2de8f8e80070f45c4a83"
     },
     {
       "slug": "grindstone-cg",
@@ -602,73 +498,6 @@
       "gif_sha256": "f3610f2982c42cce22c9b32c422536b1f80337bc58c2fee97801dd9536fa07fb",
       "preview_sha256": "5e4a450f6bcdd27d147858cfa231110987ffda237a3c749d86530a75567d82c7",
       "solution_sha256": "36f953ac5987db0a8c5918f4fdd535aeedd4b58ae848fc0f75e29244c17ff7b6"
-    },
-    {
-      "slug": "rosewater-cg",
-      "id": "P285",
-      "puzzle": "Rosewater",
-      "source": "Journal CVIII · issue VII",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P285/records",
-      "categories": [
-        "CG",
-        "CA",
-        "CX"
-      ],
-      "cost": 745,
-      "cycles": 51,
-      "area": 163,
-      "instructions": 621,
-      "arms": 21,
-      "scorecards": [
-        {
-          "category": "CG",
-          "local": [
-            51,
-            745,
-            163
-          ],
-          "listed": [
-            51,
-            1550,
-            357
-          ]
-        },
-        {
-          "category": "CA",
-          "local": [
-            51,
-            163,
-            745
-          ],
-          "listed": [
-            51,
-            357,
-            1550
-          ]
-        },
-        {
-          "category": "CX",
-          "local": [
-            51,
-            121435
-          ],
-          "listed": [
-            51,
-            553350
-          ]
-        }
-      ],
-      "solution": "solutions/P285.solution",
-      "gif": "gifs/rosewater-cg-51c-745g.gif",
-      "preview": "previews/rosewater-cg.mp4",
-      "frames": 309,
-      "duration_ms": 9270,
-      "gif_bytes": 5960502,
-      "preview_bytes": 2294598,
-      "gif_sha256": "494087cf3494e9d5530a159bec0f6de69334d98535216705a7b98b6b8a481569",
-      "preview_sha256": "daa69374ac52301d64289fac3858b7692f13e5a3d81f43f0d2a4fddaf0434d2e",
-      "solution_sha256": "f9ef6df7d84db5819b251a18b5a7b37b8494e254a58c4a62eaa1f77ac47bcc46"
     },
     {
       "slug": "vaporous-solvent-ca",
