@@ -500,6 +500,73 @@
       "solution_sha256": "36f953ac5987db0a8c5918f4fdd535aeedd4b58ae848fc0f75e29244c17ff7b6"
     },
     {
+      "slug": "rosewater-cg",
+      "id": "P285",
+      "puzzle": "Rosewater",
+      "source": "Journal CVIII · issue VII",
+      "kind": "NORMAL",
+      "board": "https://zlbb.faendir.com/puzzles/P285/records",
+      "categories": [
+        "CG",
+        "CA",
+        "CX"
+      ],
+      "cost": 785,
+      "cycles": 51,
+      "area": 155,
+      "instructions": 642,
+      "arms": 21,
+      "scorecards": [
+        {
+          "category": "CG",
+          "local": [
+            51,
+            785,
+            155
+          ],
+          "listed": [
+            51,
+            1550,
+            357
+          ]
+        },
+        {
+          "category": "CA",
+          "local": [
+            51,
+            155,
+            785
+          ],
+          "listed": [
+            51,
+            357,
+            1550
+          ]
+        },
+        {
+          "category": "CX",
+          "local": [
+            51,
+            121675
+          ],
+          "listed": [
+            51,
+            553350
+          ]
+        }
+      ],
+      "solution": "solutions/P285.solution",
+      "gif": "gifs/rosewater-cg-51c-785g.gif",
+      "preview": "previews/rosewater-cg.mp4",
+      "frames": 309,
+      "duration_ms": 9270,
+      "gif_bytes": 6049296,
+      "preview_bytes": 2316892,
+      "gif_sha256": "fcf89aad2fbcfff7878c175add67753c99b1886bb52312e6e67400346bf20072",
+      "preview_sha256": "4039b5de87dbbcbd1f85959bb32caf98e9af2e083de0d115abd723664cfc5034",
+      "solution_sha256": "fb381d06d47c3c268c1378e6a9b83e5efe9d5448c69362893c8be2fc59903ffc"
+    },
+    {
       "slug": "vaporous-solvent-ca",
       "id": "P098",
       "puzzle": "Vaporous Solvent",

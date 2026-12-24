@@ -2,9 +2,9 @@
 
 [Replay table](https://tw33dl3dee.github.io/omsolve-llm/) · [Download all original solutions](solutions.zip) · [Results](results.json) · [Checksums](SHA256SUMS.txt)
 
-14 machines on 12 puzzles beat the [ZLBB](https://zlbb.faendir.com/) listings archived on 22 December 2026. The comparisons below use those dated records.
+15 machines on 13 puzzles beat the [ZLBB](https://zlbb.faendir.com/) listings archived on 22 December 2026. The comparisons below use those dated records.
 
-**Correction.** On 24 December we withdrew three machines. Rosewater used three Disposal glyphs. Glitra Paint and Inductive Foil used three and two Proliferation glyphs respectively. Only one of each is allowed. [Part limits](https://github.com/zachtronics-leaderboards/zachtronics-leaderboard-bot/blob/2a95e8af729b8f5bf7f4c057f92cd533e32aea57/src/main/kotlin/com/faendir/zachtronics/bot/om/validation/validation.kt#L132-L143)
+**Correction.** On 24 December we withdrew three machines. Rosewater used three Disposal glyphs. Glitra Paint and Inductive Foil used three and two Proliferation glyphs respectively. Only one of each is allowed. We replaced Rosewater and recorded the corrected program in the installed game. [Part limits](https://github.com/zachtronics-leaderboards/zachtronics-leaderboard-bot/blob/2a95e8af729b8f5bf7f4c057f92cd533e32aea57/src/main/kotlin/com/faendir/zachtronics/bot/om/validation/validation.kt#L132-L143)
 
 ## Primary Cycles improvements
 
@@ -17,7 +17,7 @@
 
 ## Tiebreaker improvements
 
-10 machines earned 14 wins at the same Cycles as their respective records. Each line compares one metric.
+11 machines earned 17 wins at the same Cycles as their respective records. Each line compares one metric.
 
 | Puzzle | Source | Cycles | Gold | Area | Instructions | Metric | Listed | Ours | Saved | Files |
 |---|---|---:|---:|---:|---:|---|---:|---:|---:|---|
@@ -31,6 +31,9 @@
 | [Mild Steel](https://zlbb.faendir.com/puzzles/P308/records) | Journal CVIII · issue XI | 50 | 1,060 | 155 | 486 | CA · Area | 180 | 155 | **25** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#mild-steel-ca) · [GIF](gifs/mild-steel-ca-50c-1060g.gif) · [Solution](solutions/P308-5992250e3e0e.solution) |
 | [Mild Steel](https://zlbb.faendir.com/puzzles/P308/records) | Journal CVIII · issue XI | 50 | 1,040 | 157 | 486 | CX · Gold × area | 168,300 | 163,280 | **5,020** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#mild-steel-cx) · [GIF](gifs/mild-steel-cx-50c-1040g.gif) · [Solution](solutions/P308.solution) |
 | [Potent Potables](https://zlbb.faendir.com/puzzles/w2501727721/records) | Tournament 2020 · week 1 | 28 | 370 | 131 | 225 | CG · Gold | 425 | 370 | **55** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#potent-potables-cg) · [GIF](gifs/potent-potables-cg-28c-370g.gif) · [Solution](solutions/w2501727721.solution) |
+| [Rosewater](https://zlbb.faendir.com/puzzles/P285/records) | Journal CVIII · issue VII | 51 | 785 | 155 | 642 | CG · Gold | 1,550 | 785 | **765** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#rosewater-cg) · [GIF](gifs/rosewater-cg-51c-785g.gif) · [Solution](solutions/P285.solution) |
+| [Rosewater](https://zlbb.faendir.com/puzzles/P285/records) | Journal CVIII · issue VII | 51 | 785 | 155 | 642 | CA · Area | 357 | 155 | **202** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#rosewater-cg) · [GIF](gifs/rosewater-cg-51c-785g.gif) · [Solution](solutions/P285.solution) |
+| [Rosewater](https://zlbb.faendir.com/puzzles/P285/records) | Journal CVIII · issue VII | 51 | 785 | 155 | 642 | CX · Gold × area | 553,350 | 121,675 | **431,675** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#rosewater-cg) · [GIF](gifs/rosewater-cg-51c-785g.gif) · [Solution](solutions/P285.solution) |
 | [Vaporous Solvent](https://zlbb.faendir.com/puzzles/P098/records) | Journal XCIX · issue VII | 75 | 520 | 76 | 578 | CA · Area | 80 | 76 | **4** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#vaporous-solvent-ca) · [GIF](gifs/vaporous-solvent-ca-75c-520g.gif) · [Solution](solutions/P098-11b298297c76.solution) |
 | [Verdigris Glaze](https://zlbb.faendir.com/puzzles/P302/records) | Journal CVIII · issue X | 75 | 895 | 160 | 732 | CG · Gold | 1,100 | 895 | **205** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#verdigris-glaze-cg) · [GIF](gifs/verdigris-glaze-cg-75c-895g.gif) · [Solution](solutions/P302.solution) |
 | [Verdigris Glaze](https://zlbb.faendir.com/puzzles/P302/records) | Journal CVIII · issue X | 75 | 895 | 160 | 732 | CA · Area | 264 | 160 | **104** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#verdigris-glaze-cg) · [GIF](gifs/verdigris-glaze-cg-75c-895g.gif) · [Solution](solutions/P302.solution) |
@@ -42,7 +45,7 @@ Cycles measure completion of the required quota. A strictly faster finish counts
 
 ## Replay files
 
-The solutions were designed with Codex and solver tools. Each original program was checked with [omsim](https://github.com/ianh/omsim) and run to victory in the unmodified Steam game. The commercial game and puzzle definitions are not included. The GIFs were captured with the installed game’s own recorder, using a local .NET host to set the range from startup through the last delivery. All six controls in automatic mode matched the original Steam exports byte for byte. The site uses smaller, seekable MP4 previews of the GIFs.
+The solutions were designed with Codex and solver tools. Every program was checked with [omsim](https://github.com/ianh/omsim) and reached the required quota in the installed game. For the repaired Rosewater replay, a private copy carried the scores measured by omsim. The game recorder independently credited six products. The download contains the original solver program without stored scores. The commercial game and puzzle definitions are not included. The GIFs were captured with the installed game’s own recorder, using a local .NET host to set the range from startup through the last delivery. All six controls in automatic mode matched the original Steam exports byte for byte. The site uses smaller, seekable MP4 previews of the GIFs.
 
 Every .solution is the original solver file. Its scores are in the tables and JSON. The files use the canonical puzzle identifiers. In particular [Metal Division](solutions/P208.solution) targets the Chapter II puzzle P208. To load a tournament solution as a custom puzzle, obtain its matching definition via the puzzle link above and use the indicated filename stem for the puzzle file. Roshambonite uses `w3728200145.puzzle` and Potent Potables uses `w2501727721.puzzle`. Back up existing saves before importing and use a free slot.
 
