@@ -338,6 +338,47 @@
       "solution_sha256": "12e08d725ea755a495f4a52e2bcc552401d15ffe7267040c9b93865f409bf115"
     },
     {
+      "slug": "inductive-foil-cg",
+      "id": "P280",
+      "puzzle": "Inductive Foil",
+      "source": "Journal CVIII · issue VI",
+      "kind": "NORMAL",
+      "board": "https://zlbb.faendir.com/puzzles/P280/records",
+      "categories": [
+        "CG"
+      ],
+      "cost": 530,
+      "cycles": 166,
+      "area": 156,
+      "instructions": 1167,
+      "arms": 15,
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            166,
+            540,
+            122
+          ],
+          "local": [
+            166,
+            530,
+            156
+          ]
+        }
+      ],
+      "solution": "solutions/P280.solution",
+      "gif": "gifs/inductive-foil-cg-166c-530g.gif",
+      "preview": "previews/inductive-foil-cg.mp4",
+      "frames": 999,
+      "duration_ms": 29970,
+      "gif_bytes": 18095219,
+      "preview_bytes": 6294786,
+      "gif_sha256": "6b16c5f34e021b01e88d6b5176a3847817549e034a65ed7f68d37820125380d3",
+      "preview_sha256": "a6cc8edbbd58972b3839b4ed6c47e55a798033116651460eb96cd373000b64c2",
+      "solution_sha256": "23b65736edaa30c0d71e19d79197f84db7cb011e8cc42e56c1a8dfe3d3133216"
+    },
+    {
       "slug": "metal-division-cg",
       "id": "P208",
       "puzzle": "Metal Division",
