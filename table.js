@@ -76,10 +76,11 @@
   // The puzzle and downloads span the visible metric rows of one machine.
   // Move both cells when a filter hides the original first metric.
   function filterGroup(group, term) {
-    const matches = searchText(group).includes(term);
+    const matches = searchText(group).includes(term) &&
+      (category !== 'New' || group.hasAttribute('data-new'));
     const lines = Array.from(group.rows);
     for (const line of lines) {
-      line.hidden = category !== 'All' && line.dataset.category !== category;
+      line.hidden = category !== 'All' && category !== 'New' && line.dataset.category !== category;
     }
     const shown = lines.filter(line => !line.hidden);
     group.hidden = !matches || shown.length === 0;
@@ -113,7 +114,7 @@
     }
     $('#empty').hidden = !!visible.length;
     $('#count').textContent = visible.length + (visible.length === 1 ? ' solution' : ' solutions');
-    if (visible.length && current.hidden) select(visible[0]);
+    if (visible.length && current.hidden) select(visible[0], false, category !== 'New');
     if (visible.length === 0) selected.querySelector('video').pause();
     for (const btn of filters) btn.setAttribute('aria-pressed', String(btn.dataset.filter === category));
   }
@@ -126,14 +127,29 @@
       select(row, true);
     });
   }
-  for (const btn of filters) btn.addEventListener('click', () => {
-    category = btn.dataset.filter;
+  const filterBy = (value) => {
+    category = value;
     filter();
-  });
+    if (history.replaceState && (value === 'New' || location.hash === '#new')) {
+      const hash = value === 'New' ? '#new' : '#' + current.dataset.key;
+      try { history.replaceState(null, '', hash); } catch (err) { /* Local copy. */ }
+    }
+  };
+  for (const btn of filters) btn.addEventListener('click', () => filterBy(btn.dataset.filter));
+  const latest = $('#latest');
+  if (latest) {
+    latest.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      query.value = '';
+      filterBy('New');
+      $('.filter[data-filter="New"]').focus({preventScroll: true});
+    });
+    latest.href = '#new';
+  }
   $('#reset').addEventListener('click', () => {
     query.value = '';
-    category = 'All';
-    filter();
+    filterBy('All');
     query.focus();
   });
   query.addEventListener('input', filter);
@@ -152,6 +168,11 @@
     }
   });
   const checkHash = () => {
+    if (location.hash === '#new') {
+      query.value = '';
+      filterBy('New');
+      return;
+    }
     const match = locate(location.hash.slice(1));
     if (!match) return;
     if (match.hidden) {
@@ -163,7 +184,8 @@
   };
   $('#tools').hidden = false;
   const initial = locate(location.hash.slice(1));
-  if (initial && initial !== current) select(initial, false, false);
+  if (location.hash === '#new') filterBy('New');
+  else if (initial && initial !== current) select(initial, false, false);
   else showClip(false);
   window.addEventListener('hashchange', checkHash);
 })();

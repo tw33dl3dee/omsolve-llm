@@ -1,5 +1,13 @@
 {
-  "comparison_utc": "2026-12-22",
+  "comparison_utc": "2026-12-27",
+  "new_solutions": [
+    "bandage-thread-cg",
+    "grenade-pellet-ca",
+    "leaching-agent-cg",
+    "vermilion-pigment-cg",
+    "via-media-ca",
+    "storm-sensing-potion-cg"
+  ],
   "solutions": [
     {
       "slug": "welding-thermite-cycles",
@@ -60,7 +68,7 @@
             57
           ],
           "listed": [
-            61
+            60
           ]
         }
       ],
@@ -148,6 +156,73 @@
       "gif_sha256": "6a784c887583ec04f624998a9c8a8256d59f536f6bdf21fdb4916610cdb8c175",
       "preview_sha256": "9250d5c2a6d739724df231f4b130d30dac6e18484f3cd30941f08aa0ec730913",
       "solution_sha256": "6c7ca5997327c672da0140780f99f593b950a832fd8fa6ab281761e9615a97e2"
+    },
+    {
+      "area": 224,
+      "arms": 19,
+      "board": "https://zlbb.faendir.com/puzzles/P248/records",
+      "categories": [
+        "CG",
+        "CA",
+        "CX"
+      ],
+      "cost": 835,
+      "cycles": 50,
+      "duration_ms": 9090,
+      "frames": 303,
+      "gif": "gifs/bandage-thread-cg-50c-835g.gif",
+      "gif_bytes": 8739168,
+      "gif_sha256": "1e6aa56870cc2c7c48f043c7771946ecc019529ab2e97f5428138e7afaaccad4",
+      "id": "P248",
+      "instructions": 518,
+      "kind": "POLYMER_HEIGHT",
+      "preview": "previews/bandage-thread-cg.mp4",
+      "preview_bytes": 2931350,
+      "preview_sha256": "4784d7a57578cea5407c0403a1c32c885d36194f4c33ceb24ddb136617f3bb6c",
+      "puzzle": "Bandage Thread",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            50,
+            865,
+            272
+          ],
+          "local": [
+            50,
+            835,
+            224
+          ]
+        },
+        {
+          "category": "CA",
+          "listed": [
+            50,
+            272,
+            865
+          ],
+          "local": [
+            50,
+            224,
+            835
+          ]
+        },
+        {
+          "category": "CX",
+          "listed": [
+            50,
+            235280
+          ],
+          "local": [
+            50,
+            187040
+          ]
+        }
+      ],
+      "slug": "bandage-thread-cg",
+      "solution": "solutions/P248.solution",
+      "solution_sha256": "64effbfd0b308106d47c64549079d4cee366afca267a0e76dfb0d40a64e2cff0",
+      "source": "Journal XCIX · issue X"
     },
     {
       "slug": "gilding-wax-ca",
@@ -242,6 +317,47 @@
       "gif_sha256": "8056fc53ea51eb6ab251b96c32577760b65284720983617a571c759130f7ef44",
       "preview_sha256": "18538374e9d9f25eeaf814d742aa76bdea84d8fd25a02728c4f6d6d1acbf687e",
       "solution_sha256": "a5b69c14a6496799f2c7461d1e5062030c350e9fbb244e041efd25decc1095b3"
+    },
+    {
+      "area": 212,
+      "arms": 30,
+      "board": "https://zlbb.faendir.com/puzzles/P259/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 1370,
+      "cycles": 29,
+      "duration_ms": 5310,
+      "frames": 177,
+      "gif": "gifs/grenade-pellet-ca-29c-1370g.gif",
+      "gif_bytes": 3189110,
+      "gif_sha256": "8e184db6d72e51372660b7882992b75e04aba9c8c46bc7ac8a871b68e462dfca",
+      "id": "P259",
+      "instructions": 311,
+      "kind": "NORMAL",
+      "preview": "previews/grenade-pellet-ca.mp4",
+      "preview_bytes": 1166956,
+      "preview_sha256": "694befe04e79487ff68a0fae7aa7c7ef0445a48bd25b2647fd11abc8259fffdc",
+      "puzzle": "Grenade Pellet",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            29,
+            249,
+            900
+          ],
+          "local": [
+            29,
+            212,
+            1370
+          ]
+        }
+      ],
+      "slug": "grenade-pellet-ca",
+      "solution": "solutions/P259.solution",
+      "solution_sha256": "6e29af576bbd814436eb5fddd5c0a970898c01c222c2051eaba5981793a819a1",
+      "source": "Journal CVIII · issue I"
     },
     {
       "slug": "grindstone-cg",
@@ -377,6 +493,73 @@
       "gif_sha256": "6b16c5f34e021b01e88d6b5176a3847817549e034a65ed7f68d37820125380d3",
       "preview_sha256": "a6cc8edbbd58972b3839b4ed6c47e55a798033116651460eb96cd373000b64c2",
       "solution_sha256": "23b65736edaa30c0d71e19d79197f84db7cb011e8cc42e56c1a8dfe3d3133216"
+    },
+    {
+      "area": 233,
+      "arms": 39,
+      "board": "https://zlbb.faendir.com/puzzles/P263/records",
+      "categories": [
+        "CG",
+        "CA",
+        "CX"
+      ],
+      "cost": 1490,
+      "cycles": 35,
+      "duration_ms": 6390,
+      "frames": 213,
+      "gif": "gifs/leaching-agent-cg-35c-1490g.gif",
+      "gif_bytes": 4012583,
+      "gif_sha256": "c49ea53b098f40be57867163b2319e89630674b160ce0871605d793452ad675b",
+      "id": "P263",
+      "instructions": 409,
+      "kind": "NORMAL",
+      "preview": "previews/leaching-agent-cg.mp4",
+      "preview_bytes": 1401252,
+      "preview_sha256": "7652b0de68b64caa4d44d0b0bfe3df23ab4871d20bea6837adedaec7df51f684",
+      "puzzle": "Leaching Agent",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            35,
+            1590,
+            257
+          ],
+          "local": [
+            35,
+            1490,
+            233
+          ]
+        },
+        {
+          "category": "CA",
+          "listed": [
+            35,
+            257,
+            1590
+          ],
+          "local": [
+            35,
+            233,
+            1490
+          ]
+        },
+        {
+          "category": "CX",
+          "listed": [
+            35,
+            408630
+          ],
+          "local": [
+            35,
+            347170
+          ]
+        }
+      ],
+      "slug": "leaching-agent-cg",
+      "solution": "solutions/P263.solution",
+      "solution_sha256": "42ea3943747e49d7fb0c417576c2e714eef73d722439b21783c84f46ab436448",
+      "source": "Journal CVIII · issue II"
     },
     {
       "slug": "metal-division-cg",
@@ -608,6 +791,73 @@
       "solution_sha256": "fb381d06d47c3c268c1378e6a9b83e5efe9d5448c69362893c8be2fc59903ffc"
     },
     {
+      "area": 209,
+      "arms": 36,
+      "board": "https://zlbb.faendir.com/puzzles/P294/records",
+      "categories": [
+        "CG",
+        "CA",
+        "CX"
+      ],
+      "cost": 1450,
+      "cycles": 78,
+      "duration_ms": 14130,
+      "frames": 471,
+      "gif": "gifs/storm-sensing-potion-cg-78c-1450g.gif",
+      "gif_bytes": 18692349,
+      "gif_sha256": "97ac106e343ce6fc2499327c2295c764d744de613c38fb7f4bf55d75560d6dd5",
+      "id": "P294",
+      "instructions": 1699,
+      "kind": "NORMAL",
+      "preview": "previews/storm-sensing-potion-cg.mp4",
+      "preview_bytes": 6210354,
+      "preview_sha256": "feb71d4fd77574a74d00fc5f232c1640caab835e5daf114ed383d021a274bcfd",
+      "puzzle": "Storm-Sensing Potion",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            78,
+            1580,
+            272
+          ],
+          "local": [
+            78,
+            1450,
+            209
+          ]
+        },
+        {
+          "category": "CA",
+          "listed": [
+            78,
+            272,
+            1580
+          ],
+          "local": [
+            78,
+            209,
+            1450
+          ]
+        },
+        {
+          "category": "CX",
+          "listed": [
+            78,
+            429760
+          ],
+          "local": [
+            78,
+            303050
+          ]
+        }
+      ],
+      "slug": "storm-sensing-potion-cg",
+      "solution": "solutions/P294.solution",
+      "solution_sha256": "4485470191feec672e217cd65c8a8994f8e72f949ef0a9e6532cc39089193963",
+      "source": "Journal CVIII · issue VIII"
+    },
+    {
       "slug": "vaporous-solvent-ca",
       "id": "P098",
       "puzzle": "Vaporous Solvent",
@@ -714,6 +964,126 @@
       "gif_sha256": "841c118448e406697f9440aab16ef80aad251cb22ab49c8fdd247565510b35c8",
       "preview_sha256": "22ad07eedb4d831634aa37bc79a1d965c91ad5ee03e97251b0730d145b4a00b3",
       "solution_sha256": "6d51f7640024dc57d829d9d4cf14a42754179c9a34b31fc25bdffaf4ac979c0d"
+    },
+    {
+      "area": 435,
+      "arms": 104,
+      "board": "https://zlbb.faendir.com/puzzles/P276/records",
+      "categories": [
+        "CG",
+        "CA",
+        "CX"
+      ],
+      "cost": 3280,
+      "cycles": 41,
+      "duration_ms": 7470,
+      "frames": 249,
+      "gif": "gifs/vermilion-pigment-cg-41c-3280g.gif",
+      "gif_bytes": 4451790,
+      "gif_sha256": "7e35d93b2d9a900e5d0933d120845ac7ea9ab85595866912f1d73794ab63f440",
+      "id": "P276",
+      "instructions": 1224,
+      "kind": "NORMAL",
+      "preview": "previews/vermilion-pigment-cg.mp4",
+      "preview_bytes": 1803381,
+      "preview_sha256": "dc4083c02b8a31357336ae8597669f5e4d388e3d94c3c58951edb1b9f13eb930",
+      "puzzle": "Vermilion Pigment",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            41,
+            3345,
+            579
+          ],
+          "local": [
+            41,
+            3280,
+            435
+          ]
+        },
+        {
+          "category": "CA",
+          "listed": [
+            41,
+            576,
+            3905
+          ],
+          "local": [
+            41,
+            435,
+            3280
+          ]
+        },
+        {
+          "category": "CX",
+          "listed": [
+            41,
+            1936755
+          ],
+          "local": [
+            41,
+            1426800
+          ]
+        }
+      ],
+      "slug": "vermilion-pigment-cg",
+      "solution": "solutions/P276.solution",
+      "solution_sha256": "817f51ee636728f2f1a2627d4211f9ac107ffa21d5e3ace12d143f71f79a9913",
+      "source": "Journal CVIII · issue V"
+    },
+    {
+      "area": 124,
+      "arms": 31,
+      "board": "https://zlbb.faendir.com/puzzles/P284/records",
+      "categories": [
+        "CA",
+        "CX"
+      ],
+      "cost": 1280,
+      "cycles": 44,
+      "duration_ms": 8010,
+      "frames": 267,
+      "gif": "gifs/via-media-ca-44c-1280g.gif",
+      "gif_bytes": 6501130,
+      "gif_sha256": "3c2da9469aed0391925a9958b98938cc4cf0b7eb5d943c24d7e36676d9467dbc",
+      "id": "P284",
+      "instructions": 477,
+      "kind": "NORMAL",
+      "preview": "previews/via-media-ca.mp4",
+      "preview_bytes": 2246825,
+      "preview_sha256": "dff9ee12a142d1c7bbd51514d5b9b23699deffa645870a877cb9d8e057352f4c",
+      "puzzle": "Via Media",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            44,
+            197,
+            1045
+          ],
+          "local": [
+            44,
+            124,
+            1280
+          ]
+        },
+        {
+          "category": "CX",
+          "listed": [
+            44,
+            205865
+          ],
+          "local": [
+            44,
+            158720
+          ]
+        }
+      ],
+      "slug": "via-media-ca",
+      "solution": "solutions/P284.solution",
+      "solution_sha256": "40e36031a2c12a30a3e0cacba3fe9506a6d966821a1883eac0425d79bab3057a",
+      "source": "Journal CVIII · issue VI"
     }
   ]
 }
