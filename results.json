@@ -1,12 +1,10 @@
 {
-  "comparison_utc": "2026-12-27",
+  "comparison_utc": "2026-12-28",
   "new_solutions": [
-    "bandage-thread-cg",
-    "grenade-pellet-ca",
-    "leaching-agent-cg",
-    "vermilion-pigment-cg",
-    "via-media-ca",
-    "storm-sensing-potion-cg"
+    "pig-iron-cg",
+    "durable-stitching-ca",
+    "mirroring-amalgam-cg",
+    "mirroring-amalgam-ca"
   ],
   "solutions": [
     {
@@ -223,6 +221,47 @@
       "solution": "solutions/P248.solution",
       "solution_sha256": "64effbfd0b308106d47c64549079d4cee366afca267a0e76dfb0d40a64e2cff0",
       "source": "Journal XCIX · issue X"
+    },
+    {
+      "area": 144,
+      "arms": 15,
+      "board": "https://zlbb.faendir.com/puzzles/P296/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 600,
+      "cycles": 26,
+      "duration_ms": 4770,
+      "frames": 159,
+      "gif": "gifs/durable-stitching-ca-26c-600g.gif",
+      "gif_bytes": 9517023,
+      "gif_sha256": "7178636917d8c376264825aabead4ae9b4f9befd2df2ffb32fdfaa6be81ebe44",
+      "id": "P296",
+      "instructions": 311,
+      "kind": "POLYMER_HEIGHT",
+      "preview": "previews/durable-stitching-ca.mp4",
+      "preview_bytes": 2380772,
+      "preview_sha256": "9657c98d163472b7030b647cfeea431e9796ac3986cbe36d940d09569814a9e4",
+      "puzzle": "Durable Stitching",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            26,
+            165,
+            515
+          ],
+          "local": [
+            26,
+            144,
+            600
+          ]
+        }
+      ],
+      "slug": "durable-stitching-ca",
+      "solution": "solutions/P296.solution",
+      "solution_sha256": "85550d864dad171bfdb69ee2af5402433711270911d8026451e5452e0b5e1a3a",
+      "source": "Journal CVIII · issue IX"
     },
     {
       "slug": "gilding-wax-ca",
@@ -681,6 +720,141 @@
       "gif_sha256": "7145b11247048e665eb7e7447279e82064a8872778d510a4a5bc811d7212cb2a",
       "preview_sha256": "cbbb8159dae13058bc743f92b6bc71a25b66b6025c71c814563b20465f56d2f5",
       "solution_sha256": "9fb140798f97abeae43ec323b7f44b69c85010cc843ad259d8402a053c0daec1"
+    },
+    {
+      "area": 185,
+      "arms": 17,
+      "board": "https://zlbb.faendir.com/puzzles/P298/records",
+      "categories": [
+        "CG",
+        "CX"
+      ],
+      "cost": 600,
+      "cycles": 40,
+      "duration_ms": 7290,
+      "frames": 243,
+      "gif": "gifs/mirroring-amalgam-cg-40c-600g.gif",
+      "gif_bytes": 5457208,
+      "gif_sha256": "61e1860807aa09a7681e32347e124500df606a9c48b464b4554070d5b09a2fea",
+      "id": "P298",
+      "instructions": 338,
+      "kind": "POLYMER_WIDTH",
+      "preview": "previews/mirroring-amalgam-cg.mp4",
+      "preview_bytes": 1721674,
+      "preview_sha256": "82aa5cd88a24e133451aca62c3472ec707d56ade6ab81cf97f6589625a0e7136",
+      "puzzle": "Mirroring Amalgam",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            40,
+            765,
+            193
+          ],
+          "local": [
+            40,
+            600,
+            185
+          ]
+        },
+        {
+          "category": "CX",
+          "listed": [
+            40,
+            147645
+          ],
+          "local": [
+            40,
+            111000
+          ]
+        }
+      ],
+      "slug": "mirroring-amalgam-cg",
+      "solution": "solutions/P298-CG.solution",
+      "solution_sha256": "05435f0923745e5a07c12904674cd28441d1600537977e631bb1d07ca47f998b",
+      "source": "Journal CVIII · issue IX"
+    },
+    {
+      "area": 184,
+      "arms": 17,
+      "board": "https://zlbb.faendir.com/puzzles/P298/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 620,
+      "cycles": 40,
+      "duration_ms": 7290,
+      "frames": 243,
+      "gif": "gifs/mirroring-amalgam-ca-40c-620g.gif",
+      "gif_bytes": 5417510,
+      "gif_sha256": "ae17d72639855c9ac0d258d3de7bdf1798c086a353310af25fb0fb86de1b137f",
+      "id": "P298",
+      "instructions": 338,
+      "kind": "POLYMER_WIDTH",
+      "preview": "previews/mirroring-amalgam-ca.mp4",
+      "preview_bytes": 1724068,
+      "preview_sha256": "ea2a6718733356bd9ac38f431a4a61ff66ce5c3cd5d9b2a62797d189aa78e731",
+      "puzzle": "Mirroring Amalgam",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            40,
+            193,
+            765
+          ],
+          "local": [
+            40,
+            184,
+            620
+          ]
+        }
+      ],
+      "slug": "mirroring-amalgam-ca",
+      "solution": "solutions/P298-CA.solution",
+      "solution_sha256": "d08657b0d1faa976ca2cfc7c32bb5771e678160fc17e68d83dc2d2cd9145c589",
+      "source": "Journal CVIII · issue IX"
+    },
+    {
+      "area": 205,
+      "arms": 33,
+      "board": "https://zlbb.faendir.com/puzzles/P260/records",
+      "categories": [
+        "CG"
+      ],
+      "cost": 1200,
+      "cycles": 39,
+      "duration_ms": 7110,
+      "frames": 237,
+      "gif": "gifs/pig-iron-cg-39c-1200g.gif",
+      "gif_bytes": 4688034,
+      "gif_sha256": "896e2608159c4deebef37f5b25eff5d4d9caab564ac6de48d2c9b4a4d8526538",
+      "id": "P260",
+      "instructions": 524,
+      "kind": "NORMAL",
+      "preview": "previews/pig-iron-cg.mp4",
+      "preview_bytes": 1627586,
+      "preview_sha256": "df6bb283b53f5375e7f8aa921e7f2c6bdf2b29f0e3e48899c5fa41bacc7766b2",
+      "puzzle": "Pig Iron",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            39,
+            1255,
+            163
+          ],
+          "local": [
+            39,
+            1200,
+            205
+          ]
+        }
+      ],
+      "slug": "pig-iron-cg",
+      "solution": "solutions/P260.solution",
+      "solution_sha256": "fcd231490f78d033b8c7a1e7645d12764a2957891edf924ec280eca257b7e6fe",
+      "source": "Journal CVIII · issue II"
     },
     {
       "slug": "potent-potables-cg",

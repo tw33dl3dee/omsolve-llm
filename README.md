@@ -2,9 +2,9 @@
 
 [Replay table](https://tw33dl3dee.github.io/omsolve-llm/) · [Download all original solutions](solutions.zip) · [Results](results.json) · [Checksums](SHA256SUMS.txt)
 
-22 machines on 20 puzzles beat the [ZLBB](https://zlbb.faendir.com/) listings checked on 27 December 2026. Each result compares the original program with that day’s category leader.
+26 machines on 23 puzzles beat the [ZLBB](https://zlbb.faendir.com/) listings checked on 28 December 2026. Each result compares the original program with that day’s category leader.
 
-[Six new Journal machines](https://tw33dl3dee.github.io/omsolve-llm/#new) earned 15 tiebreak wins. Bandage Thread, Leaching Agent, Storm-Sensing Potion and Vermilion Pigment won all three comparisons. Via Media won area and gold × area. Grenade Pellet won area.
+[Four new Journal machines](https://tw33dl3dee.github.io/omsolve-llm/#new) earned 5 tiebreak wins. Pig Iron saves 55 gold and Durable Stitching saves 21 area. Two Mirroring Amalgam designs win the three comparisons. The first saves 165 gold and 36,645 on gold × area. The other saves 9 area.
 
 **Correction.** On 24 December we withdrew three machines that exceeded the one-per-type limits. Rosewater now uses one Disposal. Inductive Foil now uses one Proliferation and wins on gold at 166 cycles. The previous 158-cycle result and the Glitra Paint win remain withdrawn. [Part limits](https://github.com/zachtronics-leaderboards/zachtronics-leaderboard-bot/blob/2a95e8af729b8f5bf7f4c057f92cd533e32aea57/src/main/kotlin/com/faendir/zachtronics/bot/om/validation/validation.kt#L132-L143)
 
@@ -19,13 +19,14 @@
 
 ## Tiebreaker improvements
 
-18 machines earned 33 wins at the same Cycles as their respective records. Each line compares one metric.
+22 machines earned 38 wins at the same Cycles as their respective records. Each line compares one metric.
 
 | Puzzle | Source | Cycles | Gold | Area | Instructions | Metric | Listed | Ours | Saved | Files |
 |---|---|---:|---:|---:|---:|---|---:|---:|---:|---|
 | [Bandage Thread](https://zlbb.faendir.com/puzzles/P248/records) | Journal XCIX · issue X | 50 | 835 | 224 | 518 | CG · Gold | 865 | 835 | **30** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#bandage-thread-cg) · [GIF](gifs/bandage-thread-cg-50c-835g.gif) · [Solution](solutions/P248.solution) |
 | [Bandage Thread](https://zlbb.faendir.com/puzzles/P248/records) | Journal XCIX · issue X | 50 | 835 | 224 | 518 | CA · Area | 272 | 224 | **48** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#bandage-thread-cg) · [GIF](gifs/bandage-thread-cg-50c-835g.gif) · [Solution](solutions/P248.solution) |
 | [Bandage Thread](https://zlbb.faendir.com/puzzles/P248/records) | Journal XCIX · issue X | 50 | 835 | 224 | 518 | CX · Gold × area | 235,280 | 187,040 | **48,240** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#bandage-thread-cg) · [GIF](gifs/bandage-thread-cg-50c-835g.gif) · [Solution](solutions/P248.solution) |
+| [Durable Stitching](https://zlbb.faendir.com/puzzles/P296/records) | Journal CVIII · issue IX | 26 | 600 | 144 | 311 | CA · Area | 165 | 144 | **21** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#durable-stitching-ca) · [GIF](gifs/durable-stitching-ca-26c-600g.gif) · [Solution](solutions/P296.solution) |
 | [Gilding Wax](https://zlbb.faendir.com/puzzles/P279/records) | Journal CVIII · issue V | 50 | 520 | 94 | 420 | CA · Area | 107 | 94 | **13** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#gilding-wax-ca) · [GIF](gifs/gilding-wax-ca-50c-520g.gif) · [Solution](solutions/P279-ae8c6a79746f.solution) |
 | [Gilding Wax](https://zlbb.faendir.com/puzzles/P279/records) | Journal CVIII · issue V | 50 | 470 | 96 | 410 | CG · Gold | 585 | 470 | **115** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#gilding-wax-cg) · [GIF](gifs/gilding-wax-cg-50c-470g.gif) · [Solution](solutions/P279.solution) |
 | [Gilding Wax](https://zlbb.faendir.com/puzzles/P279/records) | Journal CVIII · issue V | 50 | 470 | 96 | 410 | CX · Gold × area | 62,595 | 45,120 | **17,475** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#gilding-wax-cg) · [GIF](gifs/gilding-wax-cg-50c-470g.gif) · [Solution](solutions/P279.solution) |
@@ -40,6 +41,10 @@
 | [Metal Division](https://zlbb.faendir.com/puzzles/P208/records) | De Re Metallica · Chapter II | 17 | 360 | 67 | 117 | CG · Gold | 420 | 360 | **60** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#metal-division-cg) · [GIF](gifs/metal-division-cg-17c-360g.gif) · [Solution](solutions/P208.solution) |
 | [Mild Steel](https://zlbb.faendir.com/puzzles/P308/records) | Journal CVIII · issue XI | 50 | 1,060 | 155 | 486 | CA · Area | 180 | 155 | **25** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#mild-steel-ca) · [GIF](gifs/mild-steel-ca-50c-1060g.gif) · [Solution](solutions/P308-5992250e3e0e.solution) |
 | [Mild Steel](https://zlbb.faendir.com/puzzles/P308/records) | Journal CVIII · issue XI | 50 | 1,040 | 157 | 486 | CX · Gold × area | 168,300 | 163,280 | **5,020** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#mild-steel-cx) · [GIF](gifs/mild-steel-cx-50c-1040g.gif) · [Solution](solutions/P308.solution) |
+| [Mirroring Amalgam](https://zlbb.faendir.com/puzzles/P298/records) | Journal CVIII · issue IX | 40 | 600 | 185 | 338 | CG · Gold | 765 | 600 | **165** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#mirroring-amalgam-cg) · [GIF](gifs/mirroring-amalgam-cg-40c-600g.gif) · [Solution](solutions/P298-CG.solution) |
+| [Mirroring Amalgam](https://zlbb.faendir.com/puzzles/P298/records) | Journal CVIII · issue IX | 40 | 600 | 185 | 338 | CX · Gold × area | 147,645 | 111,000 | **36,645** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#mirroring-amalgam-cg) · [GIF](gifs/mirroring-amalgam-cg-40c-600g.gif) · [Solution](solutions/P298-CG.solution) |
+| [Mirroring Amalgam](https://zlbb.faendir.com/puzzles/P298/records) | Journal CVIII · issue IX | 40 | 620 | 184 | 338 | CA · Area | 193 | 184 | **9** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#mirroring-amalgam-ca) · [GIF](gifs/mirroring-amalgam-ca-40c-620g.gif) · [Solution](solutions/P298-CA.solution) |
+| [Pig Iron](https://zlbb.faendir.com/puzzles/P260/records) | Journal CVIII · issue II | 39 | 1,200 | 205 | 524 | CG · Gold | 1,255 | 1,200 | **55** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#pig-iron-cg) · [GIF](gifs/pig-iron-cg-39c-1200g.gif) · [Solution](solutions/P260.solution) |
 | [Potent Potables](https://zlbb.faendir.com/puzzles/w2501727721/records) | Tournament 2020 · week 1 | 28 | 370 | 131 | 225 | CG · Gold | 425 | 370 | **55** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#potent-potables-cg) · [GIF](gifs/potent-potables-cg-28c-370g.gif) · [Solution](solutions/w2501727721.solution) |
 | [Rosewater](https://zlbb.faendir.com/puzzles/P285/records) | Journal CVIII · issue VII | 51 | 785 | 155 | 642 | CG · Gold | 1,550 | 785 | **765** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#rosewater-cg) · [GIF](gifs/rosewater-cg-51c-785g.gif) · [Solution](solutions/P285.solution) |
 | [Rosewater](https://zlbb.faendir.com/puzzles/P285/records) | Journal CVIII · issue VII | 51 | 785 | 155 | 642 | CA · Area | 357 | 155 | **202** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#rosewater-cg) · [GIF](gifs/rosewater-cg-51c-785g.gif) · [Solution](solutions/P285.solution) |
@@ -59,11 +64,11 @@
 
 ## Comparison rules
 
-Cycles measure completion of the required quota. A strictly faster finish counts as one win. At equal Cycles, CG favors lower gold then area, CA favors smaller area then gold, and CX favors lower gold multiplied by area. Gilding Wax and Mild Steel each use two distinct machines.
+Cycles measure completion of the required quota. A strictly faster finish counts as one win. At equal Cycles, CG favors lower gold then area, CA favors smaller area then gold, and CX favors lower gold multiplied by area. Gilding Wax, Mild Steel and Mirroring Amalgam each use two distinct machines.
 
 ## Replay files
 
-The solutions were designed with Codex and solver tools. Every original program passed [omsim](https://github.com/ianh/omsim) and reached its quota in the installed game. The new Journal replays and the two repaired replays use private recording copies with verified score fields. When reading Bandage Thread and Leaching Agent, the game renumbered duplicate arm rows. The positions, parts and instructions are identical. The downloads preserve the original solver files without stored scores. The commercial game and puzzle definitions are not included. The GIFs were captured with the installed game’s own recorder, using a local .NET host to set the range from startup through the last delivery. All six controls in automatic mode matched the original Steam exports byte for byte. The site uses smaller, seekable MP4 previews of the GIFs.
+The solutions were designed with Codex and solver tools. Every original program passed [omsim](https://github.com/ianh/omsim) and reached its quota in the installed game. The new Journal replays and the two repaired replays use private recording copies with verified score fields. When needed, the game assigned unique editor rows to arms with duplicate row numbers. The positions, parts and instructions are identical. The downloads preserve the original solver files without stored scores. The commercial game and puzzle definitions are not included. The GIFs were captured with the installed game’s own recorder, using a local .NET host to set the range from startup through the last delivery. All six controls in automatic mode matched the original Steam exports byte for byte. The site uses smaller, seekable MP4 previews of the GIFs.
 
 Every .solution is the original solver file. Its scores are in the tables and JSON. The files use the canonical puzzle identifiers. In particular [Metal Division](solutions/P208.solution) targets the Chapter II puzzle P208. To load a tournament solution as a custom puzzle, obtain its matching definition via the puzzle link above and use the indicated filename stem for the puzzle file. Roshambonite uses `w3728200145.puzzle` and Potent Potables uses `w2501727721.puzzle`. Back up existing saves before importing and use a free slot.
 
