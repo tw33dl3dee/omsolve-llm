@@ -184,7 +184,11 @@
   };
   $('#tools').hidden = false;
   const initial = locate(location.hash.slice(1));
-  if (location.hash === '#new') filterBy('New');
+  if (location.hash === '#new') {
+    const visible = current.hasAttribute('data-new');
+    filterBy('New');
+    if (visible) showClip(false);
+  }
   else if (initial && initial !== current) select(initial, false, false);
   else showClip(false);
   window.addEventListener('hashchange', checkHash);

@@ -260,3 +260,13 @@ footer nav{gap:1.15rem}
  #cycles .saved .unit{font-size:.76rem}
  .compare div{font-size:.81rem}
 }
+/* Keep production categories distinct on both display sizes. */
+.filters{flex-wrap:wrap}
+#scoring dt{min-width:2.9rem}
+@media(max-width:47em){
+ .filters{grid-template-columns:repeat(12,minmax(0,1fr));row-gap:.35rem}
+ .filters .filter{grid-column:span 3}
+ .filters .filter:nth-child(-n+3){grid-column:span 4}
+ .filters .filter span{display:inline}
+}
+@media(max-width:23rem){.filters .filter span{display:none}}

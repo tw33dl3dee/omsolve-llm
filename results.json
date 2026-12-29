@@ -1,12 +1,91 @@
 {
-  "comparison_utc": "2026-12-28",
+  "comparison_utc": "2026-12-29",
   "new_solutions": [
-    "pig-iron-cg",
-    "durable-stitching-ca",
-    "mirroring-amalgam-cg",
-    "mirroring-amalgam-ca"
+    "fructifying-water-cg-p",
+    "lamplight-gas-cycles",
+    "balanced-gold-cycles",
+    "gunmetal-cycles",
+    "endurance-potion-cycles",
+    "tempered-glass-cycles",
+    "preserving-wax-cycles",
+    "conductive-enamel-cycles",
+    "brilliant-pigment-cycles"
   ],
   "solutions": [
+    {
+      "area": 95,
+      "arms": 10,
+      "board": "https://zlbb.faendir.com/puzzles/P311/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 480,
+      "cycles": 225,
+      "duration_ms": 40590,
+      "frames": 1353,
+      "gif": "gifs/brilliant-pigment-cycles-225c-480g.gif",
+      "gif_bytes": 14680714,
+      "gif_sha256": "b44ad2cbf8772d24b8c1f7f12cd28005f94bd05f30b7d7e919876d4c20edf77c",
+      "id": "P311",
+      "instructions": 1258,
+      "kind": "PRODUCTION",
+      "preview": "previews/brilliant-pigment-cycles.mp4",
+      "preview_bytes": 4752034,
+      "preview_sha256": "c43d0c9f8c79532b43801a0781fdf0f26ae5094531ffdc45d95e7a5314d1a32c",
+      "puzzle": "Brilliant Pigment",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            266
+          ],
+          "local": [
+            225
+          ]
+        }
+      ],
+      "slug": "brilliant-pigment-cycles",
+      "solution": "solutions/P311.solution",
+      "solution_sha256": "c438ff2bdf68156d46f9f3926ac65c02ed4fb12364563f719679881c461e68c7",
+      "source": "Journal CVIII · issue XII"
+    },
+    {
+      "area": 81,
+      "arms": 9,
+      "board": "https://zlbb.faendir.com/puzzles/P293/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 410,
+      "cycles": 102,
+      "duration_ms": 18450,
+      "frames": 615,
+      "gif": "gifs/endurance-potion-cycles-102c-410g.gif",
+      "gif_bytes": 7062756,
+      "gif_sha256": "e31e0128736ae7c65c9f54de03031661c8870f8b1a9ca03b5bb00c33af088c1e",
+      "id": "P293",
+      "instructions": 550,
+      "kind": "PRODUCTION",
+      "preview": "previews/endurance-potion-cycles.mp4",
+      "preview_bytes": 2197219,
+      "preview_sha256": "c99a86c5855fa5955bc37521c1401aabc69586ae5ebd6d99547de203a740b2c7",
+      "puzzle": "Endurance Potion",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            135
+          ],
+          "local": [
+            102
+          ]
+        }
+      ],
+      "slug": "endurance-potion-cycles",
+      "solution": "solutions/P293.solution",
+      "solution_sha256": "a9576135b20d2a4255c0917dcd9bcdf350a778a26aba3ccc546b9aa86cba16fc",
+      "source": "Journal CVIII · issue VIII"
+    },
     {
       "slug": "welding-thermite-cycles",
       "id": "P094",
@@ -43,6 +122,154 @@
       "gif_sha256": "ea60d36992a451dbb99c427f6ef50d713e664841d844604b601515cb2ccd8d4b",
       "preview_sha256": "dcfe216dd61e3c50da69e5dab6155c3004b346116ffebe8858a4e94ce7ab4ff0",
       "solution_sha256": "1ceff410c12e62c35f418a9e311e4367fc27d0ee6c72272fcbc2edb4921499fb"
+    },
+    {
+      "area": 60,
+      "arms": 7,
+      "board": "https://zlbb.faendir.com/puzzles/P301/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 390,
+      "cycles": 111,
+      "duration_ms": 20070,
+      "frames": 669,
+      "gif": "gifs/tempered-glass-cycles-111c-390g.gif",
+      "gif_bytes": 7545604,
+      "gif_sha256": "e80b71f7de94447a8160c58e027699214d61d4456eeb2fb59b947b9d6ae41cd7",
+      "id": "P301",
+      "instructions": 410,
+      "kind": "PRODUCTION",
+      "preview": "previews/tempered-glass-cycles.mp4",
+      "preview_bytes": 2258988,
+      "preview_sha256": "3ab0b0a2324316dd09663baacaa1e99887d626ee1341b066fe7abf2c3ae53206",
+      "puzzle": "Tempered Glass",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            122
+          ],
+          "local": [
+            111
+          ]
+        }
+      ],
+      "slug": "tempered-glass-cycles",
+      "solution": "solutions/P301.solution",
+      "solution_sha256": "291b132a5092cef5fe1841b48bbcf559d0018836ebc1f623155575a88d35c00a",
+      "source": "Journal CVIII · issue X"
+    },
+    {
+      "area": 84,
+      "arms": 9,
+      "board": "https://zlbb.faendir.com/puzzles/P267/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 435,
+      "cycles": 132,
+      "duration_ms": 23850,
+      "frames": 795,
+      "gif": "gifs/preserving-wax-cycles-132c-435g.gif",
+      "gif_bytes": 9475015,
+      "gif_sha256": "49484807e9bcded179d4664b064468dc828afec1559213d7e4ec4022b33558eb",
+      "id": "P267",
+      "instructions": 671,
+      "kind": "PRODUCTION",
+      "preview": "previews/preserving-wax-cycles.mp4",
+      "preview_bytes": 3016798,
+      "preview_sha256": "f177bf1abe16c3009228c7f15883dcc8a6912af054dba4edd5623fe845a5e849",
+      "puzzle": "Preserving Wax",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            142
+          ],
+          "local": [
+            132
+          ]
+        }
+      ],
+      "slug": "preserving-wax-cycles",
+      "solution": "solutions/P267.solution",
+      "solution_sha256": "0708b269e0bd6eeb5f167e411e075759e57b8a9497ed1901abef38502e5a98dd",
+      "source": "Journal CVIII · issue III"
+    },
+    {
+      "area": 82,
+      "arms": 10,
+      "board": "https://zlbb.faendir.com/puzzles/P272/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 410,
+      "cycles": 79,
+      "duration_ms": 14310,
+      "frames": 477,
+      "gif": "gifs/gunmetal-cycles-79c-410g.gif",
+      "gif_bytes": 7959465,
+      "gif_sha256": "b409bbfe181b34666aa8b822a23ad2d302d0d0f51eae851f6b4d3f8ba4cd583c",
+      "id": "P272",
+      "instructions": 462,
+      "kind": "PRODUCTION",
+      "preview": "previews/gunmetal-cycles.mp4",
+      "preview_bytes": 2256967,
+      "preview_sha256": "74a44a9d19af815eed7d5e97c96e0679d9afe65a09dde13b73b71dfd98bb6324",
+      "puzzle": "Gunmetal",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            84
+          ],
+          "local": [
+            79
+          ]
+        }
+      ],
+      "slug": "gunmetal-cycles",
+      "solution": "solutions/P272.solution",
+      "solution_sha256": "122ddae2ffa076b0c7f4d16b254d50f8c22626991e56a9b0f66842b3b18d4025",
+      "source": "Journal CVIII · issue IV"
+    },
+    {
+      "area": 60,
+      "arms": 4,
+      "board": "https://zlbb.faendir.com/puzzles/P092/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 225,
+      "cycles": 53,
+      "duration_ms": 9630,
+      "frames": 321,
+      "gif": "gifs/lamplight-gas-cycles-53c-225g.gif",
+      "gif_bytes": 8628517,
+      "gif_sha256": "3459abdaefc158b9443c690ac09c464134e0d01aba1f09a560829579f5c3569e",
+      "id": "P092",
+      "instructions": 128,
+      "kind": "PRODUCTION",
+      "preview": "previews/lamplight-gas-cycles.mp4",
+      "preview_bytes": 2308624,
+      "preview_sha256": "02ac9070a1ba714c2760c55d24639a3e7c3922dc30338ffb587b2b89cef7a744",
+      "puzzle": "Lamplight Gas",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            56
+          ],
+          "local": [
+            53
+          ]
+        }
+      ],
+      "slug": "lamplight-gas-cycles",
+      "solution": "solutions/P092.solution",
+      "solution_sha256": "9c00ba0549a8a432a79514c8f313e597e9fc0140560c384ecc91381b118ad1b3",
+      "source": "Journal XCIX · issue VI"
     },
     {
       "slug": "roshambonite-cycles",
@@ -82,6 +309,43 @@
       "solution_sha256": "67a169cad808e3a41678379d548466bcb73bc6829f374bb62cc4b683d3be32c5"
     },
     {
+      "area": 63,
+      "arms": 13,
+      "board": "https://zlbb.faendir.com/puzzles/P282/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 590,
+      "cycles": 53,
+      "duration_ms": 9630,
+      "frames": 321,
+      "gif": "gifs/balanced-gold-cycles-53c-590g.gif",
+      "gif_bytes": 3933154,
+      "gif_sha256": "395aec7aaa9c085eb1f91ec340b6ef57ccc4dcdaaf5524330a6369efffaa0a6c",
+      "id": "P282",
+      "instructions": 351,
+      "kind": "PRODUCTION",
+      "preview": "previews/balanced-gold-cycles.mp4",
+      "preview_bytes": 1305786,
+      "preview_sha256": "016009fac97347e07d1b1ef58608ee95f6be28e636f692baac60e2088316dd9c",
+      "puzzle": "Balanced Gold",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            54
+          ],
+          "local": [
+            53
+          ]
+        }
+      ],
+      "slug": "balanced-gold-cycles",
+      "solution": "solutions/P282.solution",
+      "solution_sha256": "574e39993b40e16107e84356d50ee3bf25ee9b090b64c0554952077ddfdd158c",
+      "source": "Journal CVIII · issue VI"
+    },
+    {
       "slug": "brazing-silver-cycles",
       "id": "P310",
       "puzzle": "Brazing Silver",
@@ -117,6 +381,43 @@
       "gif_sha256": "3df77dab0b83f662c7983e2085b0e3c89093f20428a9049eff05db1b42eb3b4a",
       "preview_sha256": "f99910d6249b488a417cf54228cff44f69ceaf98af43d32a5b1329cc25d2467f",
       "solution_sha256": "5f1db2fe9af018505a4856a19b6ed96e22e62527afb1d7a2cb8f992200ca9da9"
+    },
+    {
+      "area": 72,
+      "arms": 12,
+      "board": "https://zlbb.faendir.com/puzzles/P093/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 480,
+      "cycles": 133,
+      "duration_ms": 24030,
+      "frames": 801,
+      "gif": "gifs/conductive-enamel-cycles-133c-480g.gif",
+      "gif_bytes": 10909642,
+      "gif_sha256": "6950e37a441084e6ae23879f0a65287b65166f53f62185c39e0f4ae7648f1d71",
+      "id": "P093",
+      "instructions": 904,
+      "kind": "PRODUCTION",
+      "preview": "previews/conductive-enamel-cycles.mp4",
+      "preview_bytes": 3426815,
+      "preview_sha256": "7047d070fe7eb7e61cda93d77601614563c5aa2bb85101bc461426aa28c7aa0e",
+      "puzzle": "Conductive Enamel",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            134
+          ],
+          "local": [
+            133
+          ]
+        }
+      ],
+      "slug": "conductive-enamel-cycles",
+      "solution": "solutions/P093.solution",
+      "solution_sha256": "fc34a297a96d9a49ed850cdd007bb2d42b35a470113939c24ca5591dd08f01cb",
+      "source": "Journal XCIX · issue VI"
     },
     {
       "slug": "vanishing-material-cycles",
@@ -262,6 +563,47 @@
       "solution": "solutions/P296.solution",
       "solution_sha256": "85550d864dad171bfdb69ee2af5402433711270911d8026451e5452e0b5e1a3a",
       "source": "Journal CVIII · issue IX"
+    },
+    {
+      "area": 79,
+      "arms": 5,
+      "board": "https://zlbb.faendir.com/puzzles/P289/records",
+      "categories": [
+        "CG_P"
+      ],
+      "cost": 150,
+      "cycles": 41,
+      "duration_ms": 7470,
+      "frames": 249,
+      "gif": "gifs/fructifying-water-cg-p-41c-150g.gif",
+      "gif_bytes": 4381217,
+      "gif_sha256": "ea13ccdf341ea03530fce3deba060d84abbdd346692ea8e693cd8ef338e19711",
+      "id": "P289",
+      "instructions": 144,
+      "kind": "PRODUCTION",
+      "preview": "previews/fructifying-water-cg-p.mp4",
+      "preview_bytes": 1084266,
+      "preview_sha256": "9d7d62a82ec74793365bacb80f16cbe0ffd546a0d66392280de5235e4d444b22",
+      "puzzle": "Fructifying Water",
+      "scorecards": [
+        {
+          "category": "CG_P",
+          "listed": [
+            41,
+            185,
+            23
+          ],
+          "local": [
+            41,
+            150,
+            144
+          ]
+        }
+      ],
+      "slug": "fructifying-water-cg-p",
+      "solution": "solutions/P289.solution",
+      "solution_sha256": "56b5844ca3f46e207982be816439c732261724990688fced8fd60d5d73844eb1",
+      "source": "Journal CVIII · issue VII"
     },
     {
       "slug": "gilding-wax-ca",
