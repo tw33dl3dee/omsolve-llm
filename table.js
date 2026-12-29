@@ -109,7 +109,7 @@
       }
       section.hidden = machines === 0;
       const totals = [wins + (wins === 1 ? ' win' : ' wins')];
-      if (section.id === 'tiebreakers') totals.push(machines + (machines === 1 ? ' machine' : ' machines'));
+      if (section.id === 'tiebreakers') totals.push(machines + (machines === 1 ? ' program' : ' programs'));
       section.querySelector('.total').textContent = totals.join(' · ');
     }
     $('#empty').hidden = !!visible.length;

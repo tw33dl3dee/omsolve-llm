@@ -262,10 +262,22 @@ footer nav{gap:1.15rem}
 }
 /* Keep production categories distinct on both display sizes. */
 .filters{flex-wrap:wrap}
+.tag.CI_P{color:#aecafb}
+.tag.CX_P{color:#e3b5df}
+#tiebreakers .metric .unit{white-space:normal}
+.revision{font-size:.9rem;color:var(--muted)}
+@media(min-width:47.01em){
+ #tiebreakers tbody .metric .unit{display:block;margin:0}
+ .filters{display:grid;grid-template-columns:repeat(9,max-content)}
+}
+@media(min-width:47.01em) and (max-width:53em),(min-width:72.01rem) and (max-width:82rem){
+ .filters{grid-template-columns:repeat(9,minmax(0,1fr));width:100%}
+ .filter{padding-inline:.08rem;font-size:.84rem}
+}
 #scoring dt{min-width:2.9rem}
 @media(max-width:47em){
  .filters{grid-template-columns:repeat(12,minmax(0,1fr));row-gap:.35rem}
- .filters .filter{grid-column:span 3}
+ .filters .filter{grid-column:span 4}
  .filters .filter:nth-child(-n+3){grid-column:span 4}
  .filters .filter span{display:inline}
 }

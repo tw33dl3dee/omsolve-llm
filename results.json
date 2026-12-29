@@ -9,7 +9,8 @@
     "tempered-glass-cycles",
     "preserving-wax-cycles",
     "conductive-enamel-cycles",
-    "brilliant-pigment-cycles"
+    "brilliant-pigment-cycles",
+    "fructifying-water-ci-p"
   ],
   "solutions": [
     {
@@ -603,7 +604,62 @@
       "slug": "fructifying-water-cg-p",
       "solution": "solutions/P289.solution",
       "solution_sha256": "56b5844ca3f46e207982be816439c732261724990688fced8fd60d5d73844eb1",
-      "source": "Journal CVIII · issue VII"
+      "source": "Journal CVIII · issue VII · Original program"
+    },
+    {
+      "area": 79,
+      "arms": 5,
+      "board": "https://zlbb.faendir.com/puzzles/P289/records",
+      "categories": [
+        "CI_P",
+        "CX_P"
+      ],
+      "cost": 150,
+      "cycles": 41,
+      "duration_ms": 7470,
+      "frames": 249,
+      "gif": "gifs/fructifying-water-ci-p-41c-150g.gif",
+      "gif_bytes": 4415173,
+      "gif_sha256": "12fa1cc531ab0a0981ceaf58c54953da31d18ceb2ceaeea28f0fe9bca281d2e4",
+      "id": "P289",
+      "instructions": 22,
+      "kind": "PRODUCTION",
+      "post_exposure": true,
+      "preview": "previews/fructifying-water-ci-p.mp4",
+      "preview_bytes": 1092636,
+      "preview_sha256": "0b0318a28374db2eb00b23c5bf3f8adaf32bbd05187a32cf5a76c653880acdb3",
+      "puzzle": "Fructifying Water",
+      "scorecards": [
+        {
+          "category": "CI_P",
+          "listed": [
+            41,
+            23,
+            185
+          ],
+          "local": [
+            41,
+            22,
+            150
+          ]
+        },
+        {
+          "category": "CX_P",
+          "listed": [
+            41,
+            4255
+          ],
+          "local": [
+            41,
+            3300
+          ]
+        }
+      ],
+      "slug": "fructifying-water-ci-p",
+      "solution": "solutions/P289-short.solution",
+      "solution_sha256": "5656f22c2ca36f6df386ff2470068b2779aa66f02553ccde94c63a7a96050769",
+      "source": "Journal CVIII · issue VII · Short program",
+      "variant": "Short program · 22 instructions"
     },
     {
       "slug": "gilding-wax-ca",
