@@ -1,8 +1,8 @@
 # Opus Magnum solutions
 
-[Replay table](https://tw33dl3dee.github.io/omsolve-llm/) · [Download all original solutions](solutions.zip) · [Results](results.json) · [Checksums](SHA256SUMS.txt)
+[Replay table](https://tw33dl3dee.github.io/omsolve-llm/) · [Download all original solutions](solutions.zip) · [Results](results.json) · [Lower-cost variants](cabinet-options.html) · [Checksums](SHA256SUMS.txt)
 
-36 programs on 32 puzzles beat the [ZLBB](https://zlbb.faendir.com/) listings checked on 29 December 2026. Each result compares the original program with that day’s category leader.
+36 featured programs on 32 puzzles beat the [ZLBB](https://zlbb.faendir.com/) listings checked on 29 December 2026. Each result compares the original program with that day’s category leader.
 
 [Nine new Journal Cabinets](https://tw33dl3dee.github.io/omsolve-llm/#new) include eight faster finishes and three tiebreak wins. Brilliant Pigment saves 41 cycles and Endurance Potion saves 33. At 41 cycles, Fructifying Water costs 150 gold against 185. We froze the independent programs before opening published designs. After the study we folded the original Fructifying Water tapes into a six-tick loop and removed a pivot after a release. The shorter version wins on instructions (23 to 22) and gold × instructions (4,255 to 3,300). The original takes the gold comparison. Each category counts once. The comparison uses full game quotas, including both outputs on Brilliant Pigment and twelve gold on Balanced Gold.
 
@@ -76,6 +76,17 @@
 ## Comparison rules
 
 Cycles measure completion of the required quota. A strictly faster finish counts as one win. At equal Cycles, CG favors lower gold then area, CA favors smaller area then gold, and CX favors lower gold multiplied by area. For Cabinets, CG_P favors lower gold then fewer instructions, CI_P favors fewer instructions then lower gold and CX_P compares gold × instructions. Gilding Wax, Mild Steel and Mirroring Amalgam each use two distinct machines.
+
+## Lower-cost Cabinet alternatives
+
+[Play both versions together](https://tw33dl3dee.github.io/omsolve-llm/cabinet-options.html) · [Two additional programs](alternatives.json) · [All 38 files](solutions.zip)
+
+These two designs use less gold at the listed time. Both puzzles already count as faster finishes. The totals above count each puzzle once for Cycles. The original files predate the record study.
+
+| Puzzle | Listed Cycles | Listed gold | Our gold | Saved | Faster version | Files |
+|---|---:|---:|---:|---:|---|---|
+| [Conductive Enamel](https://zlbb.faendir.com/puzzles/P093/records) | 134 | 460 | 410 | 50 gold | [133 cycles, 480 gold](https://tw33dl3dee.github.io/omsolve-llm/#conductive-enamel-cycles) | [Solution](solutions/P093-gold.solution) · [GIF](gifs/conductive-enamel-cg-p-134c-410g.gif) · [Compare](https://tw33dl3dee.github.io/omsolve-llm/cabinet-options.html#conductive-enamel) |
+| [Gunmetal](https://zlbb.faendir.com/puzzles/P272/records) | 84 | 435 | 370 | 65 gold | [79 cycles, 410 gold](https://tw33dl3dee.github.io/omsolve-llm/#gunmetal-cycles) | [Solution](solutions/P272-gold.solution) · [GIF](gifs/gunmetal-cg-p-84c-370g.gif) · [Compare](https://tw33dl3dee.github.io/omsolve-llm/cabinet-options.html#gunmetal) |
 
 ## Replay files
 
