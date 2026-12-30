@@ -659,6 +659,47 @@
       "tab": "cycles"
     },
     {
+      "area": 151,
+      "arms": 23,
+      "board": "https://zlbb.faendir.com/puzzles/P284/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1010,
+      "cycles": 43,
+      "duration_ms": 7830,
+      "frames": 261,
+      "gif": "gifs/via-media-cycles-43c-1010g.gif",
+      "gif_bytes": 8334294,
+      "gif_sha256": "311b81821e96aef829659525eadab899761dc2be6df82c2e9e3a75ffb2da8886",
+      "id": "P284",
+      "instructions": 437,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "We moved the outlet closer. The first five wheels take a detour for gold and copper. On the sixth, the silver arm carries the whole wheel straight to the outlet.",
+      "preview": "previews/via-media-cycles.mp4",
+      "preview_bytes": 2757376,
+      "preview_sha256": "ce86d05b59a4e589e5caa608332390518ca3dc910386c751cd877c83fe36b85d",
+      "puzzle": "Via Media",
+      "reference": "https://zlbb.faendir.com/om/puzzle/P284/record/1045g-473i-44c-197a-17h-14.5w-11b/file",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            44
+          ],
+          "local": [
+            43
+          ]
+        }
+      ],
+      "slug": "via-media-cycles",
+      "solution": "solutions/P284-cycles.solution",
+      "solution_sha256": "c2f39be59b8ed5cb883e7c77e8616e267338c2184d11088c11d051ef0ba87a09",
+      "source": "Journal CVIII · issue VI",
+      "tab": "cycles"
+    },
+    {
       "area": 308,
       "arms": 30,
       "board": "https://zlbb.faendir.com/puzzles/w2946683186/records",
@@ -2563,7 +2604,7 @@
     }
   ],
   "totals": {
-    "primary": 27,
+    "primary": 28,
     "secondary": 46
   }
 }

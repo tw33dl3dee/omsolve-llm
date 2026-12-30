@@ -1,12 +1,12 @@
 # Opus Magnum solutions
 
-**27 primary improvements** · **46 tiebreaker improvements**
+**28 primary improvements** · **46 tiebreaker improvements**
 
 [Cycles](https://tw33dl3dee.github.io/omsolve-llm/#cycles) · [Production Cycles](https://tw33dl3dee.github.io/omsolve-llm/#production-cycles) · [All solutions](solutions.zip) · [Results](results.json) · [Checksums](SHA256SUMS.txt)
 
 ## Cycles
 
-### Primary improvements (17)
+### Primary improvements (18)
 
 | Puzzle | Source | Method | Cycles | Metric | ZLBB | Ours | Saved | Files |
 |---|---|---|---:|---|---:|---:|---:|---|
@@ -26,6 +26,7 @@
 | [Sparking Pyrite](https://zlbb.faendir.com/puzzles/P274/records) | Journal CVIII · issue IV | Informed | 23 | Cycles | 24 | 23 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#sparking-pyrite-cycles) · [GIF](gifs/sparking-pyrite-cycles-23c-2310g.gif) · [Solution](solutions/P274-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/P274/2150g-616i-24c-342a-26h-17w-16b-4.5r-358a-26h-17w-16b-L) |
 | [Universal Ointment](https://zlbb.faendir.com/puzzles/P314/records) | Journal CVIII · issue XII | Informed | 32 | Cycles | 33 | 32 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#universal-ointment-cycles) · [GIF](gifs/universal-ointment-cycles-32c-1045g.gif) · [Solution](solutions/P314-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/d1ad7892/P314/1000g-548i-33c-181a-16h-12w-12b-4r-181a-16h-12w-12b-L) |
 | [Unwinding](https://zlbb.faendir.com/puzzles/w1611998067/records) | Tournament 2019 · week 1 | Informed | 16 | Cycles | 17 | 16 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#unwinding-cycles) · [GIF](gifs/unwinding-cycles-16c-480g.gif) · [Solution](solutions/w1611998067-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w1611998067/455g-252i-17c-56a-9h-8w-6b-2r-56a-9h-8w-6b-L) |
+| [Via Media](https://zlbb.faendir.com/puzzles/P284/records) | Journal CVIII · issue VI | Informed | 43 | Cycles | 44 | 43 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#via-media-cycles) · [GIF](gifs/via-media-cycles-43c-1010g.gif) · [Solution](solutions/P284-cycles.solution) · [Parent](https://zlbb.faendir.com/om/puzzle/P284/record/1045g-473i-44c-197a-17h-14.5w-11b/file) |
 | [Waste Reclamation](https://zlbb.faendir.com/puzzles/w2946683186/records) | Tournament 2023 · week 2 | Tweak | 29 | Cycles | 30 | 29 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#waste-reclamation-cycles) · [GIF](gifs/waste-reclamation-cycles-29c-1250g.gif) · [Solution](solutions/w2946683186-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w2946683186/1235g-180i-30c-331a-19h-21w-15b) |
 
 ### Tiebreaker improvements (41)
@@ -109,7 +110,7 @@
 
 ## Verification
 
-We compared 55 programs across 47 puzzles to [ZLBB](https://zlbb.faendir.com/) on 30 December 2026. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
+We compared 56 programs across 47 puzzles to [ZLBB](https://zlbb.faendir.com/) on 30 December 2026. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
 
 Each primary gap is the number of cycles saved at full quota. At equal time we compare gold (CG), area (CA) and gold × area (CX). Cabinet categories compare gold (CG_P), instructions (CI_P) and gold × instructions (CX_P). Divide the saving by the listed value. The largest unrounded percentage determines program order. Each puzzle and category counts once. The two [lower-cost Cabinet variants](cabinet-options.html) now appear in the Production Cycles tiebreaker table as well as the paired replays.
 
