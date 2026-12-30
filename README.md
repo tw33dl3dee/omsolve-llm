@@ -1,12 +1,12 @@
 # Opus Magnum solutions
 
-**26 primary improvements** · **46 tiebreaker improvements**
+**27 primary improvements** · **46 tiebreaker improvements**
 
 [Cycles](https://tw33dl3dee.github.io/omsolve-llm/#cycles) · [Production Cycles](https://tw33dl3dee.github.io/omsolve-llm/#production-cycles) · [All solutions](solutions.zip) · [Results](results.json) · [Checksums](SHA256SUMS.txt)
 
 ## Cycles
 
-### Primary improvements (16)
+### Primary improvements (17)
 
 | Puzzle | Source | Method | Cycles | Metric | ZLBB | Ours | Saved | Files |
 |---|---|---|---:|---|---:|---:|---:|---|
@@ -20,6 +20,7 @@
 | [Guipure Lace](https://zlbb.faendir.com/puzzles/P312/records) | Journal CVIII · issue XII | Informed | 57 | Cycles | 58 | 57 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#guipure-lace-cycles) · [GIF](gifs/guipure-lace-cycles-57c-2450g.gif) · [Solution](solutions/P312-cycles.solution) |
 | [Marlstone](https://zlbb.faendir.com/puzzles/P288/records) | Journal CVIII · issue VII | Informed | 25 | Cycles | 26 | 25 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#marlstone-cycles) · [GIF](gifs/marlstone-cycles-25c-2910g.gif) · [Solution](solutions/P288-cycles.solution) |
 | [Pass-Through Alloy](https://zlbb.faendir.com/puzzles/w3446279881/records) | Tournament 2025 · week 7 | Tweak | 118 | Cycles | 119 | 118 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#pass-through-alloy-cycles) · [GIF](gifs/pass-through-alloy-cycles-118c-1310g.gif) · [Solution](solutions/w3446279881-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w3446279881/1150g-2198i-119c-263a-19h-18w-12b-17.15r-264a-19h-18w-12b-L) |
+| [Quintessential Stabilizer](https://zlbb.faendir.com/puzzles/w2450512626/records) | Tournament 2021 · week 7 | Informed | 29 | Cycles | 30 | 29 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#quintessential-stabilizer-cycles) · [GIF](gifs/quintessential-stabilizer-cycles-29c-3120g.gif) · [Solution](solutions/w2450512626-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w2450512626/2230g-960i-30c-372a-20h-17w-17b-4.67r-372a-20h-17w-17b-L) |
 | [Snow Amputation](https://zlbb.faendir.com/puzzles/w3728198961/records) | Tournament 2026 · week 1 | Tweak | 29 | Cycles | 30 | 29 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#snow-amputation-cycles) · [GIF](gifs/snow-amputation-cycles-29c-1325g.gif) · [Solution](solutions/w3728198961-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/3e963371/w3728198961/1245g-198i-30c-522a-28h-25w-17b-2r-522a-28h-25w-17b) |
 | [Soothing Salve](https://zlbb.faendir.com/puzzles/w2788066865/records) | Tournament 2022 | Informed | 32 | Cycles | 33 | 32 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#soothing-salve-cycles) · [GIF](gifs/soothing-salve-cycles-32c-780g.gif) · [Solution](solutions/w2788066865-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w2788066865/875g-186i-33c-250a-20h-14w-12b-4r-250a-20h-14w-12b-L) |
 | [Sparking Pyrite](https://zlbb.faendir.com/puzzles/P274/records) | Journal CVIII · issue IV | Informed | 23 | Cycles | 24 | 23 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#sparking-pyrite-cycles) · [GIF](gifs/sparking-pyrite-cycles-23c-2310g.gif) · [Solution](solutions/P274-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/P274/2150g-616i-24c-342a-26h-17w-16b-4.5r-358a-26h-17w-16b-L) |
@@ -108,7 +109,7 @@
 
 ## Verification
 
-We compared 54 programs across 46 puzzles to [ZLBB](https://zlbb.faendir.com/) on 30 December 2026. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
+We compared 55 programs across 47 puzzles to [ZLBB](https://zlbb.faendir.com/) on 30 December 2026. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
 
 Each primary gap is the number of cycles saved at full quota. At equal time we compare gold (CG), area (CA) and gold × area (CX). Cabinet categories compare gold (CG_P), instructions (CI_P) and gold × instructions (CX_P). Divide the saving by the listed value. The largest unrounded percentage determines program order. Each puzzle and category counts once. The two [lower-cost Cabinet variants](cabinet-options.html) now appear in the Production Cycles tiebreaker table as well as the paired replays.
 
@@ -126,6 +127,7 @@ Obtain the matching puzzle definition from the puzzle link above. Give the puzzl
 - Bicrystal Transceiver uses `w2946687073.puzzle`.
 - Bulk Transmutation uses `w3446278995.puzzle`.
 - Pass-Through Alloy uses `w3446279881.puzzle`.
+- Quintessential Stabilizer uses `w2450512626.puzzle`.
 - Snow Amputation uses `w3728198961.puzzle`.
 - Soothing Salve uses `w2788066865.puzzle`.
 - Unwinding uses `w1611998067.puzzle`.
