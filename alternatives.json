@@ -1,48 +1,7 @@
 {
-  "comparison_utc": "2026-12-29",
-  "included_in_win_totals": false,
+  "comparison_utc": "2026-12-30",
+  "included_in_win_totals": true,
   "solutions": [
-    {
-      "area": 73,
-      "arms": 10,
-      "board": "https://zlbb.faendir.com/puzzles/P093/records",
-      "categories": [
-        "CG_P"
-      ],
-      "cost": 410,
-      "cycles": 134,
-      "duration_ms": 24210,
-      "frames": 807,
-      "gif": "gifs/conductive-enamel-cg-p-134c-410g.gif",
-      "gif_bytes": 11959061,
-      "gif_sha256": "5383587e2dc23960b70fad117694a05d04dfed16ac30e1bc4faa83b7c420c41f",
-      "id": "P093",
-      "instructions": 769,
-      "kind": "PRODUCTION",
-      "preview": "previews/conductive-enamel-cg-p.mp4",
-      "preview_bytes": 3747455,
-      "preview_sha256": "6570be4c59c7574db7db0cdd37d75bc588fdf6d95157d5f2eed44fa3340e5166",
-      "puzzle": "Conductive Enamel",
-      "scorecards": [
-        {
-          "category": "CG_P",
-          "listed": [
-            134,
-            460,
-            262
-          ],
-          "local": [
-            134,
-            410,
-            769
-          ]
-        }
-      ],
-      "slug": "conductive-enamel-cg-p",
-      "solution": "solutions/P093-gold.solution",
-      "solution_sha256": "ea0d6bc52bf52e9b5270d0c8884f978d6d975ca5e8e6104c7410ee5d57f1ff7d",
-      "source": "Journal XCIX · issue VI"
-    },
     {
       "area": 82,
       "arms": 9,
@@ -60,6 +19,8 @@
       "id": "P272",
       "instructions": 401,
       "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
       "preview": "previews/gunmetal-cg-p.mp4",
       "preview_bytes": 2371504,
       "preview_sha256": "b185b1e7250f89e2a0cfb5c8c2c537db01f77d2a2131585683676f74f72b27af",
@@ -82,7 +43,52 @@
       "slug": "gunmetal-cg-p",
       "solution": "solutions/P272-gold.solution",
       "solution_sha256": "876b6bbb116eb1b000a92ee4914a3abb541931e71762dac801f7acc848b4d566",
-      "source": "Journal CVIII · issue IV"
+      "source": "Journal CVIII · issue IV",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 73,
+      "arms": 10,
+      "board": "https://zlbb.faendir.com/puzzles/P093/records",
+      "categories": [
+        "CG_P"
+      ],
+      "cost": 410,
+      "cycles": 134,
+      "duration_ms": 24210,
+      "frames": 807,
+      "gif": "gifs/conductive-enamel-cg-p-134c-410g.gif",
+      "gif_bytes": 11959061,
+      "gif_sha256": "5383587e2dc23960b70fad117694a05d04dfed16ac30e1bc4faa83b7c420c41f",
+      "id": "P093",
+      "instructions": 769,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/conductive-enamel-cg-p.mp4",
+      "preview_bytes": 3747455,
+      "preview_sha256": "6570be4c59c7574db7db0cdd37d75bc588fdf6d95157d5f2eed44fa3340e5166",
+      "puzzle": "Conductive Enamel",
+      "scorecards": [
+        {
+          "category": "CG_P",
+          "listed": [
+            134,
+            460,
+            262
+          ],
+          "local": [
+            134,
+            410,
+            769
+          ]
+        }
+      ],
+      "slug": "conductive-enamel-cg-p",
+      "solution": "solutions/P093-gold.solution",
+      "solution_sha256": "ea0d6bc52bf52e9b5270d0c8884f978d6d975ca5e8e6104c7410ee5d57f1ff7d",
+      "source": "Journal XCIX · issue VI",
+      "tab": "production-cycles"
     }
   ]
 }

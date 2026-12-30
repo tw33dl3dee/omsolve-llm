@@ -1,1608 +1,802 @@
 {
-  "comparison_utc": "2026-12-29",
-  "new_solutions": [
-    "fructifying-water-cg-p",
-    "lamplight-gas-cycles",
-    "balanced-gold-cycles",
-    "gunmetal-cycles",
-    "endurance-potion-cycles",
-    "tempered-glass-cycles",
-    "preserving-wax-cycles",
-    "conductive-enamel-cycles",
-    "brilliant-pigment-cycles",
-    "fructifying-water-ci-p"
-  ],
+  "comparison_utc": "2026-12-30",
+  "methods": {
+    "Blind": "We designed this program before seeing a published solution for the puzzle. We may have known the target score.",
+    "Informed": "We built a new design or made a substantial redesign after studying solutions. We also use this label when we cannot establish a blind start.",
+    "Tweak": "We kept the published machine and made a small, localized change to its layout or timing."
+  },
   "solutions": [
     {
-      "area": 95,
-      "arms": 10,
-      "board": "https://zlbb.faendir.com/puzzles/P311/records",
+      "area": 451,
+      "arms": 88,
+      "board": "https://zlbb.faendir.com/puzzles/w2501728349/records",
       "categories": [
         "Cycles"
       ],
-      "cost": 480,
-      "cycles": 225,
-      "duration_ms": 40590,
-      "frames": 1353,
-      "gif": "gifs/brilliant-pigment-cycles-225c-480g.gif",
-      "gif_bytes": 14680714,
-      "gif_sha256": "b44ad2cbf8772d24b8c1f7f12cd28005f94bd05f30b7d7e919876d4c20edf77c",
-      "id": "P311",
-      "instructions": 1258,
-      "kind": "PRODUCTION",
-      "preview": "previews/brilliant-pigment-cycles.mp4",
-      "preview_bytes": 4752034,
-      "preview_sha256": "c43d0c9f8c79532b43801a0781fdf0f26ae5094531ffdc45d95e7a5314d1a32c",
-      "puzzle": "Brilliant Pigment",
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "listed": [
-            266
-          ],
-          "local": [
-            225
-          ]
-        }
-      ],
-      "slug": "brilliant-pigment-cycles",
-      "solution": "solutions/P311.solution",
-      "solution_sha256": "c438ff2bdf68156d46f9f3926ac65c02ed4fb12364563f719679881c461e68c7",
-      "source": "Journal CVIII · issue XII"
-    },
-    {
-      "area": 81,
-      "arms": 9,
-      "board": "https://zlbb.faendir.com/puzzles/P293/records",
-      "categories": [
-        "Cycles"
-      ],
-      "cost": 410,
-      "cycles": 102,
-      "duration_ms": 18450,
-      "frames": 615,
-      "gif": "gifs/endurance-potion-cycles-102c-410g.gif",
-      "gif_bytes": 7062756,
-      "gif_sha256": "e31e0128736ae7c65c9f54de03031661c8870f8b1a9ca03b5bb00c33af088c1e",
-      "id": "P293",
-      "instructions": 550,
-      "kind": "PRODUCTION",
-      "preview": "previews/endurance-potion-cycles.mp4",
-      "preview_bytes": 2197219,
-      "preview_sha256": "c99a86c5855fa5955bc37521c1401aabc69586ae5ebd6d99547de203a740b2c7",
-      "puzzle": "Endurance Potion",
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "listed": [
-            135
-          ],
-          "local": [
-            102
-          ]
-        }
-      ],
-      "slug": "endurance-potion-cycles",
-      "solution": "solutions/P293.solution",
-      "solution_sha256": "a9576135b20d2a4255c0917dcd9bcdf350a778a26aba3ccc546b9aa86cba16fc",
-      "source": "Journal CVIII · issue VIII"
-    },
-    {
-      "slug": "welding-thermite-cycles",
-      "id": "P094",
-      "puzzle": "Welding Thermite",
-      "source": "Journal XCIX · issue VI",
-      "kind": "PRODUCTION",
-      "board": "https://zlbb.faendir.com/puzzles/P094/records",
-      "categories": [
-        "Cycles"
-      ],
-      "cost": 440,
-      "cycles": 111,
-      "area": 74,
-      "instructions": 663,
-      "arms": 9,
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "local": [
-            111
-          ],
-          "listed": [
-            128
-          ]
-        }
-      ],
-      "solution": "solutions/P094.solution",
-      "gif": "gifs/welding-thermite-cycles-111c-440g.gif",
-      "preview": "previews/welding-thermite-cycles.mp4",
-      "frames": 669,
-      "duration_ms": 20070,
-      "gif_bytes": 8564124,
-      "preview_bytes": 2818675,
-      "gif_sha256": "ea60d36992a451dbb99c427f6ef50d713e664841d844604b601515cb2ccd8d4b",
-      "preview_sha256": "dcfe216dd61e3c50da69e5dab6155c3004b346116ffebe8858a4e94ce7ab4ff0",
-      "solution_sha256": "1ceff410c12e62c35f418a9e311e4367fc27d0ee6c72272fcbc2edb4921499fb"
-    },
-    {
-      "area": 60,
-      "arms": 7,
-      "board": "https://zlbb.faendir.com/puzzles/P301/records",
-      "categories": [
-        "Cycles"
-      ],
-      "cost": 390,
-      "cycles": 111,
-      "duration_ms": 20070,
-      "frames": 669,
-      "gif": "gifs/tempered-glass-cycles-111c-390g.gif",
-      "gif_bytes": 7545604,
-      "gif_sha256": "e80b71f7de94447a8160c58e027699214d61d4456eeb2fb59b947b9d6ae41cd7",
-      "id": "P301",
-      "instructions": 410,
-      "kind": "PRODUCTION",
-      "preview": "previews/tempered-glass-cycles.mp4",
-      "preview_bytes": 2258988,
-      "preview_sha256": "3ab0b0a2324316dd09663baacaa1e99887d626ee1341b066fe7abf2c3ae53206",
-      "puzzle": "Tempered Glass",
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "listed": [
-            122
-          ],
-          "local": [
-            111
-          ]
-        }
-      ],
-      "slug": "tempered-glass-cycles",
-      "solution": "solutions/P301.solution",
-      "solution_sha256": "291b132a5092cef5fe1841b48bbcf559d0018836ebc1f623155575a88d35c00a",
-      "source": "Journal CVIII · issue X"
-    },
-    {
-      "area": 84,
-      "arms": 9,
-      "board": "https://zlbb.faendir.com/puzzles/P267/records",
-      "categories": [
-        "Cycles"
-      ],
-      "cost": 435,
-      "cycles": 132,
-      "duration_ms": 23850,
-      "frames": 795,
-      "gif": "gifs/preserving-wax-cycles-132c-435g.gif",
-      "gif_bytes": 9475015,
-      "gif_sha256": "49484807e9bcded179d4664b064468dc828afec1559213d7e4ec4022b33558eb",
-      "id": "P267",
-      "instructions": 671,
-      "kind": "PRODUCTION",
-      "preview": "previews/preserving-wax-cycles.mp4",
-      "preview_bytes": 3016798,
-      "preview_sha256": "f177bf1abe16c3009228c7f15883dcc8a6912af054dba4edd5623fe845a5e849",
-      "puzzle": "Preserving Wax",
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "listed": [
-            142
-          ],
-          "local": [
-            132
-          ]
-        }
-      ],
-      "slug": "preserving-wax-cycles",
-      "solution": "solutions/P267.solution",
-      "solution_sha256": "0708b269e0bd6eeb5f167e411e075759e57b8a9497ed1901abef38502e5a98dd",
-      "source": "Journal CVIII · issue III"
-    },
-    {
-      "area": 82,
-      "arms": 10,
-      "board": "https://zlbb.faendir.com/puzzles/P272/records",
-      "categories": [
-        "Cycles"
-      ],
-      "cost": 410,
-      "cycles": 79,
-      "duration_ms": 14310,
-      "frames": 477,
-      "gif": "gifs/gunmetal-cycles-79c-410g.gif",
-      "gif_bytes": 7959465,
-      "gif_sha256": "b409bbfe181b34666aa8b822a23ad2d302d0d0f51eae851f6b4d3f8ba4cd583c",
-      "id": "P272",
-      "instructions": 462,
-      "kind": "PRODUCTION",
-      "preview": "previews/gunmetal-cycles.mp4",
-      "preview_bytes": 2256967,
-      "preview_sha256": "74a44a9d19af815eed7d5e97c96e0679d9afe65a09dde13b73b71dfd98bb6324",
-      "puzzle": "Gunmetal",
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "listed": [
-            84
-          ],
-          "local": [
-            79
-          ]
-        }
-      ],
-      "slug": "gunmetal-cycles",
-      "solution": "solutions/P272.solution",
-      "solution_sha256": "122ddae2ffa076b0c7f4d16b254d50f8c22626991e56a9b0f66842b3b18d4025",
-      "source": "Journal CVIII · issue IV"
-    },
-    {
-      "area": 60,
-      "arms": 4,
-      "board": "https://zlbb.faendir.com/puzzles/P092/records",
-      "categories": [
-        "Cycles"
-      ],
-      "cost": 225,
-      "cycles": 53,
-      "duration_ms": 9630,
-      "frames": 321,
-      "gif": "gifs/lamplight-gas-cycles-53c-225g.gif",
-      "gif_bytes": 8628517,
-      "gif_sha256": "3459abdaefc158b9443c690ac09c464134e0d01aba1f09a560829579f5c3569e",
-      "id": "P092",
-      "instructions": 128,
-      "kind": "PRODUCTION",
-      "preview": "previews/lamplight-gas-cycles.mp4",
-      "preview_bytes": 2308624,
-      "preview_sha256": "02ac9070a1ba714c2760c55d24639a3e7c3922dc30338ffb587b2b89cef7a744",
-      "puzzle": "Lamplight Gas",
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "listed": [
-            56
-          ],
-          "local": [
-            53
-          ]
-        }
-      ],
-      "slug": "lamplight-gas-cycles",
-      "solution": "solutions/P092.solution",
-      "solution_sha256": "9c00ba0549a8a432a79514c8f313e597e9fc0140560c384ecc91381b118ad1b3",
-      "source": "Journal XCIX · issue VI"
-    },
-    {
-      "slug": "roshambonite-cycles",
-      "id": "w3728200145",
-      "puzzle": "Roshambonite",
-      "source": "Tournament 2026 · week 4",
+      "cost": 3700,
+      "cycles": 37,
+      "duration_ms": 6750,
+      "frames": 225,
+      "gif": "gifs/high-gloss-finish-cycles-37c-3700g.gif",
+      "gif_bytes": 8554087,
+      "gif_sha256": "5e5912cdc9b2d2aed8e2301f6a7a97e91cac4114ddfdc92a2fd8d90676efad41",
+      "id": "w2501728349",
+      "instructions": 1357,
       "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Rebuilt the final assembly and its supply routes across several successive designs.",
+      "preview": "previews/high-gloss-finish-cycles.mp4",
+      "preview_bytes": 3158159,
+      "preview_sha256": "447e90b94e1a188f7ce6b6c7b3d65b1f10f5dea317130076041012b50efce8ca",
+      "puzzle": "High Gloss Finish",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/w2501728349/2420g-914i-40c-441a-26h-25w-17b",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            40
+          ],
+          "local": [
+            37
+          ]
+        }
+      ],
+      "slug": "high-gloss-finish-cycles",
+      "solution": "solutions/w2501728349-cycles.solution",
+      "solution_sha256": "1b54d71c97328c9a2e70d9cd2cfb98d709e196a8cbfe95f0e047d1fd2fcd01b1",
+      "source": "Tournament 2020 · week 7",
+      "tab": "cycles"
+    },
+    {
+      "area": 129,
+      "arms": 11,
       "board": "https://zlbb.faendir.com/puzzles/w3728200145/records",
       "categories": [
         "Cycles"
       ],
       "cost": 330,
       "cycles": 57,
-      "area": 129,
+      "duration_ms": 10350,
+      "frames": 345,
+      "gif": "gifs/roshambonite-cycles-57c-330g.gif",
+      "gif_bytes": 8777467,
+      "gif_sha256": "2bb5770cc0b91d2170ad52c014543c88e82038e4ad1e865a766ffaa31f681751",
+      "id": "w3728200145",
       "instructions": 503,
-      "arms": 11,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Development run. A ring press and a new pickup finished the last transfer earlier.",
+      "preview": "previews/roshambonite-cycles.mp4",
+      "preview_bytes": 2889591,
+      "preview_sha256": "566c42bb06f14788f6085cd3c9e70338110309ee67be917dc1ece9df3aab404e",
+      "puzzle": "Roshambonite",
       "scorecards": [
         {
           "category": "Cycles",
-          "local": [
-            57
-          ],
           "listed": [
             60
+          ],
+          "local": [
+            57
           ]
         }
       ],
+      "slug": "roshambonite-cycles",
       "solution": "solutions/w3728200145.solution",
-      "gif": "gifs/roshambonite-cycles-57c-330g.gif",
-      "preview": "previews/roshambonite-cycles.mp4",
-      "frames": 345,
-      "duration_ms": 10350,
-      "gif_bytes": 8777467,
-      "preview_bytes": 2889591,
-      "gif_sha256": "2bb5770cc0b91d2170ad52c014543c88e82038e4ad1e865a766ffaa31f681751",
-      "preview_sha256": "566c42bb06f14788f6085cd3c9e70338110309ee67be917dc1ece9df3aab404e",
-      "solution_sha256": "67a169cad808e3a41678379d548466bcb73bc6829f374bb62cc4b683d3be32c5"
+      "solution_sha256": "67a169cad808e3a41678379d548466bcb73bc6829f374bb62cc4b683d3be32c5",
+      "source": "Tournament 2026 · week 4",
+      "tab": "cycles"
     },
     {
-      "area": 63,
-      "arms": 13,
-      "board": "https://zlbb.faendir.com/puzzles/P282/records",
+      "area": 137,
+      "arms": 10,
+      "board": "https://zlbb.faendir.com/puzzles/w3728200326/records",
       "categories": [
         "Cycles"
       ],
-      "cost": 590,
-      "cycles": 53,
-      "duration_ms": 9630,
-      "frames": 321,
-      "gif": "gifs/balanced-gold-cycles-53c-590g.gif",
-      "gif_bytes": 3933154,
-      "gif_sha256": "395aec7aaa9c085eb1f91ec340b6ef57ccc4dcdaaf5524330a6369efffaa0a6c",
-      "id": "P282",
-      "instructions": 351,
-      "kind": "PRODUCTION",
-      "preview": "previews/balanced-gold-cycles.mp4",
-      "preview_bytes": 1305786,
-      "preview_sha256": "016009fac97347e07d1b1ef58608ee95f6be28e636f692baac60e2088316dd9c",
-      "puzzle": "Balanced Gold",
+      "cost": 395,
+      "cycles": 55,
+      "duration_ms": 9990,
+      "frames": 333,
+      "gif": "gifs/immortal-filament-cycles-55c-395g.gif",
+      "gif_bytes": 11112735,
+      "gif_sha256": "c387f0ec3b9b010e781c1f728bfdc5531152294b0f43eb461952128d704f1d1c",
+      "id": "w3728200326",
+      "instructions": 133,
+      "kind": "POLYMER_HEIGHT",
+      "method": "Tweak",
+      "method_note": "Adjusted the end of the polymer line. Kept seven of the nine original arm programs.",
+      "preview": "previews/immortal-filament-cycles.mp4",
+      "preview_bytes": 3146711,
+      "preview_sha256": "e0e5ebda19b5277c0d0e7dc1e61a7e69308b84cc65b5d2f34ea8667e30ccd1e5",
+      "puzzle": "Immortal Filament",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/w3728200326/350g-66i-57c-132a-11h-8r-12a1-11h-L",
       "scorecards": [
         {
           "category": "Cycles",
           "listed": [
-            54
+            57
           ],
           "local": [
-            53
+            55
           ]
         }
       ],
-      "slug": "balanced-gold-cycles",
-      "solution": "solutions/P282.solution",
-      "solution_sha256": "574e39993b40e16107e84356d50ee3bf25ee9b090b64c0554952077ddfdd158c",
-      "source": "Journal CVIII · issue VI"
+      "slug": "immortal-filament-cycles",
+      "solution": "solutions/w3728200326-cycles.solution",
+      "solution_sha256": "9756992675708dda2e9b28f417dcf7e4516c2e691d6576b7bcff3e912814cf8e",
+      "source": "Tournament 2026 · week 7",
+      "tab": "cycles"
     },
     {
-      "slug": "brazing-silver-cycles",
-      "id": "P310",
-      "puzzle": "Brazing Silver",
-      "source": "Journal CVIII · issue XII",
-      "kind": "POLYMER_SKEW",
+      "area": 199,
+      "arms": 25,
+      "board": "https://zlbb.faendir.com/puzzles/w2946687073/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 980,
+      "cycles": 87,
+      "duration_ms": 15750,
+      "frames": 525,
+      "gif": "gifs/bicrystal-transceiver-cycles-87c-980g.gif",
+      "gif_bytes": 18506706,
+      "gif_sha256": "b9c47267fc5914bac6f83fd34fa94247dd105d1fd200a48230d7bc3b13dab5a5",
+      "id": "w2946687073",
+      "instructions": 1274,
+      "kind": "NORMAL",
+      "method": "Tweak",
+      "method_note": "Rerouted the last handoff while keeping all 24 original arm positions.",
+      "preview": "previews/bicrystal-transceiver-cycles.mp4",
+      "preview_bytes": 5928291,
+      "preview_sha256": "7e5e45f8a03c875d238ce8bde92537337f6e1d555992a2cffa32cb889085914c",
+      "puzzle": "Bicrystal Transceiver",
+      "reference": "https://zlbb.faendir.com/l/om/3d07444c/w2946687073/935g-500i-88c-193a-17h-13.5w-11b",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            88
+          ],
+          "local": [
+            87
+          ]
+        }
+      ],
+      "slug": "bicrystal-transceiver-cycles",
+      "solution": "solutions/w2946687073-cycles.solution",
+      "solution_sha256": "75a202160748e21116f0d3daef1b2a69d15255c48fb3406441b5cce272cf8ddb",
+      "source": "Tournament 2023 · week 6",
+      "tab": "cycles"
+    },
+    {
+      "area": 266,
+      "arms": 31,
       "board": "https://zlbb.faendir.com/puzzles/P310/records",
       "categories": [
         "Cycles"
       ],
       "cost": 1400,
       "cycles": 38,
-      "area": 266,
+      "duration_ms": 6930,
+      "frames": 231,
+      "gif": "gifs/brazing-silver-cycles-38c-1400g.gif",
+      "gif_bytes": 8648636,
+      "gif_sha256": "3df77dab0b83f662c7983e2085b0e3c89093f20428a9049eff05db1b42eb3b4a",
+      "id": "P310",
       "instructions": 674,
-      "arms": 31,
+      "kind": "POLYMER_SKEW",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/brazing-silver-cycles.mp4",
+      "preview_bytes": 2717979,
+      "preview_sha256": "f99910d6249b488a417cf54228cff44f69ceaf98af43d32a5b1329cc25d2467f",
+      "puzzle": "Brazing Silver",
       "scorecards": [
         {
           "category": "Cycles",
-          "local": [
-            38
-          ],
           "listed": [
             39
+          ],
+          "local": [
+            38
           ]
         }
       ],
+      "slug": "brazing-silver-cycles",
       "solution": "solutions/P310.solution",
-      "gif": "gifs/brazing-silver-cycles-38c-1400g.gif",
-      "preview": "previews/brazing-silver-cycles.mp4",
-      "frames": 231,
-      "duration_ms": 6930,
-      "gif_bytes": 8648636,
-      "preview_bytes": 2717979,
-      "gif_sha256": "3df77dab0b83f662c7983e2085b0e3c89093f20428a9049eff05db1b42eb3b4a",
-      "preview_sha256": "f99910d6249b488a417cf54228cff44f69ceaf98af43d32a5b1329cc25d2467f",
-      "solution_sha256": "5f1db2fe9af018505a4856a19b6ed96e22e62527afb1d7a2cb8f992200ca9da9"
+      "solution_sha256": "5f1db2fe9af018505a4856a19b6ed96e22e62527afb1d7a2cb8f992200ca9da9",
+      "source": "Journal CVIII · issue XII",
+      "tab": "cycles"
     },
     {
-      "area": 72,
-      "arms": 12,
-      "board": "https://zlbb.faendir.com/puzzles/P093/records",
+      "area": 357,
+      "arms": 46,
+      "board": "https://zlbb.faendir.com/puzzles/w3446278995/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1950,
+      "cycles": 32,
+      "duration_ms": 5850,
+      "frames": 195,
+      "gif": "gifs/bulk-transmutation-cycles-32c-1950g.gif",
+      "gif_bytes": 6098005,
+      "gif_sha256": "4b0e3851a0d90fbdbe3429867b006b43fdff116245079735450415374a778f0d",
+      "id": "w3446278995",
+      "instructions": 485,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Added a new set of parallel transfers to the published design.",
+      "preview": "previews/bulk-transmutation-cycles.mp4",
+      "preview_bytes": 2352119,
+      "preview_sha256": "be5fc271a6443634f9f75e56809fda9f33ede6712270c2f1946deaa12f18ec89",
+      "puzzle": "Bulk Transmutation",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/w3446278995/1520g-284i-33c-317a-22h-18.5w-14b",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            33
+          ],
+          "local": [
+            32
+          ]
+        }
+      ],
+      "slug": "bulk-transmutation-cycles",
+      "solution": "solutions/w3446278995-cycles.solution",
+      "solution_sha256": "34084fdb3e6a365ed035cd21826e8af4ff267b848df7f587ec4493d9a79a5b87",
+      "source": "Tournament 2025 · week 6",
+      "tab": "cycles"
+    },
+    {
+      "area": 263,
+      "arms": 27,
+      "board": "https://zlbb.faendir.com/puzzles/P259/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1160,
+      "cycles": 28,
+      "duration_ms": 5130,
+      "frames": 171,
+      "gif": "gifs/grenade-pellet-cycles-28c-1160g.gif",
+      "gif_bytes": 4863814,
+      "gif_sha256": "f4119a0b28acea0db36aaeafa32a2bf6da5386c8a1ff5bd059cdf3077c57a8c7",
+      "id": "P259",
+      "instructions": 295,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Built a different assembly with a new set of transfers.",
+      "preview": "previews/grenade-pellet-cycles.mp4",
+      "preview_bytes": 1641172,
+      "preview_sha256": "bbd035fa979642c986a2a84b4f0447aaea12d4a8d346e1b243e2761d93fe3641",
+      "puzzle": "Grenade Pellet",
+      "reference": "https://zlbb.faendir.com/l/om/5aa200ec/P259/900g-225i-29c-249a-18h-18w-13b",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            29
+          ],
+          "local": [
+            28
+          ]
+        }
+      ],
+      "slug": "grenade-pellet-cycles",
+      "solution": "solutions/P259-cycles.solution",
+      "solution_sha256": "d5c45008a6987dedc1450df5fc69eb35c72bd8354b021daf32b87f40f6cda7d4",
+      "source": "Journal CVIII · issue I",
+      "tab": "cycles"
+    },
+    {
+      "area": 1018,
+      "arms": 63,
+      "board": "https://zlbb.faendir.com/puzzles/P312/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 2450,
+      "cycles": 57,
+      "duration_ms": 10350,
+      "frames": 345,
+      "gif": "gifs/guipure-lace-cycles-57c-2450g.gif",
+      "gif_bytes": 7572607,
+      "gif_sha256": "0568267d64b348c525046d8225b7a6c8095498f4fae59a7666f606016918e138",
+      "id": "P312",
+      "instructions": 1941,
+      "kind": "POLYMER_HEIGHT",
+      "method": "Informed",
+      "method_note": "Reworked our own earlier layout after studying the records.",
+      "preview": "previews/guipure-lace-cycles.mp4",
+      "preview_bytes": 3287876,
+      "preview_sha256": "aec27e1ad1d9faf1f01510360bd1ba07ad6692050a669b55e447db78ee707561",
+      "puzzle": "Guipure Lace",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            58
+          ],
+          "local": [
+            57
+          ]
+        }
+      ],
+      "slug": "guipure-lace-cycles",
+      "solution": "solutions/P312-cycles.solution",
+      "solution_sha256": "90bd4b7c967da047b14132f03b5db41dfef6ca10092b6e158ca2850423937cf3",
+      "source": "Journal CVIII · issue XII",
+      "tab": "cycles"
+    },
+    {
+      "area": 316,
+      "arms": 67,
+      "board": "https://zlbb.faendir.com/puzzles/P288/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 2910,
+      "cycles": 25,
+      "duration_ms": 4590,
+      "frames": 153,
+      "gif": "gifs/marlstone-cycles-25c-2910g.gif",
+      "gif_bytes": 3509795,
+      "gif_sha256": "46846ec0eaea530d26497428fc1999ec2e8828bfa29f800f4fa95d21fd1a5764",
+      "id": "P288",
+      "instructions": 671,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Reworked our earlier machine after studying the published solutions.",
+      "preview": "previews/marlstone-cycles.mp4",
+      "preview_bytes": 1386633,
+      "preview_sha256": "954b6fa38de96a031b6b04cb0c38a16bab28cf2ba1c239a6749504f42ab5b3fb",
+      "puzzle": "Marlstone",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            26
+          ],
+          "local": [
+            25
+          ]
+        }
+      ],
+      "slug": "marlstone-cycles",
+      "solution": "solutions/P288-cycles.solution",
+      "solution_sha256": "c980f33a9eafe321679c6128fd95ca29e94782d11ba76fb92ec3a5edc420d29d",
+      "source": "Journal CVIII · issue VII",
+      "tab": "cycles"
+    },
+    {
+      "area": 268,
+      "arms": 32,
+      "board": "https://zlbb.faendir.com/puzzles/w3446279881/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1310,
+      "cycles": 118,
+      "duration_ms": 21330,
+      "frames": 711,
+      "gif": "gifs/pass-through-alloy-cycles-118c-1310g.gif",
+      "gif_bytes": 19289793,
+      "gif_sha256": "160250c883ac0566ed20f3281d3ed791d794c84f0647ad3afc4950b7b5db4855",
+      "id": "w3446279881",
+      "instructions": 1925,
+      "kind": "NORMAL",
+      "method": "Tweak",
+      "method_note": "Changed the last transfer and retained all 28 original arm positions.",
+      "preview": "previews/pass-through-alloy-cycles.mp4",
+      "preview_bytes": 6452880,
+      "preview_sha256": "83083736831855150921532821ac7e616c8efe4f1bc463bf1b5ffc34842449b8",
+      "puzzle": "Pass-Through Alloy",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/w3446279881/1150g-2198i-119c-263a-19h-18w-12b-17.15r-264a-19h-18w-12b-L",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            119
+          ],
+          "local": [
+            118
+          ]
+        }
+      ],
+      "slug": "pass-through-alloy-cycles",
+      "solution": "solutions/w3446279881-cycles.solution",
+      "solution_sha256": "3983960e0160b72e980ff19b86c417729ef2ec4540d9fc19755f5069c84d9b2b",
+      "source": "Tournament 2025 · week 7",
+      "tab": "cycles"
+    },
+    {
+      "area": 524,
+      "arms": 42,
+      "board": "https://zlbb.faendir.com/puzzles/w3728198961/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1325,
+      "cycles": 29,
+      "duration_ms": 5310,
+      "frames": 177,
+      "gif": "gifs/snow-amputation-cycles-29c-1325g.gif",
+      "gif_bytes": 3205969,
+      "gif_sha256": "e4b617d32cfb989f1184ad13dfcd125144cb7a1dcbeb6050d23b56fa86e3f53f",
+      "id": "w3728198961",
+      "instructions": 244,
+      "kind": "NORMAL",
+      "method": "Tweak",
+      "method_note": "Added a small station to the existing machine for the extra dimer.",
+      "preview": "previews/snow-amputation-cycles.mp4",
+      "preview_bytes": 1214588,
+      "preview_sha256": "f4ab2955e084c586f3c778c490c8ab885d3f9f246a143e860a01ed6d0213a034",
+      "puzzle": "Snow Amputation",
+      "reference": "https://zlbb.faendir.com/l/om/3e963371/w3728198961/1245g-198i-30c-522a-28h-25w-17b-2r-522a-28h-25w-17b",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            30
+          ],
+          "local": [
+            29
+          ]
+        }
+      ],
+      "slug": "snow-amputation-cycles",
+      "solution": "solutions/w3728198961-cycles.solution",
+      "solution_sha256": "adc7c095235c466aaf748a7eb074b666a34ed1dc774addb0b515152c45c07b92",
+      "source": "Tournament 2026 · week 1",
+      "tab": "cycles"
+    },
+    {
+      "area": 187,
+      "arms": 15,
+      "board": "https://zlbb.faendir.com/puzzles/w2788066865/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 780,
+      "cycles": 32,
+      "duration_ms": 5850,
+      "frames": 195,
+      "gif": "gifs/soothing-salve-cycles-32c-780g.gif",
+      "gif_bytes": 5481487,
+      "gif_sha256": "310b0b22323e6d3b1e2e816cd55ade68c166634c8a1e4c4c69b444f7a9c81e4d",
+      "id": "w2788066865",
+      "instructions": 194,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Replaced most of the layout and rebuilt the handoffs.",
+      "preview": "previews/soothing-salve-cycles.mp4",
+      "preview_bytes": 1777876,
+      "preview_sha256": "93a0158b2b4056acd984797bab04c5944a13f46f83d4e55cfb433a9dec949b01",
+      "puzzle": "Soothing Salve",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/w2788066865/875g-186i-33c-250a-20h-14w-12b-4r-250a-20h-14w-12b-L",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            33
+          ],
+          "local": [
+            32
+          ]
+        }
+      ],
+      "slug": "soothing-salve-cycles",
+      "solution": "solutions/w2788066865-cycles.solution",
+      "solution_sha256": "8e1b40a71f6b90c9ed0901eed0c2763cdc456fee302cb7bb73cb7031194aa2a7",
+      "source": "Tournament 2022",
+      "tab": "cycles"
+    },
+    {
+      "area": 349,
+      "arms": 52,
+      "board": "https://zlbb.faendir.com/puzzles/P274/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 2310,
+      "cycles": 23,
+      "duration_ms": 4230,
+      "frames": 141,
+      "gif": "gifs/sparking-pyrite-cycles-23c-2310g.gif",
+      "gif_bytes": 5001529,
+      "gif_sha256": "e3bdafac645ff9d2e85a1f9cc56baf196a5ba1f3ac3836b9998d04a4bda0bef9",
+      "id": "P274",
+      "instructions": 453,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Rebuilt several arm groups on the published layout.",
+      "preview": "previews/sparking-pyrite-cycles.mp4",
+      "preview_bytes": 1821228,
+      "preview_sha256": "edaccbe3b0b14cb841c74f715db587c02539426fd78a85289e52b0dc476032f2",
+      "puzzle": "Sparking Pyrite",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/P274/2150g-616i-24c-342a-26h-17w-16b-4.5r-358a-26h-17w-16b-L",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            24
+          ],
+          "local": [
+            23
+          ]
+        }
+      ],
+      "slug": "sparking-pyrite-cycles",
+      "solution": "solutions/P274-cycles.solution",
+      "solution_sha256": "41dfc4dd2bd9479e51cfe90ad2ecaaa0028530530959c281bbf085484c1f887e",
+      "source": "Journal CVIII · issue IV",
+      "tab": "cycles"
+    },
+    {
+      "area": 171,
+      "arms": 26,
+      "board": "https://zlbb.faendir.com/puzzles/P314/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1045,
+      "cycles": 32,
+      "duration_ms": 5850,
+      "frames": 195,
+      "gif": "gifs/universal-ointment-cycles-32c-1045g.gif",
+      "gif_bytes": 9359661,
+      "gif_sha256": "e28f3b20f4fa48cc9cb864ce52814dbce3f2ecd58fbc5a94bedcad3132837afe",
+      "id": "P314",
+      "instructions": 1050,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Rebuilt most of the arm layout and the delivery route.",
+      "preview": "previews/universal-ointment-cycles.mp4",
+      "preview_bytes": 3004243,
+      "preview_sha256": "af7a7f70f67ce02afffcb2174ea976341e16f8a0b7e5020824359f0e9306d9cd",
+      "puzzle": "Universal Ointment",
+      "reference": "https://zlbb.faendir.com/l/om/d1ad7892/P314/1000g-548i-33c-181a-16h-12w-12b-4r-181a-16h-12w-12b-L",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            33
+          ],
+          "local": [
+            32
+          ]
+        }
+      ],
+      "slug": "universal-ointment-cycles",
+      "solution": "solutions/P314-cycles.solution",
+      "solution_sha256": "8ea68c80faceb1dd04e50f4d7228ff62ffe26dcb778531b22d301e5a6ab0c306",
+      "source": "Journal CVIII · issue XII",
+      "tab": "cycles"
+    },
+    {
+      "area": 125,
+      "arms": 11,
+      "board": "https://zlbb.faendir.com/puzzles/w1611998067/records",
       "categories": [
         "Cycles"
       ],
       "cost": 480,
-      "cycles": 133,
-      "duration_ms": 24030,
-      "frames": 801,
-      "gif": "gifs/conductive-enamel-cycles-133c-480g.gif",
-      "gif_bytes": 10909642,
-      "gif_sha256": "6950e37a441084e6ae23879f0a65287b65166f53f62185c39e0f4ae7648f1d71",
-      "id": "P093",
-      "instructions": 904,
-      "kind": "PRODUCTION",
-      "preview": "previews/conductive-enamel-cycles.mp4",
-      "preview_bytes": 3426815,
-      "preview_sha256": "7047d070fe7eb7e61cda93d77601614563c5aa2bb85101bc461426aa28c7aa0e",
-      "puzzle": "Conductive Enamel",
+      "cycles": 16,
+      "duration_ms": 2970,
+      "frames": 99,
+      "gif": "gifs/unwinding-cycles-16c-480g.gif",
+      "gif_bytes": 2400928,
+      "gif_sha256": "b15b204a111dac2b42c9862b37ffb959e22bd8486fdc9482845dc94387970c04",
+      "id": "w1611998067",
+      "instructions": 106,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Built a different machine after studying the published designs.",
+      "preview": "previews/unwinding-cycles.mp4",
+      "preview_bytes": 807168,
+      "preview_sha256": "6082f099139d369c03beda9022ac55bf834cc9a14a525b87e869df0b05d2810c",
+      "puzzle": "Unwinding",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/w1611998067/455g-252i-17c-56a-9h-8w-6b-2r-56a-9h-8w-6b-L",
       "scorecards": [
         {
           "category": "Cycles",
           "listed": [
-            134
+            17
           ],
           "local": [
-            133
+            16
           ]
         }
       ],
-      "slug": "conductive-enamel-cycles",
-      "solution": "solutions/P093.solution",
-      "solution_sha256": "fc34a297a96d9a49ed850cdd007bb2d42b35a470113939c24ca5591dd08f01cb",
-      "source": "Journal XCIX · issue VI"
+      "slug": "unwinding-cycles",
+      "solution": "solutions/w1611998067-cycles.solution",
+      "solution_sha256": "a47cef83a57930e1b7215e94a3dfb4e2a2f83b62dcc059cc9b85cceadf1cdf11",
+      "source": "Tournament 2019 · week 1",
+      "tab": "cycles"
     },
     {
-      "slug": "vanishing-material-cycles",
-      "id": "P105",
-      "puzzle": "Vanishing Material",
-      "source": "Journal XCIX · issue IX",
-      "kind": "PRODUCTION",
-      "board": "https://zlbb.faendir.com/puzzles/P105/records",
+      "area": 308,
+      "arms": 30,
+      "board": "https://zlbb.faendir.com/puzzles/w2946683186/records",
       "categories": [
         "Cycles"
       ],
-      "cost": 400,
-      "cycles": 118,
-      "area": 70,
-      "instructions": 649,
-      "arms": 8,
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "local": [
-            118
-          ],
-          "listed": [
-            119
-          ]
-        }
-      ],
-      "solution": "solutions/P105.solution",
-      "gif": "gifs/vanishing-material-cycles-118c-400g.gif",
-      "preview": "previews/vanishing-material-cycles.mp4",
-      "frames": 711,
-      "duration_ms": 21330,
-      "gif_bytes": 10145332,
-      "preview_bytes": 2960448,
-      "gif_sha256": "6a784c887583ec04f624998a9c8a8256d59f536f6bdf21fdb4916610cdb8c175",
-      "preview_sha256": "9250d5c2a6d739724df231f4b130d30dac6e18484f3cd30941f08aa0ec730913",
-      "solution_sha256": "6c7ca5997327c672da0140780f99f593b950a832fd8fa6ab281761e9615a97e2"
-    },
-    {
-      "area": 224,
-      "arms": 19,
-      "board": "https://zlbb.faendir.com/puzzles/P248/records",
-      "categories": [
-        "CG",
-        "CA",
-        "CX"
-      ],
-      "cost": 835,
-      "cycles": 50,
-      "duration_ms": 9090,
-      "frames": 303,
-      "gif": "gifs/bandage-thread-cg-50c-835g.gif",
-      "gif_bytes": 8739168,
-      "gif_sha256": "1e6aa56870cc2c7c48f043c7771946ecc019529ab2e97f5428138e7afaaccad4",
-      "id": "P248",
-      "instructions": 518,
-      "kind": "POLYMER_HEIGHT",
-      "preview": "previews/bandage-thread-cg.mp4",
-      "preview_bytes": 2931350,
-      "preview_sha256": "4784d7a57578cea5407c0403a1c32c885d36194f4c33ceb24ddb136617f3bb6c",
-      "puzzle": "Bandage Thread",
-      "scorecards": [
-        {
-          "category": "CG",
-          "listed": [
-            50,
-            865,
-            272
-          ],
-          "local": [
-            50,
-            835,
-            224
-          ]
-        },
-        {
-          "category": "CA",
-          "listed": [
-            50,
-            272,
-            865
-          ],
-          "local": [
-            50,
-            224,
-            835
-          ]
-        },
-        {
-          "category": "CX",
-          "listed": [
-            50,
-            235280
-          ],
-          "local": [
-            50,
-            187040
-          ]
-        }
-      ],
-      "slug": "bandage-thread-cg",
-      "solution": "solutions/P248.solution",
-      "solution_sha256": "64effbfd0b308106d47c64549079d4cee366afca267a0e76dfb0d40a64e2cff0",
-      "source": "Journal XCIX · issue X"
-    },
-    {
-      "area": 144,
-      "arms": 15,
-      "board": "https://zlbb.faendir.com/puzzles/P296/records",
-      "categories": [
-        "CA"
-      ],
-      "cost": 600,
-      "cycles": 26,
-      "duration_ms": 4770,
-      "frames": 159,
-      "gif": "gifs/durable-stitching-ca-26c-600g.gif",
-      "gif_bytes": 9517023,
-      "gif_sha256": "7178636917d8c376264825aabead4ae9b4f9befd2df2ffb32fdfaa6be81ebe44",
-      "id": "P296",
-      "instructions": 311,
-      "kind": "POLYMER_HEIGHT",
-      "preview": "previews/durable-stitching-ca.mp4",
-      "preview_bytes": 2380772,
-      "preview_sha256": "9657c98d163472b7030b647cfeea431e9796ac3986cbe36d940d09569814a9e4",
-      "puzzle": "Durable Stitching",
-      "scorecards": [
-        {
-          "category": "CA",
-          "listed": [
-            26,
-            165,
-            515
-          ],
-          "local": [
-            26,
-            144,
-            600
-          ]
-        }
-      ],
-      "slug": "durable-stitching-ca",
-      "solution": "solutions/P296.solution",
-      "solution_sha256": "85550d864dad171bfdb69ee2af5402433711270911d8026451e5452e0b5e1a3a",
-      "source": "Journal CVIII · issue IX"
-    },
-    {
-      "area": 79,
-      "arms": 5,
-      "board": "https://zlbb.faendir.com/puzzles/P289/records",
-      "categories": [
-        "CG_P"
-      ],
-      "cost": 150,
-      "cycles": 41,
-      "duration_ms": 7470,
-      "frames": 249,
-      "gif": "gifs/fructifying-water-cg-p-41c-150g.gif",
-      "gif_bytes": 4381217,
-      "gif_sha256": "ea13ccdf341ea03530fce3deba060d84abbdd346692ea8e693cd8ef338e19711",
-      "id": "P289",
-      "instructions": 144,
-      "kind": "PRODUCTION",
-      "preview": "previews/fructifying-water-cg-p.mp4",
-      "preview_bytes": 1084266,
-      "preview_sha256": "9d7d62a82ec74793365bacb80f16cbe0ffd546a0d66392280de5235e4d444b22",
-      "puzzle": "Fructifying Water",
-      "scorecards": [
-        {
-          "category": "CG_P",
-          "listed": [
-            41,
-            185,
-            23
-          ],
-          "local": [
-            41,
-            150,
-            144
-          ]
-        }
-      ],
-      "slug": "fructifying-water-cg-p",
-      "solution": "solutions/P289.solution",
-      "solution_sha256": "56b5844ca3f46e207982be816439c732261724990688fced8fd60d5d73844eb1",
-      "source": "Journal CVIII · issue VII · Original program"
-    },
-    {
-      "area": 79,
-      "arms": 5,
-      "board": "https://zlbb.faendir.com/puzzles/P289/records",
-      "categories": [
-        "CI_P",
-        "CX_P"
-      ],
-      "cost": 150,
-      "cycles": 41,
-      "duration_ms": 7470,
-      "frames": 249,
-      "gif": "gifs/fructifying-water-ci-p-41c-150g.gif",
-      "gif_bytes": 4415173,
-      "gif_sha256": "12fa1cc531ab0a0981ceaf58c54953da31d18ceb2ceaeea28f0fe9bca281d2e4",
-      "id": "P289",
-      "instructions": 22,
-      "kind": "PRODUCTION",
-      "post_exposure": true,
-      "preview": "previews/fructifying-water-ci-p.mp4",
-      "preview_bytes": 1092636,
-      "preview_sha256": "0b0318a28374db2eb00b23c5bf3f8adaf32bbd05187a32cf5a76c653880acdb3",
-      "puzzle": "Fructifying Water",
-      "scorecards": [
-        {
-          "category": "CI_P",
-          "listed": [
-            41,
-            23,
-            185
-          ],
-          "local": [
-            41,
-            22,
-            150
-          ]
-        },
-        {
-          "category": "CX_P",
-          "listed": [
-            41,
-            4255
-          ],
-          "local": [
-            41,
-            3300
-          ]
-        }
-      ],
-      "slug": "fructifying-water-ci-p",
-      "solution": "solutions/P289-short.solution",
-      "solution_sha256": "5656f22c2ca36f6df386ff2470068b2779aa66f02553ccde94c63a7a96050769",
-      "source": "Journal CVIII · issue VII · Short program",
-      "variant": "Short program · 22 instructions"
-    },
-    {
-      "slug": "gilding-wax-ca",
-      "id": "P279",
-      "puzzle": "Gilding Wax",
-      "source": "Journal CVIII · issue V",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P279/records",
-      "categories": [
-        "CA"
-      ],
-      "cost": 520,
-      "cycles": 50,
-      "area": 94,
-      "instructions": 420,
-      "arms": 14,
-      "scorecards": [
-        {
-          "category": "CA",
-          "local": [
-            50,
-            94,
-            520
-          ],
-          "listed": [
-            50,
-            107,
-            585
-          ]
-        }
-      ],
-      "solution": "solutions/P279-ae8c6a79746f.solution",
-      "gif": "gifs/gilding-wax-ca-50c-520g.gif",
-      "preview": "previews/gilding-wax-ca.mp4",
-      "frames": 303,
-      "duration_ms": 9090,
-      "gif_bytes": 6997032,
-      "preview_bytes": 2361218,
-      "gif_sha256": "3b65c77545deb29d26b6be760ecf2ba0c5277c1bb0db0861123c5719f45dfb9b",
-      "preview_sha256": "469c7971bdcc9ff15159306c3dac7e0bf96daaab1a5d38cf114a8798957a425b",
-      "solution_sha256": "ae8c6a79746fbddb84f9890ada895d38dd9bb6d1eac4074f93a3692029c0df63"
-    },
-    {
-      "slug": "gilding-wax-cg",
-      "id": "P279",
-      "puzzle": "Gilding Wax",
-      "source": "Journal CVIII · issue V",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P279/records",
-      "categories": [
-        "CG",
-        "CX"
-      ],
-      "cost": 470,
-      "cycles": 50,
-      "area": 96,
-      "instructions": 410,
-      "arms": 14,
-      "scorecards": [
-        {
-          "category": "CG",
-          "local": [
-            50,
-            470,
-            96
-          ],
-          "listed": [
-            50,
-            585,
-            107
-          ]
-        },
-        {
-          "category": "CX",
-          "local": [
-            50,
-            45120
-          ],
-          "listed": [
-            50,
-            62595
-          ]
-        }
-      ],
-      "solution": "solutions/P279.solution",
-      "gif": "gifs/gilding-wax-cg-50c-470g.gif",
-      "preview": "previews/gilding-wax-cg.mp4",
-      "frames": 303,
-      "duration_ms": 9090,
-      "gif_bytes": 6433667,
-      "preview_bytes": 2231545,
-      "gif_sha256": "8056fc53ea51eb6ab251b96c32577760b65284720983617a571c759130f7ef44",
-      "preview_sha256": "18538374e9d9f25eeaf814d742aa76bdea84d8fd25a02728c4f6d6d1acbf687e",
-      "solution_sha256": "a5b69c14a6496799f2c7461d1e5062030c350e9fbb244e041efd25decc1095b3"
-    },
-    {
-      "area": 212,
-      "arms": 30,
-      "board": "https://zlbb.faendir.com/puzzles/P259/records",
-      "categories": [
-        "CA"
-      ],
-      "cost": 1370,
+      "cost": 1250,
       "cycles": 29,
       "duration_ms": 5310,
       "frames": 177,
-      "gif": "gifs/grenade-pellet-ca-29c-1370g.gif",
-      "gif_bytes": 3189110,
-      "gif_sha256": "8e184db6d72e51372660b7882992b75e04aba9c8c46bc7ac8a871b68e462dfca",
-      "id": "P259",
-      "instructions": 311,
+      "gif": "gifs/waste-reclamation-cycles-29c-1250g.gif",
+      "gif_bytes": 6245026,
+      "gif_sha256": "a6798c8e27d2941465737510d301dd43c6b7b3b0d3b12db2acfc3d67f1c3f7b2",
+      "id": "w2946683186",
+      "instructions": 182,
       "kind": "NORMAL",
-      "preview": "previews/grenade-pellet-ca.mp4",
-      "preview_bytes": 1166956,
-      "preview_sha256": "694befe04e79487ff68a0fae7aa7c7ef0445a48bd25b2647fd11abc8259fffdc",
-      "puzzle": "Grenade Pellet",
+      "method": "Tweak",
+      "method_note": "Replaced the final transfer. Kept 26 of the 29 original arm programs.",
+      "preview": "previews/waste-reclamation-cycles.mp4",
+      "preview_bytes": 1985047,
+      "preview_sha256": "73a9e5d91d5e9169572b0293c3816a1917f583bfbad4728ebb9bf0588a2601ab",
+      "puzzle": "Waste Reclamation",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/w2946683186/1235g-180i-30c-331a-19h-21w-15b",
       "scorecards": [
         {
-          "category": "CA",
+          "category": "Cycles",
           "listed": [
-            29,
-            249,
-            900
+            30
           ],
           "local": [
-            29,
-            212,
-            1370
+            29
           ]
         }
       ],
-      "slug": "grenade-pellet-ca",
-      "solution": "solutions/P259.solution",
-      "solution_sha256": "6e29af576bbd814436eb5fddd5c0a970898c01c222c2051eaba5981793a819a1",
-      "source": "Journal CVIII · issue I"
+      "slug": "waste-reclamation-cycles",
+      "solution": "solutions/w2946683186-cycles.solution",
+      "solution_sha256": "4728b2f742fc2c9a4605843ffc3429ec2f7029beeb8b53fd24b6a557a471b028",
+      "source": "Tournament 2023 · week 2",
+      "tab": "cycles"
     },
     {
-      "slug": "grindstone-cg",
-      "id": "P305",
-      "puzzle": "Grindstone",
-      "source": "Journal CVIII · issue XI",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P305/records",
-      "categories": [
-        "CG",
-        "CX"
-      ],
-      "cost": 925,
-      "cycles": 31,
-      "area": 174,
-      "instructions": 618,
-      "arms": 27,
-      "scorecards": [
-        {
-          "category": "CG",
-          "local": [
-            31,
-            925,
-            174
-          ],
-          "listed": [
-            31,
-            1045,
-            163
-          ]
-        },
-        {
-          "category": "CX",
-          "local": [
-            31,
-            160950
-          ],
-          "listed": [
-            31,
-            170335
-          ]
-        }
-      ],
-      "solution": "solutions/P305.solution",
-      "gif": "gifs/grindstone-cg-31c-925g.gif",
-      "preview": "previews/grindstone-cg.mp4",
-      "frames": 189,
-      "duration_ms": 5670,
-      "gif_bytes": 4958109,
-      "preview_bytes": 1757523,
-      "gif_sha256": "12568f812f1fa99d3d98643bd4c167f5cadcbd1248b4449deff706359b37c85c",
-      "preview_sha256": "57340652b4489216083337de6f6403c2747078563972964a476bbc83aa06761d",
-      "solution_sha256": "5ced02a3552ef8ca8c02a5b4674725416e1ec4689b7c4046f661128ca4c71500"
-    },
-    {
-      "slug": "high-explosive-ca",
-      "id": "P271",
-      "puzzle": "High Explosive",
-      "source": "Journal CVIII · issue IV",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P271/records",
-      "categories": [
-        "CA"
-      ],
-      "cost": 1405,
-      "cycles": 44,
-      "area": 210,
-      "instructions": 551,
-      "arms": 30,
-      "scorecards": [
-        {
-          "category": "CA",
-          "local": [
-            44,
-            210,
-            1405
-          ],
-          "listed": [
-            44,
-            232,
-            930
-          ]
-        }
-      ],
-      "solution": "solutions/P271-12e08d725ea7.solution",
-      "gif": "gifs/high-explosive-ca-44c-1405g.gif",
-      "preview": "previews/high-explosive-ca.mp4",
-      "frames": 267,
-      "duration_ms": 8010,
-      "gif_bytes": 5974210,
-      "preview_bytes": 2393715,
-      "gif_sha256": "b65c8c1e823098475342205b707bd530d5b13287daecc1aaea1644a9134fd096",
-      "preview_sha256": "74aeab3f6c3639fa3b49cb833918da41c81ef752f164d2d092ceb4b4349aa337",
-      "solution_sha256": "12e08d725ea755a495f4a52e2bcc552401d15ffe7267040c9b93865f409bf115"
-    },
-    {
-      "slug": "inductive-foil-cg",
-      "id": "P280",
-      "puzzle": "Inductive Foil",
-      "source": "Journal CVIII · issue VI",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P280/records",
-      "categories": [
-        "CG"
-      ],
-      "cost": 530,
-      "cycles": 166,
-      "area": 156,
-      "instructions": 1167,
-      "arms": 15,
-      "scorecards": [
-        {
-          "category": "CG",
-          "listed": [
-            166,
-            540,
-            122
-          ],
-          "local": [
-            166,
-            530,
-            156
-          ]
-        }
-      ],
-      "solution": "solutions/P280.solution",
-      "gif": "gifs/inductive-foil-cg-166c-530g.gif",
-      "preview": "previews/inductive-foil-cg.mp4",
-      "frames": 999,
-      "duration_ms": 29970,
-      "gif_bytes": 18095219,
-      "preview_bytes": 6294786,
-      "gif_sha256": "6b16c5f34e021b01e88d6b5176a3847817549e034a65ed7f68d37820125380d3",
-      "preview_sha256": "a6cc8edbbd58972b3839b4ed6c47e55a798033116651460eb96cd373000b64c2",
-      "solution_sha256": "23b65736edaa30c0d71e19d79197f84db7cb011e8cc42e56c1a8dfe3d3133216"
-    },
-    {
-      "area": 233,
-      "arms": 39,
-      "board": "https://zlbb.faendir.com/puzzles/P263/records",
-      "categories": [
-        "CG",
-        "CA",
-        "CX"
-      ],
-      "cost": 1490,
-      "cycles": 35,
-      "duration_ms": 6390,
-      "frames": 213,
-      "gif": "gifs/leaching-agent-cg-35c-1490g.gif",
-      "gif_bytes": 4012583,
-      "gif_sha256": "c49ea53b098f40be57867163b2319e89630674b160ce0871605d793452ad675b",
-      "id": "P263",
-      "instructions": 409,
-      "kind": "NORMAL",
-      "preview": "previews/leaching-agent-cg.mp4",
-      "preview_bytes": 1401252,
-      "preview_sha256": "7652b0de68b64caa4d44d0b0bfe3df23ab4871d20bea6837adedaec7df51f684",
-      "puzzle": "Leaching Agent",
-      "scorecards": [
-        {
-          "category": "CG",
-          "listed": [
-            35,
-            1590,
-            257
-          ],
-          "local": [
-            35,
-            1490,
-            233
-          ]
-        },
-        {
-          "category": "CA",
-          "listed": [
-            35,
-            257,
-            1590
-          ],
-          "local": [
-            35,
-            233,
-            1490
-          ]
-        },
-        {
-          "category": "CX",
-          "listed": [
-            35,
-            408630
-          ],
-          "local": [
-            35,
-            347170
-          ]
-        }
-      ],
-      "slug": "leaching-agent-cg",
-      "solution": "solutions/P263.solution",
-      "solution_sha256": "42ea3943747e49d7fb0c417576c2e714eef73d722439b21783c84f46ab436448",
-      "source": "Journal CVIII · issue II"
-    },
-    {
-      "slug": "metal-division-cg",
-      "id": "P208",
-      "puzzle": "Metal Division",
-      "source": "De Re Metallica · Chapter II",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P208/records",
-      "categories": [
-        "CG"
-      ],
-      "cost": 360,
-      "cycles": 17,
-      "area": 67,
-      "instructions": 117,
-      "arms": 12,
-      "scorecards": [
-        {
-          "category": "CG",
-          "local": [
-            17,
-            360,
-            67
-          ],
-          "listed": [
-            17,
-            420,
-            47
-          ]
-        }
-      ],
-      "solution": "solutions/P208.solution",
-      "gif": "gifs/metal-division-cg-17c-360g.gif",
-      "preview": "previews/metal-division-cg.mp4",
-      "frames": 105,
-      "duration_ms": 3150,
-      "gif_bytes": 2061569,
-      "preview_bytes": 688693,
-      "gif_sha256": "a8122203dc023070fdc9140760b22e150bac4f4158e9aac5a0d7047fe7f085a3",
-      "preview_sha256": "feec61bfa8d196435b72686425585b09b3be5da6902358f52f732b34849b953e",
-      "solution_sha256": "6373d2fd1360b56d75ddd23e81d9382873ab252fd3f3bd62ad3ab8e47c8df9e5"
-    },
-    {
-      "slug": "mild-steel-ca",
-      "id": "P308",
-      "puzzle": "Mild Steel",
-      "source": "Journal CVIII · issue XI",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P308/records",
-      "categories": [
-        "CA"
-      ],
-      "cost": 1060,
-      "cycles": 50,
       "area": 155,
-      "instructions": 486,
-      "arms": 28,
-      "scorecards": [
-        {
-          "category": "CA",
-          "local": [
-            50,
-            155,
-            1060
-          ],
-          "listed": [
-            50,
-            180,
-            935
-          ]
-        }
-      ],
-      "solution": "solutions/P308-5992250e3e0e.solution",
-      "gif": "gifs/mild-steel-ca-50c-1060g.gif",
-      "preview": "previews/mild-steel-ca.mp4",
-      "frames": 303,
-      "duration_ms": 9090,
-      "gif_bytes": 4764214,
-      "preview_bytes": 1851889,
-      "gif_sha256": "bd8008bfe7ca3ec11a0641fd4bdf39b8e33e53bd1f87caa132d76274f85d5925",
-      "preview_sha256": "711eb743401d7d0ee5cbc931f354d03e8dd3562e818c056ba3162c698e348a62",
-      "solution_sha256": "5992250e3e0efe16416538677551c398c00380fceac441ba78a037aeb812d7c8"
-    },
-    {
-      "slug": "mild-steel-cx",
-      "id": "P308",
-      "puzzle": "Mild Steel",
-      "source": "Journal CVIII · issue XI",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P308/records",
-      "categories": [
-        "CX"
-      ],
-      "cost": 1040,
-      "cycles": 50,
-      "area": 157,
-      "instructions": 486,
-      "arms": 28,
-      "scorecards": [
-        {
-          "category": "CX",
-          "local": [
-            50,
-            163280
-          ],
-          "listed": [
-            50,
-            168300
-          ]
-        }
-      ],
-      "solution": "solutions/P308.solution",
-      "gif": "gifs/mild-steel-cx-50c-1040g.gif",
-      "preview": "previews/mild-steel-cx.mp4",
-      "frames": 303,
-      "duration_ms": 9090,
-      "gif_bytes": 4785831,
-      "preview_bytes": 1876186,
-      "gif_sha256": "7145b11247048e665eb7e7447279e82064a8872778d510a4a5bc811d7212cb2a",
-      "preview_sha256": "cbbb8159dae13058bc743f92b6bc71a25b66b6025c71c814563b20465f56d2f5",
-      "solution_sha256": "9fb140798f97abeae43ec323b7f44b69c85010cc843ad259d8402a053c0daec1"
-    },
-    {
-      "area": 185,
-      "arms": 17,
-      "board": "https://zlbb.faendir.com/puzzles/P298/records",
-      "categories": [
-        "CG",
-        "CX"
-      ],
-      "cost": 600,
-      "cycles": 40,
-      "duration_ms": 7290,
-      "frames": 243,
-      "gif": "gifs/mirroring-amalgam-cg-40c-600g.gif",
-      "gif_bytes": 5457208,
-      "gif_sha256": "61e1860807aa09a7681e32347e124500df606a9c48b464b4554070d5b09a2fea",
-      "id": "P298",
-      "instructions": 338,
-      "kind": "POLYMER_WIDTH",
-      "preview": "previews/mirroring-amalgam-cg.mp4",
-      "preview_bytes": 1721674,
-      "preview_sha256": "82aa5cd88a24e133451aca62c3472ec707d56ade6ab81cf97f6589625a0e7136",
-      "puzzle": "Mirroring Amalgam",
-      "scorecards": [
-        {
-          "category": "CG",
-          "listed": [
-            40,
-            765,
-            193
-          ],
-          "local": [
-            40,
-            600,
-            185
-          ]
-        },
-        {
-          "category": "CX",
-          "listed": [
-            40,
-            147645
-          ],
-          "local": [
-            40,
-            111000
-          ]
-        }
-      ],
-      "slug": "mirroring-amalgam-cg",
-      "solution": "solutions/P298-CG.solution",
-      "solution_sha256": "05435f0923745e5a07c12904674cd28441d1600537977e631bb1d07ca47f998b",
-      "source": "Journal CVIII · issue IX"
-    },
-    {
-      "area": 184,
-      "arms": 17,
-      "board": "https://zlbb.faendir.com/puzzles/P298/records",
-      "categories": [
-        "CA"
-      ],
-      "cost": 620,
-      "cycles": 40,
-      "duration_ms": 7290,
-      "frames": 243,
-      "gif": "gifs/mirroring-amalgam-ca-40c-620g.gif",
-      "gif_bytes": 5417510,
-      "gif_sha256": "ae17d72639855c9ac0d258d3de7bdf1798c086a353310af25fb0fb86de1b137f",
-      "id": "P298",
-      "instructions": 338,
-      "kind": "POLYMER_WIDTH",
-      "preview": "previews/mirroring-amalgam-ca.mp4",
-      "preview_bytes": 1724068,
-      "preview_sha256": "ea2a6718733356bd9ac38f431a4a61ff66ce5c3cd5d9b2a62797d189aa78e731",
-      "puzzle": "Mirroring Amalgam",
-      "scorecards": [
-        {
-          "category": "CA",
-          "listed": [
-            40,
-            193,
-            765
-          ],
-          "local": [
-            40,
-            184,
-            620
-          ]
-        }
-      ],
-      "slug": "mirroring-amalgam-ca",
-      "solution": "solutions/P298-CA.solution",
-      "solution_sha256": "d08657b0d1faa976ca2cfc7c32bb5771e678160fc17e68d83dc2d2cd9145c589",
-      "source": "Journal CVIII · issue IX"
-    },
-    {
-      "area": 205,
-      "arms": 33,
-      "board": "https://zlbb.faendir.com/puzzles/P260/records",
-      "categories": [
-        "CG"
-      ],
-      "cost": 1200,
-      "cycles": 39,
-      "duration_ms": 7110,
-      "frames": 237,
-      "gif": "gifs/pig-iron-cg-39c-1200g.gif",
-      "gif_bytes": 4688034,
-      "gif_sha256": "896e2608159c4deebef37f5b25eff5d4d9caab564ac6de48d2c9b4a4d8526538",
-      "id": "P260",
-      "instructions": 524,
-      "kind": "NORMAL",
-      "preview": "previews/pig-iron-cg.mp4",
-      "preview_bytes": 1627586,
-      "preview_sha256": "df6bb283b53f5375e7f8aa921e7f2c6bdf2b29f0e3e48899c5fa41bacc7766b2",
-      "puzzle": "Pig Iron",
-      "scorecards": [
-        {
-          "category": "CG",
-          "listed": [
-            39,
-            1255,
-            163
-          ],
-          "local": [
-            39,
-            1200,
-            205
-          ]
-        }
-      ],
-      "slug": "pig-iron-cg",
-      "solution": "solutions/P260.solution",
-      "solution_sha256": "fcd231490f78d033b8c7a1e7645d12764a2957891edf924ec280eca257b7e6fe",
-      "source": "Journal CVIII · issue II"
-    },
-    {
-      "slug": "potent-potables-cg",
-      "id": "w2501727721",
-      "puzzle": "Potent Potables",
-      "source": "Tournament 2020 · week 1",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/w2501727721/records",
-      "categories": [
-        "CG"
-      ],
-      "cost": 370,
-      "cycles": 28,
-      "area": 131,
-      "instructions": 225,
-      "arms": 10,
-      "scorecards": [
-        {
-          "category": "CG",
-          "local": [
-            28,
-            370,
-            131
-          ],
-          "listed": [
-            28,
-            425,
-            113
-          ]
-        }
-      ],
-      "solution": "solutions/w2501727721.solution",
-      "gif": "gifs/potent-potables-cg-28c-370g.gif",
-      "preview": "previews/potent-potables-cg.mp4",
-      "frames": 171,
-      "duration_ms": 5130,
-      "gif_bytes": 4753788,
-      "preview_bytes": 1559205,
-      "gif_sha256": "f3610f2982c42cce22c9b32c422536b1f80337bc58c2fee97801dd9536fa07fb",
-      "preview_sha256": "5e4a450f6bcdd27d147858cfa231110987ffda237a3c749d86530a75567d82c7",
-      "solution_sha256": "36f953ac5987db0a8c5918f4fdd535aeedd4b58ae848fc0f75e29244c17ff7b6"
-    },
-    {
-      "slug": "rosewater-cg",
-      "id": "P285",
-      "puzzle": "Rosewater",
-      "source": "Journal CVIII · issue VII",
-      "kind": "NORMAL",
+      "arms": 21,
       "board": "https://zlbb.faendir.com/puzzles/P285/records",
       "categories": [
-        "CG",
+        "CX",
         "CA",
-        "CX"
+        "CG"
       ],
       "cost": 785,
       "cycles": 51,
-      "area": 155,
+      "duration_ms": 9270,
+      "frames": 309,
+      "gif": "gifs/rosewater-cg-51c-785g.gif",
+      "gif_bytes": 6049296,
+      "gif_sha256": "fcf89aad2fbcfff7878c175add67753c99b1886bb52312e6e67400346bf20072",
+      "id": "P285",
       "instructions": 642,
-      "arms": 21,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "We rebuilt waste handling on our earlier machine after studying the record.",
+      "preview": "previews/rosewater-cg.mp4",
+      "preview_bytes": 2316892,
+      "preview_sha256": "4039b5de87dbbcbd1f85959bb32caf98e9af2e083de0d115abd723664cfc5034",
+      "puzzle": "Rosewater",
       "scorecards": [
         {
-          "category": "CG",
-          "local": [
-            51,
-            785,
-            155
-          ],
+          "category": "CX",
           "listed": [
             51,
-            1550,
-            357
+            553350
+          ],
+          "local": [
+            51,
+            121675
           ]
         },
         {
           "category": "CA",
-          "local": [
-            51,
-            155,
-            785
-          ],
           "listed": [
             51,
             357,
             1550
-          ]
-        },
-        {
-          "category": "CX",
+          ],
           "local": [
             51,
-            121675
-          ],
-          "listed": [
-            51,
-            553350
+            155,
+            785
           ]
-        }
-      ],
-      "solution": "solutions/P285.solution",
-      "gif": "gifs/rosewater-cg-51c-785g.gif",
-      "preview": "previews/rosewater-cg.mp4",
-      "frames": 309,
-      "duration_ms": 9270,
-      "gif_bytes": 6049296,
-      "preview_bytes": 2316892,
-      "gif_sha256": "fcf89aad2fbcfff7878c175add67753c99b1886bb52312e6e67400346bf20072",
-      "preview_sha256": "4039b5de87dbbcbd1f85959bb32caf98e9af2e083de0d115abd723664cfc5034",
-      "solution_sha256": "fb381d06d47c3c268c1378e6a9b83e5efe9d5448c69362893c8be2fc59903ffc"
-    },
-    {
-      "area": 209,
-      "arms": 36,
-      "board": "https://zlbb.faendir.com/puzzles/P294/records",
-      "categories": [
-        "CG",
-        "CA",
-        "CX"
-      ],
-      "cost": 1450,
-      "cycles": 78,
-      "duration_ms": 14130,
-      "frames": 471,
-      "gif": "gifs/storm-sensing-potion-cg-78c-1450g.gif",
-      "gif_bytes": 18692349,
-      "gif_sha256": "97ac106e343ce6fc2499327c2295c764d744de613c38fb7f4bf55d75560d6dd5",
-      "id": "P294",
-      "instructions": 1699,
-      "kind": "NORMAL",
-      "preview": "previews/storm-sensing-potion-cg.mp4",
-      "preview_bytes": 6210354,
-      "preview_sha256": "feb71d4fd77574a74d00fc5f232c1640caab835e5daf114ed383d021a274bcfd",
-      "puzzle": "Storm-Sensing Potion",
-      "scorecards": [
+        },
         {
           "category": "CG",
           "listed": [
-            78,
-            1580,
-            272
+            51,
+            1550,
+            357
           ],
           "local": [
-            78,
-            1450,
-            209
-          ]
-        },
-        {
-          "category": "CA",
-          "listed": [
-            78,
-            272,
-            1580
-          ],
-          "local": [
-            78,
-            209,
-            1450
-          ]
-        },
-        {
-          "category": "CX",
-          "listed": [
-            78,
-            429760
-          ],
-          "local": [
-            78,
-            303050
+            51,
+            785,
+            155
           ]
         }
       ],
-      "slug": "storm-sensing-potion-cg",
-      "solution": "solutions/P294.solution",
-      "solution_sha256": "4485470191feec672e217cd65c8a8994f8e72f949ef0a9e6532cc39089193963",
-      "source": "Journal CVIII · issue VIII"
+      "slug": "rosewater-cg",
+      "solution": "solutions/P285.solution",
+      "solution_sha256": "fb381d06d47c3c268c1378e6a9b83e5efe9d5448c69362893c8be2fc59903ffc",
+      "source": "Journal CVIII · issue VII",
+      "tab": "cycles"
     },
     {
-      "slug": "vaporous-solvent-ca",
-      "id": "P098",
-      "puzzle": "Vaporous Solvent",
-      "source": "Journal XCIX · issue VII",
-      "kind": "NORMAL",
-      "board": "https://zlbb.faendir.com/puzzles/P098/records",
-      "categories": [
-        "CA"
-      ],
-      "cost": 520,
-      "cycles": 75,
-      "area": 76,
-      "instructions": 578,
-      "arms": 14,
-      "scorecards": [
-        {
-          "category": "CA",
-          "local": [
-            75,
-            76,
-            520
-          ],
-          "listed": [
-            75,
-            80,
-            685
-          ]
-        }
-      ],
-      "solution": "solutions/P098-11b298297c76.solution",
-      "gif": "gifs/vaporous-solvent-ca-75c-520g.gif",
-      "preview": "previews/vaporous-solvent-ca.mp4",
-      "frames": 453,
-      "duration_ms": 13590,
-      "gif_bytes": 16129822,
-      "preview_bytes": 4329787,
-      "gif_sha256": "59f85fa0ef58195f94e61ed3a0b15263a1eefaa13cef2844de834d32da0606cf",
-      "preview_sha256": "458d1bb7f291b1f44f732f6535fdab1626c902ad6d9b2d481cc43142e3aa9e82",
-      "solution_sha256": "11b298297c762a10069d13b0d598af18536719f5f0bc237d057740ef7e4254b9"
-    },
-    {
-      "slug": "verdigris-glaze-cg",
-      "id": "P302",
-      "puzzle": "Verdigris Glaze",
-      "source": "Journal CVIII · issue X",
-      "kind": "NORMAL",
+      "area": 160,
+      "arms": 21,
       "board": "https://zlbb.faendir.com/puzzles/P302/records",
       "categories": [
-        "CG",
+        "CX",
         "CA",
-        "CX"
+        "CG"
       ],
       "cost": 895,
       "cycles": 75,
-      "area": 160,
+      "duration_ms": 13590,
+      "frames": 453,
+      "gif": "gifs/verdigris-glaze-cg-75c-895g.gif",
+      "gif_bytes": 11040002,
+      "gif_sha256": "841c118448e406697f9440aab16ef80aad251cb22ab49c8fdd247565510b35c8",
+      "id": "P302",
       "instructions": 732,
-      "arms": 21,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/verdigris-glaze-cg.mp4",
+      "preview_bytes": 3598347,
+      "preview_sha256": "22ad07eedb4d831634aa37bc79a1d965c91ad5ee03e97251b0730d145b4a00b3",
+      "puzzle": "Verdigris Glaze",
       "scorecards": [
         {
-          "category": "CG",
-          "local": [
-            75,
-            895,
-            160
-          ],
+          "category": "CX",
           "listed": [
             75,
-            1100,
-            264
+            290400
+          ],
+          "local": [
+            75,
+            143200
           ]
         },
         {
           "category": "CA",
-          "local": [
-            75,
-            160,
-            895
-          ],
           "listed": [
             75,
             264,
             1100
-          ]
-        },
-        {
-          "category": "CX",
+          ],
           "local": [
             75,
-            143200
-          ],
-          "listed": [
-            75,
-            290400
+            160,
+            895
           ]
-        }
-      ],
-      "solution": "solutions/P302.solution",
-      "gif": "gifs/verdigris-glaze-cg-75c-895g.gif",
-      "preview": "previews/verdigris-glaze-cg.mp4",
-      "frames": 453,
-      "duration_ms": 13590,
-      "gif_bytes": 11040002,
-      "preview_bytes": 3598347,
-      "gif_sha256": "841c118448e406697f9440aab16ef80aad251cb22ab49c8fdd247565510b35c8",
-      "preview_sha256": "22ad07eedb4d831634aa37bc79a1d965c91ad5ee03e97251b0730d145b4a00b3",
-      "solution_sha256": "6d51f7640024dc57d829d9d4cf14a42754179c9a34b31fc25bdffaf4ac979c0d"
-    },
-    {
-      "area": 435,
-      "arms": 104,
-      "board": "https://zlbb.faendir.com/puzzles/P276/records",
-      "categories": [
-        "CG",
-        "CA",
-        "CX"
-      ],
-      "cost": 3280,
-      "cycles": 41,
-      "duration_ms": 7470,
-      "frames": 249,
-      "gif": "gifs/vermilion-pigment-cg-41c-3280g.gif",
-      "gif_bytes": 4451790,
-      "gif_sha256": "7e35d93b2d9a900e5d0933d120845ac7ea9ab85595866912f1d73794ab63f440",
-      "id": "P276",
-      "instructions": 1224,
-      "kind": "NORMAL",
-      "preview": "previews/vermilion-pigment-cg.mp4",
-      "preview_bytes": 1803381,
-      "preview_sha256": "dc4083c02b8a31357336ae8597669f5e4d388e3d94c3c58951edb1b9f13eb930",
-      "puzzle": "Vermilion Pigment",
-      "scorecards": [
+        },
         {
           "category": "CG",
           "listed": [
-            41,
-            3345,
-            579
+            75,
+            1100,
+            264
           ],
           "local": [
-            41,
-            3280,
-            435
-          ]
-        },
-        {
-          "category": "CA",
-          "listed": [
-            41,
-            576,
-            3905
-          ],
-          "local": [
-            41,
-            435,
-            3280
-          ]
-        },
-        {
-          "category": "CX",
-          "listed": [
-            41,
-            1936755
-          ],
-          "local": [
-            41,
-            1426800
+            75,
+            895,
+            160
           ]
         }
       ],
-      "slug": "vermilion-pigment-cg",
-      "solution": "solutions/P276.solution",
-      "solution_sha256": "817f51ee636728f2f1a2627d4211f9ac107ffa21d5e3ace12d143f71f79a9913",
-      "source": "Journal CVIII · issue V"
+      "slug": "verdigris-glaze-cg",
+      "solution": "solutions/P302.solution",
+      "solution_sha256": "6d51f7640024dc57d829d9d4cf14a42754179c9a34b31fc25bdffaf4ac979c0d",
+      "source": "Journal CVIII · issue X",
+      "tab": "cycles"
     },
     {
       "area": 124,
@@ -1622,6 +816,8 @@
       "id": "P284",
       "instructions": 477,
       "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
       "preview": "previews/via-media-ca.mp4",
       "preview_bytes": 2246825,
       "preview_sha256": "dff9ee12a142d1c7bbd51514d5b9b23699deffa645870a877cb9d8e057352f4c",
@@ -1655,7 +851,1678 @@
       "slug": "via-media-ca",
       "solution": "solutions/P284.solution",
       "solution_sha256": "40e36031a2c12a30a3e0cacba3fe9506a6d966821a1883eac0425d79bab3057a",
-      "source": "Journal CVIII · issue VI"
+      "source": "Journal CVIII · issue VI",
+      "tab": "cycles"
+    },
+    {
+      "area": 209,
+      "arms": 36,
+      "board": "https://zlbb.faendir.com/puzzles/P294/records",
+      "categories": [
+        "CX",
+        "CA",
+        "CG"
+      ],
+      "cost": 1450,
+      "cycles": 78,
+      "duration_ms": 14130,
+      "frames": 471,
+      "gif": "gifs/storm-sensing-potion-cg-78c-1450g.gif",
+      "gif_bytes": 18692349,
+      "gif_sha256": "97ac106e343ce6fc2499327c2295c764d744de613c38fb7f4bf55d75560d6dd5",
+      "id": "P294",
+      "instructions": 1699,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/storm-sensing-potion-cg.mp4",
+      "preview_bytes": 6210354,
+      "preview_sha256": "feb71d4fd77574a74d00fc5f232c1640caab835e5daf114ed383d021a274bcfd",
+      "puzzle": "Storm-Sensing Potion",
+      "scorecards": [
+        {
+          "category": "CX",
+          "listed": [
+            78,
+            429760
+          ],
+          "local": [
+            78,
+            303050
+          ]
+        },
+        {
+          "category": "CA",
+          "listed": [
+            78,
+            272,
+            1580
+          ],
+          "local": [
+            78,
+            209,
+            1450
+          ]
+        },
+        {
+          "category": "CG",
+          "listed": [
+            78,
+            1580,
+            272
+          ],
+          "local": [
+            78,
+            1450,
+            209
+          ]
+        }
+      ],
+      "slug": "storm-sensing-potion-cg",
+      "solution": "solutions/P294.solution",
+      "solution_sha256": "4485470191feec672e217cd65c8a8994f8e72f949ef0a9e6532cc39089193963",
+      "source": "Journal CVIII · issue VIII",
+      "tab": "cycles"
+    },
+    {
+      "area": 96,
+      "arms": 14,
+      "board": "https://zlbb.faendir.com/puzzles/P279/records",
+      "categories": [
+        "CX",
+        "CG"
+      ],
+      "cost": 470,
+      "cycles": 50,
+      "duration_ms": 9090,
+      "frames": 303,
+      "gif": "gifs/gilding-wax-cg-50c-470g.gif",
+      "gif_bytes": 6433667,
+      "gif_sha256": "8056fc53ea51eb6ab251b96c32577760b65284720983617a571c759130f7ef44",
+      "id": "P279",
+      "instructions": 410,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/gilding-wax-cg.mp4",
+      "preview_bytes": 2231545,
+      "preview_sha256": "18538374e9d9f25eeaf814d742aa76bdea84d8fd25a02728c4f6d6d1acbf687e",
+      "puzzle": "Gilding Wax",
+      "scorecards": [
+        {
+          "category": "CX",
+          "listed": [
+            50,
+            62595
+          ],
+          "local": [
+            50,
+            45120
+          ]
+        },
+        {
+          "category": "CG",
+          "listed": [
+            50,
+            585,
+            107
+          ],
+          "local": [
+            50,
+            470,
+            96
+          ]
+        }
+      ],
+      "slug": "gilding-wax-cg",
+      "solution": "solutions/P279.solution",
+      "solution_sha256": "a5b69c14a6496799f2c7461d1e5062030c350e9fbb244e041efd25decc1095b3",
+      "source": "Journal CVIII · issue V",
+      "tab": "cycles"
+    },
+    {
+      "area": 435,
+      "arms": 104,
+      "board": "https://zlbb.faendir.com/puzzles/P276/records",
+      "categories": [
+        "CX",
+        "CA",
+        "CG"
+      ],
+      "cost": 3280,
+      "cycles": 41,
+      "duration_ms": 7470,
+      "frames": 249,
+      "gif": "gifs/vermilion-pigment-cg-41c-3280g.gif",
+      "gif_bytes": 4451790,
+      "gif_sha256": "7e35d93b2d9a900e5d0933d120845ac7ea9ab85595866912f1d73794ab63f440",
+      "id": "P276",
+      "instructions": 1224,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/vermilion-pigment-cg.mp4",
+      "preview_bytes": 1803381,
+      "preview_sha256": "dc4083c02b8a31357336ae8597669f5e4d388e3d94c3c58951edb1b9f13eb930",
+      "puzzle": "Vermilion Pigment",
+      "scorecards": [
+        {
+          "category": "CX",
+          "listed": [
+            41,
+            1936755
+          ],
+          "local": [
+            41,
+            1426800
+          ]
+        },
+        {
+          "category": "CA",
+          "listed": [
+            41,
+            576,
+            3905
+          ],
+          "local": [
+            41,
+            435,
+            3280
+          ]
+        },
+        {
+          "category": "CG",
+          "listed": [
+            41,
+            3345,
+            579
+          ],
+          "local": [
+            41,
+            3280,
+            435
+          ]
+        }
+      ],
+      "slug": "vermilion-pigment-cg",
+      "solution": "solutions/P276.solution",
+      "solution_sha256": "817f51ee636728f2f1a2627d4211f9ac107ffa21d5e3ace12d143f71f79a9913",
+      "source": "Journal CVIII · issue V",
+      "tab": "cycles"
+    },
+    {
+      "area": 185,
+      "arms": 17,
+      "board": "https://zlbb.faendir.com/puzzles/P298/records",
+      "categories": [
+        "CX",
+        "CG"
+      ],
+      "cost": 600,
+      "cycles": 40,
+      "duration_ms": 7290,
+      "frames": 243,
+      "gif": "gifs/mirroring-amalgam-cg-40c-600g.gif",
+      "gif_bytes": 5457208,
+      "gif_sha256": "61e1860807aa09a7681e32347e124500df606a9c48b464b4554070d5b09a2fea",
+      "id": "P298",
+      "instructions": 338,
+      "kind": "POLYMER_WIDTH",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/mirroring-amalgam-cg.mp4",
+      "preview_bytes": 1721674,
+      "preview_sha256": "82aa5cd88a24e133451aca62c3472ec707d56ade6ab81cf97f6589625a0e7136",
+      "puzzle": "Mirroring Amalgam",
+      "scorecards": [
+        {
+          "category": "CX",
+          "listed": [
+            40,
+            147645
+          ],
+          "local": [
+            40,
+            111000
+          ]
+        },
+        {
+          "category": "CG",
+          "listed": [
+            40,
+            765,
+            193
+          ],
+          "local": [
+            40,
+            600,
+            185
+          ]
+        }
+      ],
+      "slug": "mirroring-amalgam-cg",
+      "solution": "solutions/P298-CG.solution",
+      "solution_sha256": "05435f0923745e5a07c12904674cd28441d1600537977e631bb1d07ca47f998b",
+      "source": "Journal CVIII · issue IX",
+      "tab": "cycles"
+    },
+    {
+      "area": 224,
+      "arms": 19,
+      "board": "https://zlbb.faendir.com/puzzles/P248/records",
+      "categories": [
+        "CX",
+        "CA",
+        "CG"
+      ],
+      "cost": 835,
+      "cycles": 50,
+      "duration_ms": 9090,
+      "frames": 303,
+      "gif": "gifs/bandage-thread-cg-50c-835g.gif",
+      "gif_bytes": 8739168,
+      "gif_sha256": "1e6aa56870cc2c7c48f043c7771946ecc019529ab2e97f5428138e7afaaccad4",
+      "id": "P248",
+      "instructions": 518,
+      "kind": "POLYMER_HEIGHT",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/bandage-thread-cg.mp4",
+      "preview_bytes": 2931350,
+      "preview_sha256": "4784d7a57578cea5407c0403a1c32c885d36194f4c33ceb24ddb136617f3bb6c",
+      "puzzle": "Bandage Thread",
+      "scorecards": [
+        {
+          "category": "CX",
+          "listed": [
+            50,
+            235280
+          ],
+          "local": [
+            50,
+            187040
+          ]
+        },
+        {
+          "category": "CA",
+          "listed": [
+            50,
+            272,
+            865
+          ],
+          "local": [
+            50,
+            224,
+            835
+          ]
+        },
+        {
+          "category": "CG",
+          "listed": [
+            50,
+            865,
+            272
+          ],
+          "local": [
+            50,
+            835,
+            224
+          ]
+        }
+      ],
+      "slug": "bandage-thread-cg",
+      "solution": "solutions/P248.solution",
+      "solution_sha256": "64effbfd0b308106d47c64549079d4cee366afca267a0e76dfb0d40a64e2cff0",
+      "source": "Journal XCIX · issue X",
+      "tab": "cycles"
+    },
+    {
+      "area": 252,
+      "arms": 27,
+      "board": "https://zlbb.faendir.com/puzzles/P264/records",
+      "categories": [
+        "CX",
+        "CG"
+      ],
+      "cost": 890,
+      "cycles": 20,
+      "duration_ms": 3690,
+      "frames": 123,
+      "gif": "gifs/realgar-separation-cg-20c-890g.gif",
+      "gif_bytes": 2371603,
+      "gif_sha256": "58328f6d8488afa08bd08523e2daca6db2cc809af6991b59c0427dd5a3f5e899",
+      "id": "P264",
+      "instructions": 213,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Redesigned the transfers and consolidated arms while keeping the finish time.",
+      "preview": "previews/realgar-separation-cg.mp4",
+      "preview_bytes": 893345,
+      "preview_sha256": "3e07ff28ee240a14193b2e63b5eda6ef904c2fa9065dbdbd80ef3ff3ed5d8e9a",
+      "puzzle": "Realgar Separation",
+      "reference": "https://zlbb.faendir.com/l/om/d1dc68bc/P264/1035g-515i-20c-265a-18h-16w-13b-11r-266a-18h-16w-13b-L",
+      "scorecards": [
+        {
+          "category": "CX",
+          "listed": [
+            20,
+            274275
+          ],
+          "local": [
+            20,
+            224280
+          ]
+        },
+        {
+          "category": "CG",
+          "listed": [
+            20,
+            1035,
+            265
+          ],
+          "local": [
+            20,
+            890,
+            252
+          ]
+        }
+      ],
+      "slug": "realgar-separation-cg",
+      "solution": "solutions/P264-cg.solution",
+      "solution_sha256": "abdedf64c5897ce859080c82724f97fec2a1684653ea945bbbda6390f73f08cd",
+      "source": "Journal CVIII · issue II",
+      "tab": "cycles"
+    },
+    {
+      "area": 233,
+      "arms": 39,
+      "board": "https://zlbb.faendir.com/puzzles/P263/records",
+      "categories": [
+        "CX",
+        "CA",
+        "CG"
+      ],
+      "cost": 1490,
+      "cycles": 35,
+      "duration_ms": 6390,
+      "frames": 213,
+      "gif": "gifs/leaching-agent-cg-35c-1490g.gif",
+      "gif_bytes": 4012583,
+      "gif_sha256": "c49ea53b098f40be57867163b2319e89630674b160ce0871605d793452ad675b",
+      "id": "P263",
+      "instructions": 409,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/leaching-agent-cg.mp4",
+      "preview_bytes": 1401252,
+      "preview_sha256": "7652b0de68b64caa4d44d0b0bfe3df23ab4871d20bea6837adedaec7df51f684",
+      "puzzle": "Leaching Agent",
+      "scorecards": [
+        {
+          "category": "CX",
+          "listed": [
+            35,
+            408630
+          ],
+          "local": [
+            35,
+            347170
+          ]
+        },
+        {
+          "category": "CA",
+          "listed": [
+            35,
+            257,
+            1590
+          ],
+          "local": [
+            35,
+            233,
+            1490
+          ]
+        },
+        {
+          "category": "CG",
+          "listed": [
+            35,
+            1590,
+            257
+          ],
+          "local": [
+            35,
+            1490,
+            233
+          ]
+        }
+      ],
+      "slug": "leaching-agent-cg",
+      "solution": "solutions/P263.solution",
+      "solution_sha256": "42ea3943747e49d7fb0c417576c2e714eef73d722439b21783c84f46ab436448",
+      "source": "Journal CVIII · issue II",
+      "tab": "cycles"
+    },
+    {
+      "area": 212,
+      "arms": 30,
+      "board": "https://zlbb.faendir.com/puzzles/P259/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 1370,
+      "cycles": 29,
+      "duration_ms": 5310,
+      "frames": 177,
+      "gif": "gifs/grenade-pellet-ca-29c-1370g.gif",
+      "gif_bytes": 3189110,
+      "gif_sha256": "8e184db6d72e51372660b7882992b75e04aba9c8c46bc7ac8a871b68e462dfca",
+      "id": "P259",
+      "instructions": 311,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/grenade-pellet-ca.mp4",
+      "preview_bytes": 1166956,
+      "preview_sha256": "694befe04e79487ff68a0fae7aa7c7ef0445a48bd25b2647fd11abc8259fffdc",
+      "puzzle": "Grenade Pellet",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            29,
+            249,
+            900
+          ],
+          "local": [
+            29,
+            212,
+            1370
+          ]
+        }
+      ],
+      "slug": "grenade-pellet-ca",
+      "solution": "solutions/P259.solution",
+      "solution_sha256": "6e29af576bbd814436eb5fddd5c0a970898c01c222c2051eaba5981793a819a1",
+      "source": "Journal CVIII · issue I",
+      "tab": "cycles"
+    },
+    {
+      "area": 67,
+      "arms": 12,
+      "board": "https://zlbb.faendir.com/puzzles/P208/records",
+      "categories": [
+        "CG"
+      ],
+      "cost": 360,
+      "cycles": 17,
+      "duration_ms": 3150,
+      "frames": 105,
+      "gif": "gifs/metal-division-cg-17c-360g.gif",
+      "gif_bytes": 2061569,
+      "gif_sha256": "a8122203dc023070fdc9140760b22e150bac4f4158e9aac5a0d7047fe7f085a3",
+      "id": "P208",
+      "instructions": 117,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Development run. We rescheduled pickups on a shared rail.",
+      "preview": "previews/metal-division-cg.mp4",
+      "preview_bytes": 688693,
+      "preview_sha256": "feec61bfa8d196435b72686425585b09b3be5da6902358f52f732b34849b953e",
+      "puzzle": "Metal Division",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            17,
+            420,
+            47
+          ],
+          "local": [
+            17,
+            360,
+            67
+          ]
+        }
+      ],
+      "slug": "metal-division-cg",
+      "solution": "solutions/P208.solution",
+      "solution_sha256": "6373d2fd1360b56d75ddd23e81d9382873ab252fd3f3bd62ad3ab8e47c8df9e5",
+      "source": "De Re Metallica · Chapter II",
+      "tab": "cycles"
+    },
+    {
+      "area": 155,
+      "arms": 28,
+      "board": "https://zlbb.faendir.com/puzzles/P308/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 1060,
+      "cycles": 50,
+      "duration_ms": 9090,
+      "frames": 303,
+      "gif": "gifs/mild-steel-ca-50c-1060g.gif",
+      "gif_bytes": 4764214,
+      "gif_sha256": "bd8008bfe7ca3ec11a0641fd4bdf39b8e33e53bd1f87caa132d76274f85d5925",
+      "id": "P308",
+      "instructions": 486,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/mild-steel-ca.mp4",
+      "preview_bytes": 1851889,
+      "preview_sha256": "711eb743401d7d0ee5cbc931f354d03e8dd3562e818c056ba3162c698e348a62",
+      "puzzle": "Mild Steel",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            50,
+            180,
+            935
+          ],
+          "local": [
+            50,
+            155,
+            1060
+          ]
+        }
+      ],
+      "slug": "mild-steel-ca",
+      "solution": "solutions/P308-5992250e3e0e.solution",
+      "solution_sha256": "5992250e3e0efe16416538677551c398c00380fceac441ba78a037aeb812d7c8",
+      "source": "Journal CVIII · issue XI",
+      "tab": "cycles"
+    },
+    {
+      "area": 131,
+      "arms": 10,
+      "board": "https://zlbb.faendir.com/puzzles/w2501727721/records",
+      "categories": [
+        "CG"
+      ],
+      "cost": 370,
+      "cycles": 28,
+      "duration_ms": 5130,
+      "frames": 171,
+      "gif": "gifs/potent-potables-cg-28c-370g.gif",
+      "gif_bytes": 4753788,
+      "gif_sha256": "f3610f2982c42cce22c9b32c422536b1f80337bc58c2fee97801dd9536fa07fb",
+      "id": "w2501727721",
+      "instructions": 225,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Development run. We optimized hardware and timing together.",
+      "preview": "previews/potent-potables-cg.mp4",
+      "preview_bytes": 1559205,
+      "preview_sha256": "5e4a450f6bcdd27d147858cfa231110987ffda237a3c749d86530a75567d82c7",
+      "puzzle": "Potent Potables",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            28,
+            425,
+            113
+          ],
+          "local": [
+            28,
+            370,
+            131
+          ]
+        }
+      ],
+      "slug": "potent-potables-cg",
+      "solution": "solutions/w2501727721.solution",
+      "solution_sha256": "36f953ac5987db0a8c5918f4fdd535aeedd4b58ae848fc0f75e29244c17ff7b6",
+      "source": "Tournament 2020 · week 1",
+      "tab": "cycles"
+    },
+    {
+      "area": 144,
+      "arms": 15,
+      "board": "https://zlbb.faendir.com/puzzles/P296/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 600,
+      "cycles": 26,
+      "duration_ms": 4770,
+      "frames": 159,
+      "gif": "gifs/durable-stitching-ca-26c-600g.gif",
+      "gif_bytes": 9517023,
+      "gif_sha256": "7178636917d8c376264825aabead4ae9b4f9befd2df2ffb32fdfaa6be81ebe44",
+      "id": "P296",
+      "instructions": 311,
+      "kind": "POLYMER_HEIGHT",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/durable-stitching-ca.mp4",
+      "preview_bytes": 2380772,
+      "preview_sha256": "9657c98d163472b7030b647cfeea431e9796ac3986cbe36d940d09569814a9e4",
+      "puzzle": "Durable Stitching",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            26,
+            165,
+            515
+          ],
+          "local": [
+            26,
+            144,
+            600
+          ]
+        }
+      ],
+      "slug": "durable-stitching-ca",
+      "solution": "solutions/P296.solution",
+      "solution_sha256": "85550d864dad171bfdb69ee2af5402433711270911d8026451e5452e0b5e1a3a",
+      "source": "Journal CVIII · issue IX",
+      "tab": "cycles"
+    },
+    {
+      "area": 94,
+      "arms": 14,
+      "board": "https://zlbb.faendir.com/puzzles/P279/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 520,
+      "cycles": 50,
+      "duration_ms": 9090,
+      "frames": 303,
+      "gif": "gifs/gilding-wax-ca-50c-520g.gif",
+      "gif_bytes": 6997032,
+      "gif_sha256": "3b65c77545deb29d26b6be760ecf2ba0c5277c1bb0db0861123c5719f45dfb9b",
+      "id": "P279",
+      "instructions": 420,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/gilding-wax-ca.mp4",
+      "preview_bytes": 2361218,
+      "preview_sha256": "469c7971bdcc9ff15159306c3dac7e0bf96daaab1a5d38cf114a8798957a425b",
+      "puzzle": "Gilding Wax",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            50,
+            107,
+            585
+          ],
+          "local": [
+            50,
+            94,
+            520
+          ]
+        }
+      ],
+      "slug": "gilding-wax-ca",
+      "solution": "solutions/P279-ae8c6a79746f.solution",
+      "solution_sha256": "ae8c6a79746fbddb84f9890ada895d38dd9bb6d1eac4074f93a3692029c0df63",
+      "source": "Journal CVIII · issue V",
+      "tab": "cycles"
+    },
+    {
+      "area": 174,
+      "arms": 27,
+      "board": "https://zlbb.faendir.com/puzzles/P305/records",
+      "categories": [
+        "CG",
+        "CX"
+      ],
+      "cost": 925,
+      "cycles": 31,
+      "duration_ms": 5670,
+      "frames": 189,
+      "gif": "gifs/grindstone-cg-31c-925g.gif",
+      "gif_bytes": 4958109,
+      "gif_sha256": "12568f812f1fa99d3d98643bd4c167f5cadcbd1248b4449deff706359b37c85c",
+      "id": "P305",
+      "instructions": 618,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/grindstone-cg.mp4",
+      "preview_bytes": 1757523,
+      "preview_sha256": "57340652b4489216083337de6f6403c2747078563972964a476bbc83aa06761d",
+      "puzzle": "Grindstone",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            31,
+            1045,
+            163
+          ],
+          "local": [
+            31,
+            925,
+            174
+          ]
+        },
+        {
+          "category": "CX",
+          "listed": [
+            31,
+            170335
+          ],
+          "local": [
+            31,
+            160950
+          ]
+        }
+      ],
+      "slug": "grindstone-cg",
+      "solution": "solutions/P305.solution",
+      "solution_sha256": "5ced02a3552ef8ca8c02a5b4674725416e1ec4689b7c4046f661128ca4c71500",
+      "source": "Journal CVIII · issue XI",
+      "tab": "cycles"
+    },
+    {
+      "area": 210,
+      "arms": 30,
+      "board": "https://zlbb.faendir.com/puzzles/P271/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 1405,
+      "cycles": 44,
+      "duration_ms": 8010,
+      "frames": 267,
+      "gif": "gifs/high-explosive-ca-44c-1405g.gif",
+      "gif_bytes": 5974210,
+      "gif_sha256": "b65c8c1e823098475342205b707bd530d5b13287daecc1aaea1644a9134fd096",
+      "id": "P271",
+      "instructions": 551,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/high-explosive-ca.mp4",
+      "preview_bytes": 2393715,
+      "preview_sha256": "74aeab3f6c3639fa3b49cb833918da41c81ef752f164d2d092ceb4b4349aa337",
+      "puzzle": "High Explosive",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            44,
+            232,
+            930
+          ],
+          "local": [
+            44,
+            210,
+            1405
+          ]
+        }
+      ],
+      "slug": "high-explosive-ca",
+      "solution": "solutions/P271-12e08d725ea7.solution",
+      "solution_sha256": "12e08d725ea755a495f4a52e2bcc552401d15ffe7267040c9b93865f409bf115",
+      "source": "Journal CVIII · issue IV",
+      "tab": "cycles"
+    },
+    {
+      "area": 249,
+      "arms": 27,
+      "board": "https://zlbb.faendir.com/puzzles/P264/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 960,
+      "cycles": 20,
+      "duration_ms": 3690,
+      "frames": 123,
+      "gif": "gifs/realgar-separation-ca-20c-960g.gif",
+      "gif_bytes": 2203970,
+      "gif_sha256": "f5352799131e8c01d88115db0b812b3a3f9744b47b983a6ce0e009c094100de1",
+      "id": "P264",
+      "instructions": 207,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "Redesigned the transfers and consolidated arms while keeping the finish time.",
+      "preview": "previews/realgar-separation-ca.mp4",
+      "preview_bytes": 852530,
+      "preview_sha256": "ce99dbc543ef8fe0a4abfe26d974e03edde524bcdb428371c179ca5144e9ca3a",
+      "puzzle": "Realgar Separation",
+      "reference": "https://zlbb.faendir.com/l/om/d1dc68bc/P264/1035g-515i-20c-265a-18h-16w-13b-11r-266a-18h-16w-13b-L",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            20,
+            265,
+            1035
+          ],
+          "local": [
+            20,
+            249,
+            960
+          ]
+        }
+      ],
+      "slug": "realgar-separation-ca",
+      "solution": "solutions/P264-ca.solution",
+      "solution_sha256": "a30cf9bc8bc4307193a84b49b450f80f9533d267a59d78267f83f98796b56365",
+      "source": "Journal CVIII · issue II",
+      "tab": "cycles"
+    },
+    {
+      "area": 76,
+      "arms": 14,
+      "board": "https://zlbb.faendir.com/puzzles/P098/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 520,
+      "cycles": 75,
+      "duration_ms": 13590,
+      "frames": 453,
+      "gif": "gifs/vaporous-solvent-ca-75c-520g.gif",
+      "gif_bytes": 16129822,
+      "gif_sha256": "59f85fa0ef58195f94e61ed3a0b15263a1eefaa13cef2844de834d32da0606cf",
+      "id": "P098",
+      "instructions": 578,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/vaporous-solvent-ca.mp4",
+      "preview_bytes": 4329787,
+      "preview_sha256": "458d1bb7f291b1f44f732f6535fdab1626c902ad6d9b2d481cc43142e3aa9e82",
+      "puzzle": "Vaporous Solvent",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            75,
+            80,
+            685
+          ],
+          "local": [
+            75,
+            76,
+            520
+          ]
+        }
+      ],
+      "slug": "vaporous-solvent-ca",
+      "solution": "solutions/P098-11b298297c76.solution",
+      "solution_sha256": "11b298297c762a10069d13b0d598af18536719f5f0bc237d057740ef7e4254b9",
+      "source": "Journal XCIX · issue VII",
+      "tab": "cycles"
+    },
+    {
+      "area": 184,
+      "arms": 17,
+      "board": "https://zlbb.faendir.com/puzzles/P298/records",
+      "categories": [
+        "CA"
+      ],
+      "cost": 620,
+      "cycles": 40,
+      "duration_ms": 7290,
+      "frames": 243,
+      "gif": "gifs/mirroring-amalgam-ca-40c-620g.gif",
+      "gif_bytes": 5417510,
+      "gif_sha256": "ae17d72639855c9ac0d258d3de7bdf1798c086a353310af25fb0fb86de1b137f",
+      "id": "P298",
+      "instructions": 338,
+      "kind": "POLYMER_WIDTH",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/mirroring-amalgam-ca.mp4",
+      "preview_bytes": 1724068,
+      "preview_sha256": "ea2a6718733356bd9ac38f431a4a61ff66ce5c3cd5d9b2a62797d189aa78e731",
+      "puzzle": "Mirroring Amalgam",
+      "scorecards": [
+        {
+          "category": "CA",
+          "listed": [
+            40,
+            193,
+            765
+          ],
+          "local": [
+            40,
+            184,
+            620
+          ]
+        }
+      ],
+      "slug": "mirroring-amalgam-ca",
+      "solution": "solutions/P298-CA.solution",
+      "solution_sha256": "d08657b0d1faa976ca2cfc7c32bb5771e678160fc17e68d83dc2d2cd9145c589",
+      "source": "Journal CVIII · issue IX",
+      "tab": "cycles"
+    },
+    {
+      "area": 205,
+      "arms": 33,
+      "board": "https://zlbb.faendir.com/puzzles/P260/records",
+      "categories": [
+        "CG"
+      ],
+      "cost": 1200,
+      "cycles": 39,
+      "duration_ms": 7110,
+      "frames": 237,
+      "gif": "gifs/pig-iron-cg-39c-1200g.gif",
+      "gif_bytes": 4688034,
+      "gif_sha256": "896e2608159c4deebef37f5b25eff5d4d9caab564ac6de48d2c9b4a4d8526538",
+      "id": "P260",
+      "instructions": 524,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/pig-iron-cg.mp4",
+      "preview_bytes": 1627586,
+      "preview_sha256": "df6bb283b53f5375e7f8aa921e7f2c6bdf2b29f0e3e48899c5fa41bacc7766b2",
+      "puzzle": "Pig Iron",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            39,
+            1255,
+            163
+          ],
+          "local": [
+            39,
+            1200,
+            205
+          ]
+        }
+      ],
+      "slug": "pig-iron-cg",
+      "solution": "solutions/P260.solution",
+      "solution_sha256": "fcd231490f78d033b8c7a1e7645d12764a2957891edf924ec280eca257b7e6fe",
+      "source": "Journal CVIII · issue II",
+      "tab": "cycles"
+    },
+    {
+      "area": 157,
+      "arms": 28,
+      "board": "https://zlbb.faendir.com/puzzles/P308/records",
+      "categories": [
+        "CX"
+      ],
+      "cost": 1040,
+      "cycles": 50,
+      "duration_ms": 9090,
+      "frames": 303,
+      "gif": "gifs/mild-steel-cx-50c-1040g.gif",
+      "gif_bytes": 4785831,
+      "gif_sha256": "7145b11247048e665eb7e7447279e82064a8872778d510a4a5bc811d7212cb2a",
+      "id": "P308",
+      "instructions": 486,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/mild-steel-cx.mp4",
+      "preview_bytes": 1876186,
+      "preview_sha256": "cbbb8159dae13058bc743f92b6bc71a25b66b6025c71c814563b20465f56d2f5",
+      "puzzle": "Mild Steel",
+      "scorecards": [
+        {
+          "category": "CX",
+          "listed": [
+            50,
+            168300
+          ],
+          "local": [
+            50,
+            163280
+          ]
+        }
+      ],
+      "slug": "mild-steel-cx",
+      "solution": "solutions/P308.solution",
+      "solution_sha256": "9fb140798f97abeae43ec323b7f44b69c85010cc843ad259d8402a053c0daec1",
+      "source": "Journal CVIII · issue XI",
+      "tab": "cycles"
+    },
+    {
+      "area": 156,
+      "arms": 15,
+      "board": "https://zlbb.faendir.com/puzzles/P280/records",
+      "categories": [
+        "CG"
+      ],
+      "cost": 530,
+      "cycles": 166,
+      "duration_ms": 29970,
+      "frames": 999,
+      "gif": "gifs/inductive-foil-cg-166c-530g.gif",
+      "gif_bytes": 18095219,
+      "gif_sha256": "6b16c5f34e021b01e88d6b5176a3847817549e034a65ed7f68d37820125380d3",
+      "id": "P280",
+      "instructions": 1167,
+      "kind": "NORMAL",
+      "method": "Informed",
+      "method_note": "We used our earlier machine with one Proliferation after reviewing the records.",
+      "preview": "previews/inductive-foil-cg.mp4",
+      "preview_bytes": 6294786,
+      "preview_sha256": "a6cc8edbbd58972b3839b4ed6c47e55a798033116651460eb96cd373000b64c2",
+      "puzzle": "Inductive Foil",
+      "scorecards": [
+        {
+          "category": "CG",
+          "listed": [
+            166,
+            540,
+            122
+          ],
+          "local": [
+            166,
+            530,
+            156
+          ]
+        }
+      ],
+      "slug": "inductive-foil-cg",
+      "solution": "solutions/P280.solution",
+      "solution_sha256": "23b65736edaa30c0d71e19d79197f84db7cb011e8cc42e56c1a8dfe3d3133216",
+      "source": "Journal CVIII · issue VI",
+      "tab": "cycles"
+    },
+    {
+      "area": 95,
+      "arms": 10,
+      "board": "https://zlbb.faendir.com/puzzles/P311/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 480,
+      "cycles": 225,
+      "duration_ms": 40590,
+      "frames": 1353,
+      "gif": "gifs/brilliant-pigment-cycles-225c-480g.gif",
+      "gif_bytes": 14680714,
+      "gif_sha256": "b44ad2cbf8772d24b8c1f7f12cd28005f94bd05f30b7d7e919876d4c20edf77c",
+      "id": "P311",
+      "instructions": 1258,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/brilliant-pigment-cycles.mp4",
+      "preview_bytes": 4752034,
+      "preview_sha256": "c43d0c9f8c79532b43801a0781fdf0f26ae5094531ffdc45d95e7a5314d1a32c",
+      "puzzle": "Brilliant Pigment",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            266
+          ],
+          "local": [
+            225
+          ]
+        }
+      ],
+      "slug": "brilliant-pigment-cycles",
+      "solution": "solutions/P311.solution",
+      "solution_sha256": "c438ff2bdf68156d46f9f3926ac65c02ed4fb12364563f719679881c461e68c7",
+      "source": "Journal CVIII · issue XII",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 81,
+      "arms": 9,
+      "board": "https://zlbb.faendir.com/puzzles/P293/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 410,
+      "cycles": 102,
+      "duration_ms": 18450,
+      "frames": 615,
+      "gif": "gifs/endurance-potion-cycles-102c-410g.gif",
+      "gif_bytes": 7062756,
+      "gif_sha256": "e31e0128736ae7c65c9f54de03031661c8870f8b1a9ca03b5bb00c33af088c1e",
+      "id": "P293",
+      "instructions": 550,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/endurance-potion-cycles.mp4",
+      "preview_bytes": 2197219,
+      "preview_sha256": "c99a86c5855fa5955bc37521c1401aabc69586ae5ebd6d99547de203a740b2c7",
+      "puzzle": "Endurance Potion",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            135
+          ],
+          "local": [
+            102
+          ]
+        }
+      ],
+      "slug": "endurance-potion-cycles",
+      "solution": "solutions/P293.solution",
+      "solution_sha256": "a9576135b20d2a4255c0917dcd9bcdf350a778a26aba3ccc546b9aa86cba16fc",
+      "source": "Journal CVIII · issue VIII",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 74,
+      "arms": 9,
+      "board": "https://zlbb.faendir.com/puzzles/P094/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 440,
+      "cycles": 111,
+      "duration_ms": 20070,
+      "frames": 669,
+      "gif": "gifs/welding-thermite-cycles-111c-440g.gif",
+      "gif_bytes": 8564124,
+      "gif_sha256": "ea60d36992a451dbb99c427f6ef50d713e664841d844604b601515cb2ccd8d4b",
+      "id": "P094",
+      "instructions": 663,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/welding-thermite-cycles.mp4",
+      "preview_bytes": 2818675,
+      "preview_sha256": "dcfe216dd61e3c50da69e5dab6155c3004b346116ffebe8858a4e94ce7ab4ff0",
+      "puzzle": "Welding Thermite",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            128
+          ],
+          "local": [
+            111
+          ]
+        }
+      ],
+      "slug": "welding-thermite-cycles",
+      "solution": "solutions/P094.solution",
+      "solution_sha256": "1ceff410c12e62c35f418a9e311e4367fc27d0ee6c72272fcbc2edb4921499fb",
+      "source": "Journal XCIX · issue VI",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 60,
+      "arms": 7,
+      "board": "https://zlbb.faendir.com/puzzles/P301/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 390,
+      "cycles": 111,
+      "duration_ms": 20070,
+      "frames": 669,
+      "gif": "gifs/tempered-glass-cycles-111c-390g.gif",
+      "gif_bytes": 7545604,
+      "gif_sha256": "e80b71f7de94447a8160c58e027699214d61d4456eeb2fb59b947b9d6ae41cd7",
+      "id": "P301",
+      "instructions": 410,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/tempered-glass-cycles.mp4",
+      "preview_bytes": 2258988,
+      "preview_sha256": "3ab0b0a2324316dd09663baacaa1e99887d626ee1341b066fe7abf2c3ae53206",
+      "puzzle": "Tempered Glass",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            122
+          ],
+          "local": [
+            111
+          ]
+        }
+      ],
+      "slug": "tempered-glass-cycles",
+      "solution": "solutions/P301.solution",
+      "solution_sha256": "291b132a5092cef5fe1841b48bbcf559d0018836ebc1f623155575a88d35c00a",
+      "source": "Journal CVIII · issue X",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 84,
+      "arms": 9,
+      "board": "https://zlbb.faendir.com/puzzles/P267/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 435,
+      "cycles": 132,
+      "duration_ms": 23850,
+      "frames": 795,
+      "gif": "gifs/preserving-wax-cycles-132c-435g.gif",
+      "gif_bytes": 9475015,
+      "gif_sha256": "49484807e9bcded179d4664b064468dc828afec1559213d7e4ec4022b33558eb",
+      "id": "P267",
+      "instructions": 671,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/preserving-wax-cycles.mp4",
+      "preview_bytes": 3016798,
+      "preview_sha256": "f177bf1abe16c3009228c7f15883dcc8a6912af054dba4edd5623fe845a5e849",
+      "puzzle": "Preserving Wax",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            142
+          ],
+          "local": [
+            132
+          ]
+        }
+      ],
+      "slug": "preserving-wax-cycles",
+      "solution": "solutions/P267.solution",
+      "solution_sha256": "0708b269e0bd6eeb5f167e411e075759e57b8a9497ed1901abef38502e5a98dd",
+      "source": "Journal CVIII · issue III",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 82,
+      "arms": 10,
+      "board": "https://zlbb.faendir.com/puzzles/P272/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 410,
+      "cycles": 79,
+      "duration_ms": 14310,
+      "frames": 477,
+      "gif": "gifs/gunmetal-cycles-79c-410g.gif",
+      "gif_bytes": 7959465,
+      "gif_sha256": "b409bbfe181b34666aa8b822a23ad2d302d0d0f51eae851f6b4d3f8ba4cd583c",
+      "id": "P272",
+      "instructions": 462,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/gunmetal-cycles.mp4",
+      "preview_bytes": 2256967,
+      "preview_sha256": "74a44a9d19af815eed7d5e97c96e0679d9afe65a09dde13b73b71dfd98bb6324",
+      "puzzle": "Gunmetal",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            84
+          ],
+          "local": [
+            79
+          ]
+        }
+      ],
+      "slug": "gunmetal-cycles",
+      "solution": "solutions/P272.solution",
+      "solution_sha256": "122ddae2ffa076b0c7f4d16b254d50f8c22626991e56a9b0f66842b3b18d4025",
+      "source": "Journal CVIII · issue IV",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 60,
+      "arms": 4,
+      "board": "https://zlbb.faendir.com/puzzles/P092/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 225,
+      "cycles": 53,
+      "duration_ms": 9630,
+      "frames": 321,
+      "gif": "gifs/lamplight-gas-cycles-53c-225g.gif",
+      "gif_bytes": 8628517,
+      "gif_sha256": "3459abdaefc158b9443c690ac09c464134e0d01aba1f09a560829579f5c3569e",
+      "id": "P092",
+      "instructions": 128,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/lamplight-gas-cycles.mp4",
+      "preview_bytes": 2308624,
+      "preview_sha256": "02ac9070a1ba714c2760c55d24639a3e7c3922dc30338ffb587b2b89cef7a744",
+      "puzzle": "Lamplight Gas",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            56
+          ],
+          "local": [
+            53
+          ]
+        }
+      ],
+      "slug": "lamplight-gas-cycles",
+      "solution": "solutions/P092.solution",
+      "solution_sha256": "9c00ba0549a8a432a79514c8f313e597e9fc0140560c384ecc91381b118ad1b3",
+      "source": "Journal XCIX · issue VI",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 63,
+      "arms": 13,
+      "board": "https://zlbb.faendir.com/puzzles/P282/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 590,
+      "cycles": 53,
+      "duration_ms": 9630,
+      "frames": 321,
+      "gif": "gifs/balanced-gold-cycles-53c-590g.gif",
+      "gif_bytes": 3933154,
+      "gif_sha256": "395aec7aaa9c085eb1f91ec340b6ef57ccc4dcdaaf5524330a6369efffaa0a6c",
+      "id": "P282",
+      "instructions": 351,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/balanced-gold-cycles.mp4",
+      "preview_bytes": 1305786,
+      "preview_sha256": "016009fac97347e07d1b1ef58608ee95f6be28e636f692baac60e2088316dd9c",
+      "puzzle": "Balanced Gold",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            54
+          ],
+          "local": [
+            53
+          ]
+        }
+      ],
+      "slug": "balanced-gold-cycles",
+      "solution": "solutions/P282.solution",
+      "solution_sha256": "574e39993b40e16107e84356d50ee3bf25ee9b090b64c0554952077ddfdd158c",
+      "source": "Journal CVIII · issue VI",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 72,
+      "arms": 12,
+      "board": "https://zlbb.faendir.com/puzzles/P093/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 480,
+      "cycles": 133,
+      "duration_ms": 24030,
+      "frames": 801,
+      "gif": "gifs/conductive-enamel-cycles-133c-480g.gif",
+      "gif_bytes": 10909642,
+      "gif_sha256": "6950e37a441084e6ae23879f0a65287b65166f53f62185c39e0f4ae7648f1d71",
+      "id": "P093",
+      "instructions": 904,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/conductive-enamel-cycles.mp4",
+      "preview_bytes": 3426815,
+      "preview_sha256": "7047d070fe7eb7e61cda93d77601614563c5aa2bb85101bc461426aa28c7aa0e",
+      "puzzle": "Conductive Enamel",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            134
+          ],
+          "local": [
+            133
+          ]
+        }
+      ],
+      "slug": "conductive-enamel-cycles",
+      "solution": "solutions/P093.solution",
+      "solution_sha256": "fc34a297a96d9a49ed850cdd007bb2d42b35a470113939c24ca5591dd08f01cb",
+      "source": "Journal XCIX · issue VI",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 70,
+      "arms": 8,
+      "board": "https://zlbb.faendir.com/puzzles/P105/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 400,
+      "cycles": 118,
+      "duration_ms": 21330,
+      "frames": 711,
+      "gif": "gifs/vanishing-material-cycles-118c-400g.gif",
+      "gif_bytes": 10145332,
+      "gif_sha256": "6a784c887583ec04f624998a9c8a8256d59f536f6bdf21fdb4916610cdb8c175",
+      "id": "P105",
+      "instructions": 649,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/vanishing-material-cycles.mp4",
+      "preview_bytes": 2960448,
+      "preview_sha256": "9250d5c2a6d739724df231f4b130d30dac6e18484f3cd30941f08aa0ec730913",
+      "puzzle": "Vanishing Material",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            119
+          ],
+          "local": [
+            118
+          ]
+        }
+      ],
+      "slug": "vanishing-material-cycles",
+      "solution": "solutions/P105.solution",
+      "solution_sha256": "6c7ca5997327c672da0140780f99f593b950a832fd8fa6ab281761e9615a97e2",
+      "source": "Journal XCIX · issue IX",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 79,
+      "arms": 5,
+      "board": "https://zlbb.faendir.com/puzzles/P289/records",
+      "categories": [
+        "CX_P",
+        "CI_P"
+      ],
+      "cost": 150,
+      "cycles": 41,
+      "duration_ms": 7470,
+      "frames": 249,
+      "gif": "gifs/fructifying-water-ci-p-41c-150g.gif",
+      "gif_bytes": 4415173,
+      "gif_sha256": "12fa1cc531ab0a0981ceaf58c54953da31d18ceb2ceaeea28f0fe9bca281d2e4",
+      "id": "P289",
+      "instructions": 22,
+      "kind": "PRODUCTION",
+      "method": "Informed",
+      "method_note": "We shortened our own earlier machine to 22 instructions after studying the record.",
+      "post_exposure": true,
+      "preview": "previews/fructifying-water-ci-p.mp4",
+      "preview_bytes": 1092636,
+      "preview_sha256": "0b0318a28374db2eb00b23c5bf3f8adaf32bbd05187a32cf5a76c653880acdb3",
+      "puzzle": "Fructifying Water",
+      "scorecards": [
+        {
+          "category": "CX_P",
+          "listed": [
+            41,
+            4255
+          ],
+          "local": [
+            41,
+            3300
+          ]
+        },
+        {
+          "category": "CI_P",
+          "listed": [
+            41,
+            23,
+            185
+          ],
+          "local": [
+            41,
+            22,
+            150
+          ]
+        }
+      ],
+      "slug": "fructifying-water-ci-p",
+      "solution": "solutions/P289-short.solution",
+      "solution_sha256": "5656f22c2ca36f6df386ff2470068b2779aa66f02553ccde94c63a7a96050769",
+      "source": "Journal CVIII · issue VII · Short program",
+      "tab": "production-cycles",
+      "variant": "Short program · 22 instructions"
+    },
+    {
+      "area": 79,
+      "arms": 5,
+      "board": "https://zlbb.faendir.com/puzzles/P289/records",
+      "categories": [
+        "CG_P"
+      ],
+      "cost": 150,
+      "cycles": 41,
+      "duration_ms": 7470,
+      "frames": 249,
+      "gif": "gifs/fructifying-water-cg-p-41c-150g.gif",
+      "gif_bytes": 4381217,
+      "gif_sha256": "ea13ccdf341ea03530fce3deba060d84abbdd346692ea8e693cd8ef338e19711",
+      "id": "P289",
+      "instructions": 144,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/fructifying-water-cg-p.mp4",
+      "preview_bytes": 1084266,
+      "preview_sha256": "9d7d62a82ec74793365bacb80f16cbe0ffd546a0d66392280de5235e4d444b22",
+      "puzzle": "Fructifying Water",
+      "scorecards": [
+        {
+          "category": "CG_P",
+          "listed": [
+            41,
+            185,
+            23
+          ],
+          "local": [
+            41,
+            150,
+            144
+          ]
+        }
+      ],
+      "slug": "fructifying-water-cg-p",
+      "solution": "solutions/P289.solution",
+      "solution_sha256": "56b5844ca3f46e207982be816439c732261724990688fced8fd60d5d73844eb1",
+      "source": "Journal CVIII · issue VII · Original program",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 82,
+      "arms": 9,
+      "board": "https://zlbb.faendir.com/puzzles/P272/records",
+      "categories": [
+        "CG_P"
+      ],
+      "cost": 370,
+      "cycles": 84,
+      "duration_ms": 15210,
+      "frames": 507,
+      "gif": "gifs/gunmetal-cg-p-84c-370g.gif",
+      "gif_bytes": 7714996,
+      "gif_sha256": "752045a5566cb8ff14d90025b974a7c4fefa6e2371fa6ce755a18cf8b5fb77e5",
+      "id": "P272",
+      "instructions": 401,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/gunmetal-cg-p.mp4",
+      "preview_bytes": 2371504,
+      "preview_sha256": "b185b1e7250f89e2a0cfb5c8c2c537db01f77d2a2131585683676f74f72b27af",
+      "puzzle": "Gunmetal",
+      "scorecards": [
+        {
+          "category": "CG_P",
+          "listed": [
+            84,
+            435,
+            85
+          ],
+          "local": [
+            84,
+            370,
+            401
+          ]
+        }
+      ],
+      "slug": "gunmetal-cg-p",
+      "solution": "solutions/P272-gold.solution",
+      "solution_sha256": "876b6bbb116eb1b000a92ee4914a3abb541931e71762dac801f7acc848b4d566",
+      "source": "Journal CVIII · issue IV",
+      "tab": "production-cycles"
+    },
+    {
+      "area": 73,
+      "arms": 10,
+      "board": "https://zlbb.faendir.com/puzzles/P093/records",
+      "categories": [
+        "CG_P"
+      ],
+      "cost": 410,
+      "cycles": 134,
+      "duration_ms": 24210,
+      "frames": 807,
+      "gif": "gifs/conductive-enamel-cg-p-134c-410g.gif",
+      "gif_bytes": 11959061,
+      "gif_sha256": "5383587e2dc23960b70fad117694a05d04dfed16ac30e1bc4faa83b7c420c41f",
+      "id": "P093",
+      "instructions": 769,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Frozen before we opened the published solutions.",
+      "preview": "previews/conductive-enamel-cg-p.mp4",
+      "preview_bytes": 3747455,
+      "preview_sha256": "6570be4c59c7574db7db0cdd37d75bc588fdf6d95157d5f2eed44fa3340e5166",
+      "puzzle": "Conductive Enamel",
+      "scorecards": [
+        {
+          "category": "CG_P",
+          "listed": [
+            134,
+            460,
+            262
+          ],
+          "local": [
+            134,
+            410,
+            769
+          ]
+        }
+      ],
+      "slug": "conductive-enamel-cg-p",
+      "solution": "solutions/P093-gold.solution",
+      "solution_sha256": "ea0d6bc52bf52e9b5270d0c8884f978d6d975ca5e8e6104c7410ee5d57f1ff7d",
+      "source": "Journal XCIX · issue VI",
+      "tab": "production-cycles"
     }
-  ]
+  ],
+  "totals": {
+    "primary": 26,
+    "secondary": 46
+  }
 }

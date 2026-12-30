@@ -1,195 +1,165 @@
 (() => {
   'use strict';
-  const $ = (s) => document.querySelector(s);
-  const $$ = (s) => Array.from(document.querySelectorAll(s));
-  const tables = $$('.results-table');
-  const groups = tables.flatMap(table => Array.from(table.tBodies));
-  const original = new Map(groups.map((group, index) => [group, index]));
-  const cells = new Map(groups.map(group => [group, {
-    heading: group.querySelector('th.machine'),
-    downloads: group.querySelector('td.links'),
-  }]));
-  const templates = new Map($$('template[data-replay]').map(t => [t.dataset.replay, t]));
-  const selected = $('#selected');
-  const player = $('#player');
-  const query = $('#search-query');
-  const back = $('.back');
-  const filters = $$('.filter');
-  const sorting = $('#sorting');
-  if (templates.size !== groups.length || !window.HTMLTemplateElement) return;
-  let current = groups.find(group => group.classList.contains('selected'));
-  let category = 'All';
-  const narrow = () => matchMedia('(max-width:72rem)').matches;
-  const reduced = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const activeLink = row => row.querySelector('.play');
-  const locate = slug => groups.find(row => row.dataset.key === slug);
-  const searchText = row => [row.dataset.puzzle, row.querySelector('.origin').textContent].join(' ').toLowerCase();
-  back.addEventListener('click', event => {
-    if (current.hidden) return;
-    event.preventDefault();
-    activeLink(current).focus({ preventScroll: true });
-    current.scrollIntoView({ block: 'center', behavior: reduced() ? 'instant' : 'smooth' });
-  });
-  const showClip = (autostart) => {
-    const clip = selected.querySelector('video');
-    const fallback = selected.querySelector('.fallback');
-    const onError = () => {
-      if (!clip.getAttribute('src') || !clip.isConnected) return;
-      clip.hidden = true;
-      fallback.hidden = false;
-    };
-    clip.addEventListener('error', onError, { once: true });
-    if (clip.error) onError();
-    else if (autostart || !reduced()) {
-      clip.muted = true;
-      clip.play().catch(() => {});
-    }
+  const one = (q, e = document) => e.querySelector(q);
+  const all = (q, e = document) => Array.from(e.querySelectorAll(q));
+  const tabs = all('[data-tab]'), panels = all('[data-panel]');
+  const records = all('[data-key]'), groups = all('[data-group]');
+  const panelsById = new Map(panels.map(p => [p.id, p]));
+  const byKey = new Map(records.map(row => [row.dataset.key, row]));
+  const templates = new Map(all('template[data-replay]').map(t => [t.dataset.replay, t]));
+  const slot = one('#preview'), player = one('#player');
+  const query = one('#search-query'), summary = one('#found'), empty = one('#empty');
+  const narrow = matchMedia('(max-width: 71rem)'), reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const folds = value => value.normalize('NFKD').toLowerCase().trim();
+  const key = row => row.dataset.key;
+  let panel, active, filter = 'All';
+  const save = (hash, push = false) => {
+    if (location.hash !== '#' + hash) history[push ? 'pushState' : 'replaceState'](null, '', '#' + hash);
   };
-  function select(row, fromClick = false, hash = true) {
-    const old = selected.querySelector('video');
-    if (current !== row) {
-      old.pause();
-      current.classList.remove('selected');
-      activeLink(current).removeAttribute('aria-current');
-      current = row;
-      current.classList.add('selected');
-      activeLink(current).setAttribute('aria-current', 'true');
-      selected.replaceChildren(templates.get(row.dataset.key).content.cloneNode(true));
-      old.removeAttribute('src');
-      old.load();
-      showClip(fromClick);
-    } else if (fromClick) {
-      old.currentTime = 0;
-      old.play().catch(() => {});
-    }
-    if (hash && history.replaceState) {
-      try { history.replaceState(null, '', '#' + row.dataset.key); } catch (err) { /* Static file viewer. */ }
-    }
-    if (fromClick) {
-      back.textContent = "Back to selected row";
-      $('#count').textContent = 'Selected ' + row.dataset.puzzle + ', ' + row.dataset.cost + ' gold.';
-      if (narrow()) {
-        player.scrollIntoView({ block: 'start', behavior: reduced() ? 'instant' : 'smooth' });
-      }
-    }
-  }
-  // The puzzle and downloads span the visible metric rows of one machine.
-  // Move both cells when a filter hides the original first metric.
-  function filterGroup(group, term) {
-    const matches = searchText(group).includes(term) &&
-      (category !== 'New' || group.hasAttribute('data-new'));
-    const lines = Array.from(group.rows);
-    for (const line of lines) {
-      line.hidden = category !== 'All' && category !== 'New' && line.dataset.category !== category;
-    }
-    const shown = lines.filter(line => !line.hidden);
-    group.hidden = !matches || shown.length === 0;
-    if (group.hidden) return 0;
-    const { heading, downloads } = cells.get(group);
-    if (shown[0] !== heading.parentElement) {
-      shown[0].prepend(heading);
-      shown[0].append(downloads);
-    }
-    heading.rowSpan = downloads.rowSpan = shown.length;
-    return shown.length;
-  }
-  function filter() {
-    const term = query.value.trim().toLowerCase();
-    const visible = [];
-    for (const table of tables) {
-      const section = table.closest('.group');
-      let machines = 0;
-      let wins = 0;
-      for (const group of table.tBodies) {
-        const count = filterGroup(group, term);
-        if (!count) continue;
-        wins += count;
-        machines++;
-        visible.push(group);
-      }
-      section.hidden = machines === 0;
-      const totals = [wins + (wins === 1 ? ' win' : ' wins')];
-      if (section.id === 'tiebreakers') totals.push(machines + (machines === 1 ? ' program' : ' programs'));
-      section.querySelector('.total').textContent = totals.join(' · ');
-    }
-    $('#empty').hidden = !!visible.length;
-    $('#count').textContent = visible.length + (visible.length === 1 ? ' solution' : ' solutions');
-    if (visible.length && current.hidden) select(visible[0], false, category !== 'New');
-    if (visible.length === 0) selected.querySelector('video').pause();
-    for (const btn of filters) btn.setAttribute('aria-pressed', String(btn.dataset.filter === category));
-  }
-  for (const row of groups) {
-    row.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
-      if (event.target.closest('a:not(.play), button')) return;
-      if (window.getSelection()?.toString() && !event.target.closest('.play')) return;
-      event.preventDefault();
-      select(row, true);
-    });
-  }
-  const filterBy = (value) => {
-    category = value;
-    filter();
-    if (history.replaceState && (value === 'New' || location.hash === '#new')) {
-      const hash = value === 'New' ? '#new' : '#' + current.dataset.key;
-      try { history.replaceState(null, '', hash); } catch (err) { /* Local copy. */ }
-    }
-  };
-  for (const btn of filters) btn.addEventListener('click', () => filterBy(btn.dataset.filter));
-  const latest = $('#latest');
-  if (latest) {
-    latest.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      query.value = '';
-      filterBy('New');
-      $('.filter[data-filter="New"]').focus({preventScroll: true});
-    });
-    latest.href = '#new';
-  }
-  $('#reset').addEventListener('click', () => {
-    query.value = '';
-    filterBy('All');
-    query.focus();
-  });
-  query.addEventListener('input', filter);
-  sorting.addEventListener('change', () => {
-    const [key, order] = sorting.value.split('-');
-    for (const table of tables) {
-      const bodies = Array.from(table.tBodies);
-      bodies.sort((a, b) => {
-        const position = original.get(a) - original.get(b);
-        if (key === 'original') return position;
-        const x = a.dataset[key], y = b.dataset[key];
-        const delta = key === 'puzzle' ? x.localeCompare(y, 'en') : Number(x) - Number(y);
-        return (order === 'desc' ? -delta : delta) || position;
+  function show(row, play = false) {
+    if (row !== active) {
+      player.classList.remove('opened');
+      if (active) one('.play', active).removeAttribute('aria-current');
+      active = row;
+      const prev = one('video', slot);
+      if (prev) prev.pause();
+      player.hidden = !active;
+      if (!active) { slot.replaceChildren(); return; }
+      one('.play', active).setAttribute('aria-current', 'true');
+      slot.replaceChildren(templates.get(key(active)).content.cloneNode(true));
+      const video = one('video', slot);
+      if (narrow.matches && !play) video.preload = 'none';
+      video.addEventListener('error', () => {
+        if (video !== one('video', slot)) return;
+        video.hidden = true;
+        one('.fallback', slot).hidden = false;
       });
-      table.append(...bodies);
+      one('#return').href = '#' + key(active);
     }
-  });
-  const checkHash = () => {
-    if (location.hash === '#new') {
-      query.value = '';
-      filterBy('New');
+    if (active && (play || (!reduce.matches && !narrow.matches))) {
+      const video = one('video', slot);
+      video.muted = true;
+      video.play().catch(() => {});
+    }
+  }
+  function preview() {
+    if (!narrow.matches) return;
+    player.classList.add('opened');
+    one('video', slot).preload = 'metadata';
+    player.scrollIntoView({block: 'start'});
+    player.focus({preventScroll: true});
+  }
+  function apply(preferred) {
+    const words = folds(query.value).split(/\s+/);
+    all('[data-filter]', panel).forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === filter));
+    let total = 0, first;
+    for (const group of all('[data-group]', panel)) {
+      let n = 0;
+      const rows = all('[data-key]', group);
+      const list = one('tbody', group);
+      for (const row of rows) {
+        const scores = all('.metric', row);
+        const matches = scores.filter(s => filter === 'All' || filter === s.dataset.cat);
+        row.hidden = !matches.length || !words.every(w => folds(row.dataset.search).includes(w));
+        if (row.hidden) continue;
+        all('[data-cat]', row).forEach(s => { s.hidden = filter !== 'All' && s.dataset.cat !== filter; });
+        const top = matches[0];
+        row.rank = [Number(top.dataset.gain), Number(top.dataset.base)];
+        n += matches.length;
+        total++;
+      }
+      // Use the same exact ratios as the static order when a single category is selected.
+      const ordered = rows.filter(r => !r.hidden).sort((a,b) =>
+        b.rank[0] * a.rank[1] - a.rank[0] * b.rank[1] || a.dataset.order - b.dataset.order);
+      for (const r of ordered) list.append(r);
+      group.hidden = !n;
+      if (!first) first = ordered[0];
+      one('.count', group).textContent = n;
+    }
+    summary.textContent = total + (total === 1 ? ' program' : ' programs');
+    empty.hidden = !!total;
+    const keep = preferred || active;
+    show(keep && keep.closest('[data-panel]') === panel && !keep.hidden ? keep : first);
+    if (byKey.has(location.hash.slice(1)) && (!active || location.hash.slice(1) !== key(active))) save(panel.id);
+  }
+  function select(next, chosen) {
+    if (narrow.matches && active) {
+      one('video', slot).pause();
+      player.classList.remove('opened');
+    }
+    panel = next;
+    one('.toolbar', panel).append(one('#query'));
+    tabs.forEach(t => {
+      const on = t.dataset.tab === panel.id;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+    });
+    for (const p of panels) p.hidden = p !== panel;
+    query.value = '';
+    filter = 'All';
+    apply(chosen || all('[data-key]', panel).sort((a,b) => a.dataset.order - b.dataset.order)[0]);
+  }
+  function route(initial) {
+    const h = location.hash.slice(1);
+    if (h === 'scoring' || h === 'methods') {
+      if (!panel) select(panels[0]);
+      document.getElementById(h).scrollIntoView();
       return;
     }
-    const match = locate(location.hash.slice(1));
-    if (!match) return;
-    if (match.hidden) {
-      category = 'All';
-      query.value = '';
-      filter();
-    }
-    select(match, false, false);
-  };
-  $('#tools').hidden = false;
-  const initial = locate(location.hash.slice(1));
-  if (location.hash === '#new') {
-    const visible = current.hasAttribute('data-new');
-    filterBy('New');
-    if (visible) showClip(false);
+    const chosen = byKey.get(h);
+    const next = chosen ? chosen.closest('[data-panel]') : panelsById.get(h) || panels[0];
+    select(next, chosen);
+    if (chosen) {
+      if (narrow.matches) preview();
+      else if (chosen.getBoundingClientRect().bottom > innerHeight || chosen.getBoundingClientRect().top < 0)
+        chosen.scrollIntoView({block:'center'});
+    } else if (!initial) window.scrollTo(0,0);
   }
-  else if (initial && initial !== current) select(initial, false, false);
-  else showClip(false);
-  window.addEventListener('hashchange', checkHash);
+  function tabEvent(t) {
+    save(t.dataset.tab, true);
+    select(panelsById.get(t.dataset.tab));
+    t.focus({preventScroll:true});
+  }
+  one('.tabs').setAttribute('role', 'tablist');
+  tabs.forEach((t,i) => {
+    t.setAttribute('role','tab');
+    t.setAttribute('aria-controls',t.dataset.tab);
+    t.addEventListener('click', e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); tabEvent(t);
+    });
+    t.addEventListener('keydown', e => {
+      const j = {ArrowLeft:i-1, ArrowRight:i+1, Home:0, End:tabs.length-1}[e.key];
+      if (j === undefined) return;
+      e.preventDefault(); tabEvent(tabs[(j + tabs.length) % tabs.length]);
+    });
+  });
+  panels.forEach(p => p.setAttribute('role','tabpanel'));
+  all('[data-filter]').forEach(b => b.addEventListener('click', () => {
+    filter = b.dataset.filter; apply();
+  }));
+  records.forEach(row => {
+    const link = one('.play', row);
+    link.href = '#' + key(row);
+    link.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); show(row, true); save(key(row), true); preview();
+    });
+  });
+  query.addEventListener('input', () => apply());
+  one('#clear').addEventListener('click', () => { select(panel); query.focus(); });
+  one('#return').addEventListener('click', e => {
+    e.preventDefault();
+    if (active) {
+      if (narrow.matches) {
+        one('video', slot).pause();
+        player.classList.remove('opened');
+      }
+      active.scrollIntoView({block:'center'});
+      one('.play', active).focus({preventScroll:true});
+    }
+  });
+  window.addEventListener('hashchange', () => route(false));
+  document.documentElement.classList.add('enhanced');
+  route(true);
 })();
