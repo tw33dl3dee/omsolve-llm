@@ -1,12 +1,12 @@
 # Opus Magnum solutions
 
-**29 primary improvements** · **46 tiebreaker improvements**
+**30 primary improvements** · **46 tiebreaker improvements**
 
 [Cycles](https://tw33dl3dee.github.io/omsolve-llm/#cycles) · [Production Cycles](https://tw33dl3dee.github.io/omsolve-llm/#production-cycles) · [All solutions](solutions.zip) · [Results](results.json) · [Checksums](SHA256SUMS.txt)
 
 ## Cycles
 
-### Primary improvements (19)
+### Primary improvements (20)
 
 | Puzzle | Source | Method | Cycles | Metric | ZLBB | Ours | Saved | Files |
 |---|---|---|---:|---|---:|---:|---:|---|
@@ -21,6 +21,7 @@
 | [Marlstone](https://zlbb.faendir.com/puzzles/P288/records) | Journal CVIII · issue VII | Informed | 25 | Cycles | 26 | 25 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#marlstone-cycles) · [GIF](gifs/marlstone-cycles-25c-2910g.gif) · [Solution](solutions/P288-cycles.solution) |
 | [Pass-Through Alloy](https://zlbb.faendir.com/puzzles/w3446279881/records) | Tournament 2025 · week 7 | Tweak | 118 | Cycles | 119 | 118 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#pass-through-alloy-cycles) · [GIF](gifs/pass-through-alloy-cycles-118c-1310g.gif) · [Solution](solutions/w3446279881-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w3446279881/1150g-2198i-119c-263a-19h-18w-12b-17.15r-264a-19h-18w-12b-L) |
 | [Quintessential Stabilizer](https://zlbb.faendir.com/puzzles/w2450512626/records) | Tournament 2021 · week 7 | Informed | 29 | Cycles | 30 | 29 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#quintessential-stabilizer-cycles) · [GIF](gifs/quintessential-stabilizer-cycles-29c-3120g.gif) · [Solution](solutions/w2450512626-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w2450512626/2230g-960i-30c-372a-20h-17w-17b-4.67r-372a-20h-17w-17b-L) |
+| [Shimmering Chain](https://zlbb.faendir.com/puzzles/P295/records) | Journal CVIII · issue IX | Informed | 65 | Cycles | 66 | 65 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#shimmering-chain-cycles) · [GIF](gifs/shimmering-chain-cycles-65c-3720g.gif) · [Solution](solutions/P295-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/80c41081/P295/995g-183i-66c-430a-27w-10r-12a2-3w1-L) |
 | [Snow Amputation](https://zlbb.faendir.com/puzzles/w3728198961/records) | Tournament 2026 · week 1 | Tweak | 29 | Cycles | 30 | 29 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#snow-amputation-cycles) · [GIF](gifs/snow-amputation-cycles-29c-1325g.gif) · [Solution](solutions/w3728198961-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/3e963371/w3728198961/1245g-198i-30c-522a-28h-25w-17b-2r-522a-28h-25w-17b) |
 | [Soothing Salve](https://zlbb.faendir.com/puzzles/w2788066865/records) | Tournament 2022 | Informed | 32 | Cycles | 33 | 32 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#soothing-salve-cycles) · [GIF](gifs/soothing-salve-cycles-32c-780g.gif) · [Solution](solutions/w2788066865-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w2788066865/875g-186i-33c-250a-20h-14w-12b-4r-250a-20h-14w-12b-L) |
 | [Sparking Pyrite](https://zlbb.faendir.com/puzzles/P274/records) | Journal CVIII · issue IV | Informed | 23 | Cycles | 24 | 23 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#sparking-pyrite-cycles) · [GIF](gifs/sparking-pyrite-cycles-23c-2310g.gif) · [Solution](solutions/P274-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/P274/2150g-616i-24c-342a-26h-17w-16b-4.5r-358a-26h-17w-16b-L) |
@@ -115,7 +116,7 @@ The [blind 38 for Brazing Silver](solutions/P310.solution) still has its [GIF](g
 
 ## Verification
 
-We compared 57 programs across 48 puzzles to [ZLBB](https://zlbb.faendir.com/) using the 30 December 2026 listings. We rechecked Wire Forming and Unforming and Brazing Silver on 31 December. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
+We compared 58 programs across 49 puzzles to [ZLBB](https://zlbb.faendir.com/) using the 30 December 2026 listings. On 31 December we rechecked Wire Forming and Unforming, Brazing Silver and Shimmering Chain. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
 
 Each primary gap is the number of cycles saved at full quota. At equal time we compare gold (CG), area (CA) and gold × area (CX). Cabinet categories compare gold (CG_P), instructions (CI_P) and gold × instructions (CX_P). Divide the saving by the listed value. The largest unrounded percentage determines program order. Each puzzle and category counts once. The two [lower-cost Cabinet variants](cabinet-options.html) now appear in the Production Cycles tiebreaker table as well as the paired replays.
 
