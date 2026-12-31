@@ -741,6 +741,48 @@
       "tab": "cycles"
     },
     {
+      "area": 511,
+      "arms": 56,
+      "board": "https://zlbb.faendir.com/puzzles/w1698784331/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 2330,
+      "cycles": 38,
+      "duration_ms": 6930,
+      "frames": 231,
+      "gif": "gifs/wire-forming-and-unforming-cycles-38c-2330g.gif",
+      "gif_bytes": 4180382,
+      "gif_sha256": "43149603cc69a42254ad19970b3211f9413ff6c929db5c23dd42fbe3b78f9bd4",
+      "id": "w1698784331",
+      "instructions": 478,
+      "kind": "POLYMER_HEIGHT",
+      "method": "Informed",
+      "method_note": "The iron wire scores first on 26. Six of its atoms go into two ordinary products. Six more become the copper wire. A shared track lets the two strips finish one cycle faster overall.",
+      "preview": "previews/wire-forming-and-unforming-cycles.mp4",
+      "preview_bytes": 1486006,
+      "preview_sha256": "8be069608221383790d9d46a303ed41107bf80a7f46df2f502d7b3706f721b12",
+      "puzzle": "Wire Forming and Unforming",
+      "rechecked_utc": "2026-12-31",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/w1698784331/945g-442i-39c-181a-9h",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            39
+          ],
+          "local": [
+            38
+          ]
+        }
+      ],
+      "slug": "wire-forming-and-unforming-cycles",
+      "solution": "solutions/w1698784331-cycles.solution",
+      "solution_sha256": "8035174ba8cda2dee13918da2f37b132c1e9375f3af23f54526f99cec6403cb3",
+      "source": "Tournament 2019 · week 2",
+      "tab": "cycles"
+    },
+    {
       "area": 155,
       "arms": 21,
       "board": "https://zlbb.faendir.com/puzzles/P285/records",
@@ -2604,7 +2646,7 @@
     }
   ],
   "totals": {
-    "primary": 28,
+    "primary": 29,
     "secondary": 46
   }
 }
