@@ -5,6 +5,48 @@
     "Informed": "We built a new design or made a substantial redesign after studying solutions. We also use this label when we cannot establish a blind start.",
     "Tweak": "We kept the published machine and made a small, localized change to its layout or timing."
   },
+  "previous": [
+    {
+      "area": 266,
+      "arms": 31,
+      "board": "https://zlbb.faendir.com/puzzles/P310/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1400,
+      "cycles": 38,
+      "duration_ms": 6930,
+      "frames": 231,
+      "gif": "gifs/brazing-silver-cycles-38c-1400g.gif",
+      "gif_bytes": 8648636,
+      "gif_sha256": "3df77dab0b83f662c7983e2085b0e3c89093f20428a9049eff05db1b42eb3b4a",
+      "id": "P310",
+      "instructions": 674,
+      "kind": "POLYMER_SKEW",
+      "method": "Blind",
+      "method_note": "Built before we opened the published solutions.",
+      "preview": "previews/brazing-silver-cycles.mp4",
+      "preview_bytes": 2717979,
+      "preview_sha256": "f99910d6249b488a417cf54228cff44f69ceaf98af43d32a5b1329cc25d2467f",
+      "puzzle": "Brazing Silver",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            39
+          ],
+          "local": [
+            38
+          ]
+        }
+      ],
+      "slug": "brazing-silver-cycles",
+      "solution": "solutions/P310.solution",
+      "solution_sha256": "5f1db2fe9af018505a4856a19b6ed96e22e62527afb1d7a2cb8f992200ca9da9",
+      "source": "Journal CVIII · issue XII",
+      "tab": "cycles"
+    }
+  ],
   "solutions": [
     {
       "area": 451,
@@ -88,6 +130,48 @@
       "tab": "cycles"
     },
     {
+      "area": 518,
+      "arms": 34,
+      "board": "https://zlbb.faendir.com/puzzles/P310/records",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1535,
+      "cycles": 37,
+      "duration_ms": 6750,
+      "frames": 225,
+      "gif": "gifs/brazing-silver-cycles-37c-1535g.gif",
+      "gif_bytes": 5568507,
+      "gif_sha256": "0097f3ed0cc40709d655258cf99069b498f19a6abc71701cde57d588aa6cc3f8",
+      "id": "P310",
+      "instructions": 457,
+      "kind": "POLYMER_SKEW",
+      "method": "Informed",
+      "method_note": "The silver strip scores on 30. Six fires become salt and three salts become water. Those nine atoms make the last three products on 35, 36 and 37.",
+      "preview": "previews/brazing-silver-cycles-37c.mp4",
+      "preview_bytes": 1902564,
+      "preview_sha256": "6bdb3a71e8ad2993e1c2a41ba458914f0e9e11139f289e546f27b71eace8a34b",
+      "puzzle": "Brazing Silver",
+      "rechecked_utc": "2026-12-31",
+      "reference": "https://zlbb.faendir.com/l/om/5565748b/P310/580g-142i-39c-237a-6r-7a2-L",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            39
+          ],
+          "local": [
+            37
+          ]
+        }
+      ],
+      "slug": "brazing-silver-cycles",
+      "solution": "solutions/P310-cycles-37.solution",
+      "solution_sha256": "d17fc3bd7b08c3c5280e1abb930c051c421984158144b77853a3122d703ad32a",
+      "source": "Journal CVIII · issue XII",
+      "tab": "cycles"
+    },
+    {
       "area": 137,
       "arms": 10,
       "board": "https://zlbb.faendir.com/puzzles/w3728200326/records",
@@ -167,46 +251,6 @@
       "solution": "solutions/w2946687073-cycles.solution",
       "solution_sha256": "75a202160748e21116f0d3daef1b2a69d15255c48fb3406441b5cce272cf8ddb",
       "source": "Tournament 2023 · week 6",
-      "tab": "cycles"
-    },
-    {
-      "area": 266,
-      "arms": 31,
-      "board": "https://zlbb.faendir.com/puzzles/P310/records",
-      "categories": [
-        "Cycles"
-      ],
-      "cost": 1400,
-      "cycles": 38,
-      "duration_ms": 6930,
-      "frames": 231,
-      "gif": "gifs/brazing-silver-cycles-38c-1400g.gif",
-      "gif_bytes": 8648636,
-      "gif_sha256": "3df77dab0b83f662c7983e2085b0e3c89093f20428a9049eff05db1b42eb3b4a",
-      "id": "P310",
-      "instructions": 674,
-      "kind": "POLYMER_SKEW",
-      "method": "Blind",
-      "method_note": "Built before we opened the published solutions.",
-      "preview": "previews/brazing-silver-cycles.mp4",
-      "preview_bytes": 2717979,
-      "preview_sha256": "f99910d6249b488a417cf54228cff44f69ceaf98af43d32a5b1329cc25d2467f",
-      "puzzle": "Brazing Silver",
-      "scorecards": [
-        {
-          "category": "Cycles",
-          "listed": [
-            39
-          ],
-          "local": [
-            38
-          ]
-        }
-      ],
-      "slug": "brazing-silver-cycles",
-      "solution": "solutions/P310.solution",
-      "solution_sha256": "5f1db2fe9af018505a4856a19b6ed96e22e62527afb1d7a2cb8f992200ca9da9",
-      "source": "Journal CVIII · issue XII",
       "tab": "cycles"
     },
     {

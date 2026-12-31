@@ -12,9 +12,9 @@
 |---|---|---|---:|---|---:|---:|---:|---|
 | [High Gloss Finish](https://zlbb.faendir.com/puzzles/w2501728349/records) | Tournament 2020 · week 7 | Informed | 37 | Cycles | 40 | 37 | **3** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#high-gloss-finish-cycles) · [GIF](gifs/high-gloss-finish-cycles-37c-3700g.gif) · [Solution](solutions/w2501728349-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w2501728349/2420g-914i-40c-441a-26h-25w-17b) |
 | [Roshambonite](https://zlbb.faendir.com/puzzles/w3728200145/records) | Tournament 2026 · week 4 | Informed | 57 | Cycles | 60 | 57 | **3** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#roshambonite-cycles) · [GIF](gifs/roshambonite-cycles-57c-330g.gif) · [Solution](solutions/w3728200145.solution) |
+| [Brazing Silver](https://zlbb.faendir.com/puzzles/P310/records) | Journal CVIII · issue XII | Informed | 37 | Cycles | 39 | 37 | **2** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#brazing-silver-cycles) · [GIF](gifs/brazing-silver-cycles-37c-1535g.gif) · [Solution](solutions/P310-cycles-37.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/P310/580g-142i-39c-237a-6r-7a2-L) |
 | [Immortal Filament](https://zlbb.faendir.com/puzzles/w3728200326/records) | Tournament 2026 · week 7 | Tweak | 55 | Cycles | 57 | 55 | **2** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#immortal-filament-cycles) · [GIF](gifs/immortal-filament-cycles-55c-395g.gif) · [Solution](solutions/w3728200326-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w3728200326/350g-66i-57c-132a-11h-8r-12a1-11h-L) |
 | [Bicrystal Transceiver](https://zlbb.faendir.com/puzzles/w2946687073/records) | Tournament 2023 · week 6 | Tweak | 87 | Cycles | 88 | 87 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#bicrystal-transceiver-cycles) · [GIF](gifs/bicrystal-transceiver-cycles-87c-980g.gif) · [Solution](solutions/w2946687073-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/3d07444c/w2946687073/935g-500i-88c-193a-17h-13.5w-11b) |
-| [Brazing Silver](https://zlbb.faendir.com/puzzles/P310/records) | Journal CVIII · issue XII | Blind | 38 | Cycles | 39 | 38 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#brazing-silver-cycles) · [GIF](gifs/brazing-silver-cycles-38c-1400g.gif) · [Solution](solutions/P310.solution) |
 | [Bulk Transmutation](https://zlbb.faendir.com/puzzles/w3446278995/records) | Tournament 2025 · week 6 | Informed | 32 | Cycles | 33 | 32 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#bulk-transmutation-cycles) · [GIF](gifs/bulk-transmutation-cycles-32c-1950g.gif) · [Solution](solutions/w3446278995-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w3446278995/1520g-284i-33c-317a-22h-18.5w-14b) |
 | [Grenade Pellet](https://zlbb.faendir.com/puzzles/P259/records) | Journal CVIII · issue I | Informed | 28 | Cycles | 29 | 28 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#grenade-pellet-cycles) · [GIF](gifs/grenade-pellet-cycles-28c-1160g.gif) · [Solution](solutions/P259-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5aa200ec/P259/900g-225i-29c-249a-18h-18w-13b) |
 | [Guipure Lace](https://zlbb.faendir.com/puzzles/P312/records) | Journal CVIII · issue XII | Informed | 57 | Cycles | 58 | 57 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#guipure-lace-cycles) · [GIF](gifs/guipure-lace-cycles-57c-2450g.gif) · [Solution](solutions/P312-cycles.solution) |
@@ -103,6 +103,10 @@
 | [Gunmetal](https://zlbb.faendir.com/puzzles/P272/records) | Journal CVIII · issue IV | Blind | 84 | CG_P | 435 | 370 | **14.9%** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#gunmetal-cg-p) · [GIF](gifs/gunmetal-cg-p-84c-370g.gif) · [Solution](solutions/P272-gold.solution) |
 | [Conductive Enamel](https://zlbb.faendir.com/puzzles/P093/records) | Journal XCIX · issue VI | Blind | 134 | CG_P | 460 | 410 | **10.9%** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#conductive-enamel-cg-p) · [GIF](gifs/conductive-enamel-cg-p-134c-410g.gif) · [Solution](solutions/P093-gold.solution) |
 
+## Previous versions
+
+The [blind 38 for Brazing Silver](solutions/P310.solution) still has its [GIF](gifs/brazing-silver-cycles-38c-1400g.gif) and [video](previews/brazing-silver-cycles.mp4). The table and archive use the informed 37. Each puzzle counts once per category.
+
 ## How we found the solutions
 
 - **Blind** — We designed this program before seeing a published solution for the puzzle. We may have known the target score.
@@ -111,7 +115,7 @@
 
 ## Verification
 
-We compared 57 programs across 48 puzzles to [ZLBB](https://zlbb.faendir.com/) using the 30 December 2026 listings. We rechecked Wire Forming and Unforming on 31 December. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
+We compared 57 programs across 48 puzzles to [ZLBB](https://zlbb.faendir.com/) using the 30 December 2026 listings. We rechecked Wire Forming and Unforming and Brazing Silver on 31 December. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
 
 Each primary gap is the number of cycles saved at full quota. At equal time we compare gold (CG), area (CA) and gold × area (CX). Cabinet categories compare gold (CG_P), instructions (CI_P) and gold × instructions (CX_P). Divide the saving by the listed value. The largest unrounded percentage determines program order. Each puzzle and category counts once. The two [lower-cost Cabinet variants](cabinet-options.html) now appear in the Production Cycles tiebreaker table as well as the paired replays.
 
