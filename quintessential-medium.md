@@ -14,7 +14,7 @@ Even at one pickup every other cycle, the tenth grab comes on 19. Keep one spoke
 | --- | --- | --- | --- | --- | --- |
 | Grab | Cut | Cut | Bond | Move | Drop |
 
-Without Van Berlo’s wheel, we disperse one Q to seed the four elements. Losing the tenth input costs an entire extra unification. Each element now needs three copies.
+Van Berlo’s Wheel is unavailable. We disperse one Q to seed the four elements. Losing the tenth input costs an entire extra unification. Each element now needs three copies.
 
 | Finish | Inputs | Q kept | Unifications | Copies |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Codex proposed layouts working backwards from the last drop. We searched for arm
 
 **One unifier.** Disperse on 6, grab on 7, copy on 8, move on 9, fire on 10. The last Q needs four turns to grab, bond, move and drop. With three turns or more between firings, that forces **10, 13, 16, 19**. Our opening consumed the last of every element on 13.
 
-**Two unifiers.** Staggering the first two firings bought time. Three salts could reach their duplication glyphs individually. Still bonded together, they couldn’t make the second swing.
+**Two unifiers.** Both fired on 14, consuming all eight elements at once. Looking for four more copies, we counted three salts as independently reachable. They were a bonded trimer. In six layouts we could make the first move, but never a second with the same arm.
 
 ## One Q short
 
@@ -43,4 +43,4 @@ The third design keeps the 24’s three firings. We **parked the first finished 
 
 In a diagnostic run we supplied four elements after cycle 17. Both unifiers fired on 18, both Qs swung onto the speed bonder on 20, and the sixth product scored on 23.
 
-**The missing step is keeping all four elements in circulation.** We made a third earth on 9 in another opening. By 15 we still had two earth atoms, but we’d spent the last water. We can copy water on 13 if a salt arrives two turns earlier. We haven’t found a route for it.
+**The missing step is keeping all four elements in circulation.** In another opening we made a third earth atom on 9. By 15 we still had two earth atoms, but we’d spent the last water. We can copy water on 13 if a salt arrives two turns earlier. We haven’t found a route for it.
