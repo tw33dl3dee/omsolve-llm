@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e191c">
+<meta name="description" content="Why one fewer cycle costs a whole input in Opus Magnum, and where our attempts to get six products in 23 cycles broke down.">
+<title>Can Quintessential Medium reach 23 cycles?</title>
+<style>
+:root{color-scheme:dark;--bg:#0e191c;--ink:#f4f4eb;--copy:#dce7e4;--muted:#b5c9c4;--line:#354b4b;--tint:#16282b;--mint:#8ce3c7;--gold:#f1ca85}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--copy);font:1.075rem/1.65 system-ui,"Segoe UI",sans-serif}
+main{max-width:45rem;margin:auto;padding:clamp(2rem,6vw,4.25rem) clamp(1.125rem,4vw,1.85rem) 4.5rem}
+h1,h2,p{margin:0}
+h1,h2,strong{color:var(--ink)}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.3rem,6.8vw,3.55rem);margin:.45em 0}
+h2{font-size:clamp(1.65rem,4vw,2rem);margin:1.2em 0 .55em}
+p{margin-bottom:1rem;text-wrap:pretty}
+.meta{font-size:.8rem;font-weight:600;letter-spacing:.04em;color:var(--mint)}
+.lead{font-size:1.11em;line-height:1.55}
+header{border-top:3px solid var(--mint);border-bottom:1px solid var(--line);padding:1rem 0 .85rem}
+strong{font-weight:660}
+.timing,table{font-size:.94rem;font-variant-numeric:tabular-nums;line-height:1.45;margin:1.35rem 0}
+.timing{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:0;list-style:none;text-align:center;border-radius:.45rem;overflow:hidden;background:var(--tint)}
+.timing li{padding:.7rem .05rem .78rem}
+.timing li+li{border-left:1px solid var(--line)}
+.timing b,.timing span{display:block}
+.timing b{font-size:1.28em;color:var(--mint)}
+.timing li:last-child{background:#372e21;color:var(--gold);border-left:2px dashed var(--gold)}
+.timing li:last-child b{color:inherit}
+table{border-collapse:collapse;width:100%;text-align:right}
+td,th{padding:.58em .44em;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:550}
+th:first-child{text-align:left}
+thead th{color:var(--muted);border-top:1px solid var(--line);font-size:.9em}
+.t2 tr:last-child td,.t2 tr:last-child th[scope=row],.t3 tbody td{color:var(--mint);font-weight:600}
+.t2 tbody tr:last-child{background:var(--tint)}
+@media(max-width:31rem){
+ body{font-size:1rem}
+ .lead{font-size:1.035em}
+ .meta{font-size:.72rem}
+ .timing{font-size:.8rem}
+ .t2{font-size:clamp(.7rem,3.25vw,.9rem)}
+ .t3{font-size:.83rem}
+ td,th{padding:.65em .2em}
+}
+@media print{
+ :root{color-scheme:light;--bg:white;--ink:black;--copy:#142326;--muted:#264340;--line:#9bb1ac;--tint:#ecf6f4;--mint:#125348;--gold:#612e01}
+ body{font-size:10pt;line-height:1.32}
+ main{max-width:none;padding:0}
+ h1{font-size:23pt;margin:.25em 0}
+ header{padding:.3rem 0 0}
+ h2{font-size:15pt;margin:.65em 0 .3em}
+ p{margin-bottom:.55em}
+ .timing,table{margin:.5em 0;font-size:9pt;break-inside:avoid}
+ .timing li:last-child{background:transparent}
+ .timing li,td,th{padding:.2em .6em}
+}
+</style>
+</head>
+<body><main><article>
+<header><p class="meta">Opus Magnum · Journal XCIX, issue IX · 1 January 2027</p><h1>Can Quintessential Medium reach 23 cycles?</h1><p class="lead"><strong>The ZLBB record is 24.</strong> We’ve delivered five products by 22 in two different ways. Both leave room for a sixth on 23. Both run out of quintessence.</p></header>
+<h2>Why one cycle costs a whole input</h2>
+<p>Each reagent has a ring of six salts and three spokes to a central quintessence (Q). Each product is a bent salt–Q–Q–salt chain. Six products need twelve Q.</p>
+<p>The earliest grabs are 1, 3, 5 and so on. Even keeping one spoke as an end bond, the tenth Q needs two cuts and a bond on separate turns.</p>
+<ol class="timing" start="19" aria-label="Earliest finish for the tenth input">
+<li><b>19</b><span>Grab</span></li>
+<li><b>20</b><span>Cut</span></li>
+<li><b>21</b><span>Cut</span></li>
+<li><b>22</b><span>Bond</span></li>
+<li><b>23</b><span>Move</span></li>
+<li><b>24</b><span>Drop</span></li>
+</ol>
+<p>That leaves nine useful inputs for a 23. Without a wheel, we disperse one Q to get the four elements. We keep eight Q and must make four. That takes sixteen elements, so we need twelve copies on fresh salts.</p>
+<table class="t2" aria-label="Ingredients with one dispersion"><thead><tr>
+<th scope="col">Finish</th>
+<th scope="col">Inputs</th>
+<th scope="col">Q kept</th>
+<th scope="col">Unifications</th>
+<th scope="col">Copies</th>
+</tr></thead><tbody>
+<tr><th scope="row">24</th><td>10</td><td>9</td><td>3</td><td>8</td></tr>
+<tr><th scope="row">23</th><td>9</td><td>8</td><td>4</td><td>12</td></tr>
+</tbody></table>
+<h2>What broke</h2>
+<p>We worked backwards from the last drop. Codex proposed layouts and wrote searches for compatible arm movements. We checked them in omsim.</p>
+<p><strong>Retiming the 24.</strong> All 27 published 24s we studied unify on 11, 14 and 18. Shifting pickups freed a slot for a second dispersion, but in the closest layouts the new Q couldn’t reach the bonder in four moves. Two swings of a length-three arm turn a corner, and a handoff costs a cycle.</p>
+<p><strong>One unifier.</strong> With one dispersion the earliest we can copy is 8. Move on 9 and fire on 10. The last firing must come by 19 to allow a grab, bond, move and drop. A three-cycle minimum between firings forces <strong>10, 13, 16, 19</strong>. On 13 we consumed the last of every element.</p>
+<p><strong>Two unifiers.</strong> Scheduling one for <strong>14 and 18</strong> and the other for <strong>15 and 19</strong> buys time to copy. Arm bases then blocked the product’s final swing. Reserving that swing first and reusing one piston for both fire and salt got us through the first two firings.</p>
+<table class="t3" aria-label="Five-product runs in omsim"><thead><tr>
+<th scope="col">Design</th>
+<th scope="col">Actual delivery cycles</th>
+</tr></thead><tbody>
+<tr><th scope="row">One unifier</th><td>10, 14, 17, 18, 22</td></tr>
+<tr><th scope="row">Two unifiers</th><td>10, 14, 18, 19, 22</td></tr>
+</tbody></table>
+<h2>Where we’re stuck</h2>
+<p>Both five-product runs replay unaided. In separate tests we supplied the four missing atoms and confirmed delivery on 23.</p>
+<p>Salt has to reach each duplication glyph while its donor still exists. Three salts could each make the trip on paper. In the machine they were still bonded, and the fragment couldn’t make its second swing. Our next test gives one unifier three firings. The other needs just one, so it can sit closer to the salts.</p>
+</article></main></body></html>

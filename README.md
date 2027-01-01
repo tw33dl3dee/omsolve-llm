@@ -4,6 +4,8 @@
 
 [Cycles](https://tw33dl3dee.github.io/omsolve-llm/#cycles) · [Production Cycles](https://tw33dl3dee.github.io/omsolve-llm/#production-cycles) · [All solutions](solutions.zip) · [Results](results.json) · [Checksums](SHA256SUMS.txt)
 
+[Can Quintessential Medium reach 23 cycles?](quintessential-medium.md) · [Read on GitHub Pages](https://tw33dl3dee.github.io/omsolve-llm/quintessential-medium.html)
+
 ## Cycles
 
 ### Primary improvements (21)
