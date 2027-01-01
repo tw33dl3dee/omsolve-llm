@@ -60,10 +60,10 @@ thead th{color:var(--muted);border-top:1px solid var(--line);font-size:.9em}
 </style>
 </head>
 <body><main><article>
-<header><p class="meta">Opus Magnum · Journal XCIX, issue IX · 1 January 2027</p><h1>Can Quintessential Medium reach 23 cycles?</h1><p class="lead"><strong>The ZLBB record is 24.</strong> We’ve delivered five products by 22 in two different ways. Both leave room for a sixth on 23. Both run out of quintessence.</p></header>
+<header><p class="meta">Opus Magnum · Journal XCIX, issue IX · 1 January 2027</p><h1>Can Quintessential Medium reach 23 cycles?</h1><p class="lead"><strong>The ZLBB record is 24.</strong> Our best attempt at 23 has every end salt and eleven of the twelve quintessences. We need the last one at the speed bonder by cycle 20.</p></header>
 <h2>Why one cycle costs a whole input</h2>
-<p>Each reagent has a ring of six salts and three spokes to a central quintessence (Q). Each product is a bent salt–Q–Q–salt chain. Six products need twelve Q.</p>
-<p>The earliest grabs are 1, 3, 5 and so on. Even keeping one spoke as an end bond, the tenth Q needs two cuts and a bond on separate turns.</p>
+<p>Each reagent is a ring of six salts with three spokes to a central quintessence (Q). Each product is a bent salt–Q–Q–salt chain.</p>
+<p>Grabbing every other cycle puts the tenth pickup on 19. Even keeping one spoke, two cuts and the central bond each need a separate turn on a glyph.</p>
 <ol class="timing" start="19" aria-label="Earliest finish for the tenth input">
 <li><b>19</b><span>Grab</span></li>
 <li><b>20</b><span>Cut</span></li>
@@ -72,7 +72,7 @@ thead th{color:var(--muted);border-top:1px solid var(--line);font-size:.9em}
 <li><b>23</b><span>Move</span></li>
 <li><b>24</b><span>Drop</span></li>
 </ol>
-<p>That leaves nine useful inputs for a 23. Without a wheel, we disperse one Q to get the four elements. We keep eight Q and must make four. That takes sixteen elements, so we need twelve copies on fresh salts.</p>
+<p>Van Berlo’s wheel is unavailable, so we disperse one Q for the four elements. Losing the tenth input means one more unification and four extra copies.</p>
 <table class="t2" aria-label="Ingredients with one dispersion"><thead><tr>
 <th scope="col">Finish</th>
 <th scope="col">Inputs</th>
@@ -84,18 +84,19 @@ thead th{color:var(--muted);border-top:1px solid var(--line);font-size:.9em}
 <tr><th scope="row">23</th><td>9</td><td>8</td><td>4</td><td>12</td></tr>
 </tbody></table>
 <h2>What broke</h2>
-<p>We worked backwards from the last drop. Codex proposed layouts and wrote searches for compatible arm movements. We checked them in omsim.</p>
-<p><strong>Retiming the 24.</strong> All 27 published 24s we studied unify on 11, 14 and 18. Shifting pickups freed a slot for a second dispersion, but in the closest layouts the new Q couldn’t reach the bonder in four moves. Two swings of a length-three arm turn a corner, and a handoff costs a cycle.</p>
-<p><strong>One unifier.</strong> With one dispersion the earliest we can copy is 8. Move on 9 and fire on 10. The last firing must come by 19 to allow a grab, bond, move and drop. A three-cycle minimum between firings forces <strong>10, 13, 16, 19</strong>. On 13 we consumed the last of every element.</p>
-<p><strong>Two unifiers.</strong> Scheduling one for <strong>14 and 18</strong> and the other for <strong>15 and 19</strong> buys time to copy. Arm bases then blocked the product’s final swing. Reserving that swing first and reusing one piston for both fire and salt got us through the first two firings.</p>
+<p>Codex proposed layouts and searched for arm movements, working backwards from the last drop. We replayed candidates in omsim.</p>
+<p><strong>Retiming the 24.</strong> All 27 published 24s we studied unify on 11, 14 and 18. A second dispersion gave us more elements, but the new Q couldn’t reach the bonder in four moves. Two long swings turn a corner. A handoff costs a cycle.</p>
+<p><strong>One unifier.</strong> Copy on 8, move on 9, fire on 10 at the earliest. The last firing must leave four turns for a grab, bond, move and drop. With at least three turns between firings, that forces <strong>10, 13, 16, 19</strong>. By 13 we’d consumed the last of every element.</p>
+<p><strong>Two unifiers.</strong> Staggering the first two firings bought time. Three salts could reach the duplication glyphs individually. Still bonded together, they couldn’t make the second swing.</p>
+<h2>One Q short</h2>
 <table class="t3" aria-label="Five-product runs in omsim"><thead><tr>
-<th scope="col">Design</th>
-<th scope="col">Actual delivery cycles</th>
+<th scope="col">Approach</th>
+<th scope="col">Actual deliveries</th>
 </tr></thead><tbody>
 <tr><th scope="row">One unifier</th><td>10, 14, 17, 18, 22</td></tr>
 <tr><th scope="row">Two unifiers</th><td>10, 14, 18, 19, 22</td></tr>
+<tr><th scope="row">Reordered output</th><td>17, 18, 19, 20, 22</td></tr>
 </tbody></table>
-<h2>Where we’re stuck</h2>
-<p>Both five-product runs replay unaided. In separate tests we supplied the four missing atoms and confirmed delivery on 23.</p>
-<p>Salt has to reach each duplication glyph while its donor still exists. Three salts could each make the trip on paper. In the machine they were still bonded, and the fragment couldn’t make its second swing. Our next test gives one unifier three firings. The other needs just one, so it can sit closer to the salts.</p>
+<p>The third design keeps the three firings of the 24. We <strong>parked the first finished chain</strong> and sent the next one out ahead of it. That made room to hand off a Q. Starting two arms earlier let us use waste salts as pivot points.</p>
+<p>All three runs deliver five unaided. In a separate test, adding one Q to the third design gives the sixth delivery on 23. We found a second unifier that can make that Q on 16. We still have to copy and deliver all four elements to it by 15.</p>
 </article></main></body></html>
