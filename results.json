@@ -47,6 +47,7 @@
       "tab": "cycles"
     }
   ],
+  "reported_baselines": "For the two puzzles outside ZLBB, the source links identify the puzzles. We use reported times of 20 for Vaporized Propellant and 59 for The Squeeze. The question mark flags the uncertain 59 and the corresponding two-cycle saving. Both finishes were verified in the game.",
   "solutions": [
     {
       "area": 451,
@@ -211,6 +212,49 @@
       "solution_sha256": "9756992675708dda2e9b28f417dcf7e4516c2e691d6576b7bcff3e912814cf8e",
       "source": "Tournament 2026 · week 7",
       "tab": "cycles"
+    },
+    {
+      "area": 170,
+      "arms": 15,
+      "baseline": "reported",
+      "baseline_uncertain": false,
+      "board": "https://www.youtube.com/watch?v=g74kcrtqm3k",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 1135,
+      "cycles": 18,
+      "duration_ms": 3330,
+      "frames": 111,
+      "gif": "gifs/vaporized-propellant-cycles-18c-1135g.gif",
+      "gif_bytes": 2254229,
+      "gif_sha256": "e427441c98a263f8f20933746fc5bee97de22102c82024029949d8233bfaece5",
+      "id": "OM2021Demo_VaporizedPropellant",
+      "instructions": 124,
+      "kind": "NORMAL",
+      "method": "Blind",
+      "method_note": "The wheel slides across the inlet after the last feed leaves. It supplies fire for the bonds and then air for the six releases on cycles 13–18.",
+      "preview": "previews/vaporized-propellant-cycles.mp4",
+      "preview_bytes": 795711,
+      "preview_sha256": "f366a00f5f571ecd5efe2e54a6f808ea380991c033f18de5ac1e3bc13caa8779",
+      "puzzle": "Vaporized Propellant",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            20
+          ],
+          "local": [
+            18
+          ]
+        }
+      ],
+      "slug": "vaporized-propellant-cycles",
+      "solution": "solutions/OM2021Demo_VaporizedPropellant-cycles.solution",
+      "solution_sha256": "6d25e9b1ae8a01ee490242e67b6808d3e7e8d4897e3b686b831c9719ef9aafb0",
+      "source": "2021 Weeklies · week 10",
+      "tab": "cycles",
+      "verified_utc": "2027-01-01"
     },
     {
       "area": 199,
@@ -2421,6 +2465,49 @@
       "tab": "production-cycles"
     },
     {
+      "area": 78,
+      "arms": 13,
+      "baseline": "reported",
+      "baseline_uncertain": true,
+      "board": "https://steamcommunity.com/sharedfiles/filedetails/?id=1650286283",
+      "categories": [
+        "Cycles"
+      ],
+      "cost": 530,
+      "cycles": 57,
+      "duration_ms": 10350,
+      "frames": 345,
+      "gif": "gifs/the-squeeze-cycles-57c-530g.gif",
+      "gif_bytes": 6946248,
+      "gif_sha256": "a0d6437f3827f594a201a770e36bdd94bfd046852930307831acbb3861dd89a2",
+      "id": "w1650286283",
+      "instructions": 389,
+      "kind": "PRODUCTION",
+      "method": "Blind",
+      "method_note": "Four packets travel together. Turning the water arm before sliding it home frees the last delivery. The previous time of 59 is uncertain.",
+      "preview": "previews/the-squeeze-cycles.mp4",
+      "preview_bytes": 2040400,
+      "preview_sha256": "b12d2ad5ba094348e9564cf3fba3f62cd20d81636053f367cafcf254871a2e0e",
+      "puzzle": "The Squeeze",
+      "scorecards": [
+        {
+          "category": "Cycles",
+          "listed": [
+            59
+          ],
+          "local": [
+            57
+          ]
+        }
+      ],
+      "slug": "the-squeeze-cycles",
+      "solution": "solutions/w1650286283-cycles.solution",
+      "solution_sha256": "5f89b43839a5a068762bf64b32c9996009d0dbdd05e2bb475ab2cb1733ec2987",
+      "source": "Steam Workshop",
+      "tab": "production-cycles",
+      "verified_utc": "2027-01-01"
+    },
+    {
       "area": 63,
       "arms": 13,
       "board": "https://zlbb.faendir.com/puzzles/P282/records",
@@ -2732,7 +2819,7 @@
     }
   ],
   "totals": {
-    "primary": 30,
+    "primary": 32,
     "secondary": 46
   }
 }

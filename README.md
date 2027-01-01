@@ -1,19 +1,20 @@
 # Opus Magnum solutions
 
-**30 primary improvements** · **46 tiebreaker improvements**
+**32 primary improvements** · **46 tiebreaker improvements**
 
 [Cycles](https://tw33dl3dee.github.io/omsolve-llm/#cycles) · [Production Cycles](https://tw33dl3dee.github.io/omsolve-llm/#production-cycles) · [All solutions](solutions.zip) · [Results](results.json) · [Checksums](SHA256SUMS.txt)
 
 ## Cycles
 
-### Primary improvements (20)
+### Primary improvements (21)
 
-| Puzzle | Source | Method | Cycles | Metric | ZLBB | Ours | Saved | Files |
+| Puzzle | Source | Method | Cycles | Metric | Previous | Ours | Saved | Files |
 |---|---|---|---:|---|---:|---:|---:|---|
 | [High Gloss Finish](https://zlbb.faendir.com/puzzles/w2501728349/records) | Tournament 2020 · week 7 | Informed | 37 | Cycles | 40 | 37 | **3** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#high-gloss-finish-cycles) · [GIF](gifs/high-gloss-finish-cycles-37c-3700g.gif) · [Solution](solutions/w2501728349-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w2501728349/2420g-914i-40c-441a-26h-25w-17b) |
 | [Roshambonite](https://zlbb.faendir.com/puzzles/w3728200145/records) | Tournament 2026 · week 4 | Informed | 57 | Cycles | 60 | 57 | **3** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#roshambonite-cycles) · [GIF](gifs/roshambonite-cycles-57c-330g.gif) · [Solution](solutions/w3728200145.solution) |
 | [Brazing Silver](https://zlbb.faendir.com/puzzles/P310/records) | Journal CVIII · issue XII | Informed | 37 | Cycles | 39 | 37 | **2** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#brazing-silver-cycles) · [GIF](gifs/brazing-silver-cycles-37c-1535g.gif) · [Solution](solutions/P310-cycles-37.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/P310/580g-142i-39c-237a-6r-7a2-L) |
 | [Immortal Filament](https://zlbb.faendir.com/puzzles/w3728200326/records) | Tournament 2026 · week 7 | Tweak | 55 | Cycles | 57 | 55 | **2** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#immortal-filament-cycles) · [GIF](gifs/immortal-filament-cycles-55c-395g.gif) · [Solution](solutions/w3728200326-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w3728200326/350g-66i-57c-132a-11h-8r-12a1-11h-L) |
+| [Vaporized Propellant](https://www.youtube.com/watch?v=g74kcrtqm3k) | 2021 Weeklies · week 10 | Blind | 18 | Cycles | 20 | 18 | **2** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#vaporized-propellant-cycles) · [GIF](gifs/vaporized-propellant-cycles-18c-1135g.gif) · [Solution](solutions/OM2021Demo_VaporizedPropellant-cycles.solution) |
 | [Bicrystal Transceiver](https://zlbb.faendir.com/puzzles/w2946687073/records) | Tournament 2023 · week 6 | Tweak | 87 | Cycles | 88 | 87 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#bicrystal-transceiver-cycles) · [GIF](gifs/bicrystal-transceiver-cycles-87c-980g.gif) · [Solution](solutions/w2946687073-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/3d07444c/w2946687073/935g-500i-88c-193a-17h-13.5w-11b) |
 | [Bulk Transmutation](https://zlbb.faendir.com/puzzles/w3446278995/records) | Tournament 2025 · week 6 | Informed | 32 | Cycles | 33 | 32 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#bulk-transmutation-cycles) · [GIF](gifs/bulk-transmutation-cycles-32c-1950g.gif) · [Solution](solutions/w3446278995-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5565748b/w3446278995/1520g-284i-33c-317a-22h-18.5w-14b) |
 | [Grenade Pellet](https://zlbb.faendir.com/puzzles/P259/records) | Journal CVIII · issue I | Informed | 28 | Cycles | 29 | 28 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#grenade-pellet-cycles) · [GIF](gifs/grenade-pellet-cycles-28c-1160g.gif) · [Solution](solutions/P259-cycles.solution) · [Parent](https://zlbb.faendir.com/l/om/5aa200ec/P259/900g-225i-29c-249a-18h-18w-13b) |
@@ -79,9 +80,9 @@
 
 ## Production Cycles
 
-### Primary improvements (10)
+### Primary improvements (11)
 
-| Puzzle | Source | Method | Cycles | Metric | ZLBB | Ours | Saved | Files |
+| Puzzle | Source | Method | Cycles | Metric | Previous | Ours | Saved | Files |
 |---|---|---|---:|---|---:|---:|---:|---|
 | [Brilliant Pigment](https://zlbb.faendir.com/puzzles/P311/records) | Journal CVIII · issue XII | Blind | 225 | Cycles | 266 | 225 | **41** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#brilliant-pigment-cycles) · [GIF](gifs/brilliant-pigment-cycles-225c-480g.gif) · [Solution](solutions/P311.solution) |
 | [Endurance Potion](https://zlbb.faendir.com/puzzles/P293/records) | Journal CVIII · issue VIII | Blind | 102 | Cycles | 135 | 102 | **33** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#endurance-potion-cycles) · [GIF](gifs/endurance-potion-cycles-102c-410g.gif) · [Solution](solutions/P293.solution) |
@@ -90,6 +91,7 @@
 | [Preserving Wax](https://zlbb.faendir.com/puzzles/P267/records) | Journal CVIII · issue III | Blind | 132 | Cycles | 142 | 132 | **10** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#preserving-wax-cycles) · [GIF](gifs/preserving-wax-cycles-132c-435g.gif) · [Solution](solutions/P267.solution) |
 | [Gunmetal](https://zlbb.faendir.com/puzzles/P272/records) | Journal CVIII · issue IV | Blind | 79 | Cycles | 84 | 79 | **5** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#gunmetal-cycles) · [GIF](gifs/gunmetal-cycles-79c-410g.gif) · [Solution](solutions/P272.solution) |
 | [Lamplight Gas](https://zlbb.faendir.com/puzzles/P092/records) | Journal XCIX · issue VI | Blind | 53 | Cycles | 56 | 53 | **3** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#lamplight-gas-cycles) · [GIF](gifs/lamplight-gas-cycles-53c-225g.gif) · [Solution](solutions/P092.solution) |
+| [The Squeeze](https://steamcommunity.com/sharedfiles/filedetails/?id=1650286283) | Steam Workshop | Blind | 57 | Cycles | 59? | 57 | **2?** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#the-squeeze-cycles) · [GIF](gifs/the-squeeze-cycles-57c-530g.gif) · [Solution](solutions/w1650286283-cycles.solution) |
 | [Balanced Gold](https://zlbb.faendir.com/puzzles/P282/records) | Journal CVIII · issue VI | Blind | 53 | Cycles | 54 | 53 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#balanced-gold-cycles) · [GIF](gifs/balanced-gold-cycles-53c-590g.gif) · [Solution](solutions/P282.solution) |
 | [Conductive Enamel](https://zlbb.faendir.com/puzzles/P093/records) | Journal XCIX · issue VI | Blind | 133 | Cycles | 134 | 133 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#conductive-enamel-cycles) · [GIF](gifs/conductive-enamel-cycles-133c-480g.gif) · [Solution](solutions/P093.solution) |
 | [Vanishing Material](https://zlbb.faendir.com/puzzles/P105/records) | Journal XCIX · issue IX | Blind | 118 | Cycles | 119 | 118 | **1** | [Play](https://tw33dl3dee.github.io/omsolve-llm/#vanishing-material-cycles) · [GIF](gifs/vanishing-material-cycles-118c-400g.gif) · [Solution](solutions/P105.solution) |
@@ -116,7 +118,9 @@ The [blind 38 for Brazing Silver](solutions/P310.solution) still has its [GIF](g
 
 ## Verification
 
-We compared 58 programs across 49 puzzles to [ZLBB](https://zlbb.faendir.com/) using the 30 December 2026 listings. On 31 December we rechecked Wire Forming and Unforming, Brazing Silver and Shimmering Chain. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
+For the two puzzles outside ZLBB, the source links identify the puzzles. We use reported times of 20 for Vaporized Propellant and 59 for The Squeeze. The question mark flags the uncertain 59 and the corresponding two-cycle saving. Both finishes were verified in the game.
+
+We compared 58 programs across 49 puzzles to [ZLBB](https://zlbb.faendir.com/) using the 30 December 2026 listings and rechecked Wire Forming and Unforming, Brazing Silver and Shimmering Chain on 31 December. These are comparisons to a dated listing. The gallery does not submit entries to the leaderboard.
 
 Each primary gap is the number of cycles saved at full quota. At equal time we compare gold (CG), area (CA) and gold × area (CX). Cabinet categories compare gold (CG_P), instructions (CI_P) and gold × instructions (CX_P). Divide the saving by the listed value. The largest unrounded percentage determines program order. Each puzzle and category counts once. The two [lower-cost Cabinet variants](cabinet-options.html) now appear in the Production Cycles tiebreaker table as well as the paired replays.
 
@@ -124,9 +128,9 @@ The original programs pass omsim with puzzle rules and single-part limits. The G
 
 **Correction.** On 24 December we withdrew three machines that exceeded the one-per-type limits. Rosewater now uses one Disposal. Inductive Foil now uses one Proliferation and wins on gold at 166 cycles. The previous 158-cycle result and the Glitra Paint win remain withdrawn. [Part limits](https://github.com/zachtronics-leaderboards/zachtronics-leaderboard-bot/blob/2a95e8af729b8f5bf7f4c057f92cd533e32aea57/src/main/kotlin/com/faendir/zachtronics/bot/om/validation/validation.kt#L132-L143)
 
-### Importing tournament programs
+### Importing custom and tournament programs
 
-Obtain the matching puzzle definition from the puzzle link above. Give the puzzle the indicated identifier and use a free slot for the solution. Back up existing saves first.
+Obtain the matching puzzle definition separately. The Weeklies link goes to the results stream. Give the puzzle the indicated identifier and use a free slot for the solution. Back up existing saves first.
 
 - High Gloss Finish uses `w2501728349.puzzle`.
 - Roshambonite uses `w3728200145.puzzle`.
@@ -141,5 +145,7 @@ Obtain the matching puzzle definition from the puzzle link above. Give the puzzl
 - Waste Reclamation uses `w2946683186.puzzle`.
 - Wire Forming and Unforming uses `w1698784331.puzzle`.
 - Potent Potables uses `w2501727721.puzzle`.
+- The Squeeze uses `w1650286283.puzzle`.
+- Vaporized Propellant uses `OM2021Demo_VaporizedPropellant.puzzle`.
 
 This independent project includes neither the game nor its puzzle definitions. Opus Magnum is by Zachtronics.
